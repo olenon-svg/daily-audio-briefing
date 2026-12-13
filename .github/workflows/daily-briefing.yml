@@ -1,0 +1,47 @@
+name: Daily Morning Audio Briefing
+
+on:
+  schedule:
+    # 21:50 UTC == 06:50 KST (Asia/Seoul)
+    - cron: '50 21 * * *'
+  workflow_dispatch:
+    inputs:
+      target_date:
+        description: 'Optional YYYY-MM-DD override (defaults to today KST)'
+        required: false
+        default: ''
+
+jobs:
+  generate-briefing:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Generate and upload daily audio briefing
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          DRIVE_WEBHOOK_URL: ${{ secrets.DRIVE_WEBHOOK_URL }}
+          DRIVE_WEBHOOK_SECRET: ${{ secrets.DRIVE_WEBHOOK_SECRET }}
+          GCAL_ICS_URL: ${{ secrets.GCAL_ICS_URL }}
+          TARGET_DATE: ${{ github.event.inputs.target_date }}
+        run: python src/main.py
+
+      - name: Upload MP3 backup artifact (7 days)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: morning-audio-briefing-${{ github.run_id }}
+          path: output/*.mp3
+          retention-days: 7
+          if-no-files-found: ignore

@@ -1,0 +1,257 @@
+=== p.1 ===
+비뇨기계종양의 방사선치료  
+ 
+방사선종양학과 김원동  
+단원성과 
+비뇨기 종양의 기본적인 특징을 이해하고, 환자의 종양 및 그 병기에 따라 방사선치료를 
+포함한 치료계획을 수립할 수 있다.  
+수업성과 
+1. 비뇨기 종양 환자에게 해당 종양의 자연경과 및 치료 성적을 설명할 수 있다.(1-2-3)  
+2. 방광암 환자에게 근치적 수술과 기관보존술 (organ saving approach)의 장단점을 
+설명하고 방사선치료를 포함한 치료 계획을 수립할 수 있다. (3-2-2) 
+3. 조기 전립선암 환자에게 근치적 수술과 방사선치료의 장단점을 설명하고 방사선치료를 
+포함한 치료 계획을 수립할 수 있다. (3-2-2) 
+4. 전립선암 환자에게 세기조절방사선치료(IMRT)의 장점과 치료성적을 설명할 수 있다. 
+(3-2-2) 
+5. 고환암 중 고환종(seminoma) 환자에게 수술후 방사선치료의 효과를 설명하고 
+방사선치료를 포함한 치료 계획을 수립할 수 있다. (3-2-2) 
+ 
+I. Bladder cancer  
+1. Natural History  
+ 
+- The most common sites : trigone, lateral & posterior walls, neck  
+  - Superficial(Tis, Ta, or T1) : 75-85%, muscle-invasive(T2 - ) : 15-25%  
+  - Multifocality or diffuse carcinoma in situ(CIS) -> intraepithelial involvement of  
+    the distal ureters, prostatic urethra, and periurethral prostatic ducts is also  
+     common.  
+  - Lymphatic drainage : external and internal iliac, presacral lymph nodes  
+   - Distant metastases : lung, bone, liver  
+ 
+2. Staging System
+
+=== p.2 ===
+AJCC (2018 8th) 
+mucosa  
+lamina propria 
+superficial muscle 
+deep muscle 
+perivesical fat 
+adjacent organ 
+DM 
+Ta/Tis(papillary/flat) 
+T1(subepithelial) 
+T2a 
+T2b 
+T3a/b(mic/mac) 
+T4a/b(prost,SV,ut,vag/pelv,abd 
+wall) 
+ 
+3. Pathologic Classification  
+ 
+- 92% transitional cell carcinoma,  
+    6-7% squamous cell carcinoma,  
+    1-2% adenocarcinoma  
+ 
+4. Prognostic Factors  
+ 
+ depth of tumor invasion(stage), grade, lymphovascular invasion, CIS, solid tumor       
+  morphology, large tumor size, multiplicity, positive lymph nodes, obstructive uropathy  
+ 
+5. General Management  
+1) Transurethral resection(TUR) and fulguration ± intravesical chemotherapy or BCG  
+   for superficial tumors(Ta, T1, CIS)  
+   (diffuse grade 3, T1 or involvement of the prostatic urethra or ducts -> cystectomy)  
+2) Radical cystectomy (with preop RT)  
+   for clinical stage T2-3, recurrent tumors with inadequate bladder capacity  
+3) Bladder preservation regimen for (T1G3)T2-4NxM0  
+   TUR -> chemoradiotherapy(RT 40Gy + Cisplatin #2) -> cystoscopy & biopsies  
+        -> if, CR: consolidative chemoradiotherapy(RT 24Gy + Cisplatin #1)  
+           if, no CR : cystectomy  
+65-80% CR, 60-70% adequate bladder function,  
+   equivalent survival rates(5YS: 50-60%) compared with radical cystectomy  
+   (but, no randomized study comparing bladder preservation regimen vs radical         
+    cystectomy)  
+4) Interstitial implantation of radioisotopes with or without external-beam irradiation.  
+   for superficial and invasive cancer
+
+=== p.3 ===
+6. Radiation Therapy Techniques  
+- 4 field box technique with high-energy photon <그림 1-1>  
+ 
+ 
+II. Prostate cancer  
+ 
+1. Natural History  
+ 
+- Seminal vesicle, pelvic nodes involvement  
+    : closely related to the pretreatment PSA level and Gleason score  
+     (pelvic nodes(+): 2%, 13%, and 23% for Gleason scores 5, 6, and 8, respectively in  
+      clinically localized prostate cancers)  
+ - Distant metastases  
+   : bone > liver, lung  
+ 
+2. Staging   - AJCC 8th  
+ 
+3. Prognostic Factors  
+ 
+- The strongest indicators : primary tumor stage, pretreatment PSA level, and  
+                              pathologic tumor differentiation(Gleason score)  
+ - Gleason score of ≥7 : aggressive and poorly differentiated tumor  
+ - Elevated PSA values after radical prostatectomy or 6 months after definitive  
+   irradiation : sensitive indicators of persistent disease  
+ 
+4. Pathology  
+ 
+- adenocarcinoma(> 95%) : arises from peripheral acinar glands  
+ - periurethral duct carcinoma : transitional cell type
+
+=== p.4 ===
+5. General Management  
+1) Localized tumors(T1, T2)  
+(1) radical prostatectomy (usually with pelvic lymphadenectomy)  
+     or radiation therapy (EB, implant)  ( => equally effective in OS)  
+    or careful observation  
+ (2) postoperative irradiation 
+    : extracapsular extension T3a, seminal vesicle(+)T3b, P/D, or surgical margins(+)  
+2) Locally advanced(T3, T4)  
+  or localized tumor with high risk factors(lymph nodes +, or histologic grade 3)  
+(1) EBRT + adjuvant or neoadjuvant hormonal therapy  
+ (2) hormonal therapy  
+ 
+3) salvage RT;  postop PSA ↑
+
+=== p.5 ===
+6. Results of radiation therapy  
+1) cause-specific survival rates at 10 years  
+  : T1 (79%), T2 (66%), T3 (55%), and T4 (22%)  
+ 
+7. Radiation Therapy Techniques  
+ 
+- EBRT: 4 fields box technique, rotational fields, 3-D CRT, IMRT <그림 1-2>  
+         * 3-D CRT, IMRT; dose escalation→improved LC 
+  - implants(I-125, palladium, iridium)  
+- Definitive radiation therapy should be delayed 4 to 6 weeks after TUR to reduce  
+    incidence of stricture.  
+ 
+ 
+<그림 1-2> 4 fields box technique 
+8. Treatment related complications  
+ 
+1) surgery (radical prostatectomy) : urinary incontinence, urethral stricture, impotence,  
+and the morbidity associated with general anesthesia and a major surgical procedure  
+→nerve-sparing radical prostatectomy, 
+Robotic-assisted laparoscopic radical prostatectomy 
+2) radiation therapy  
+(1) acute cystitis, proctitis, and sometimes enteritis : generally reversible but may be  
+     chronic and rarely require surgical intervention  
+ (2) potency, in the short term, is preserved with irradiation in the majority of cases  
+      but may diminish over time  
+      * Rate of maintenance of sexual potency  
+        - interstitial implants: 86-92%, EBRT: 40-60%, radical prostatectomy: 10-40%  
+  (3) mild or greater proctitis was lower in the conformal arm than in the standard  
+     therapy arm (37% versus 56%, P=.004).
+
+=== p.6 ===
+III. Testis cancer  
+ 
+1. Natural History  
+ 
+1) Pure seminoma : localized(stage I) in 85% of patients  
+2) Nonseminomatous germ cell tumors : higher likelihood of nodal and distant            
+   metastases than seminoma, more radioresistant  
+3) Lymph nodes metastases  
+  : step by step  
+(1) rt testis -> spermatic cord -> PAN -> mediastinal L/N -> SCL  
+              -> thoracic duct  
+  (2) lt testis -> spermatic cord -> lt renal hilum, PAN -> mediastinal, SCL  
+  (3) capsule rupture -> testicular L/N -> inguinal L/N  
+4) Distant metastases  
+   : non-regional nodes, lung, liver, bone  
+     
+2. Staging Systems   - AJCC 8th 
+(TNM, S-serum tumor marker ; prognostic stage group)  
+ 
+3. Pathology  
+- The two broad categories (for the purpose of treatment)  
+    : pure seminoma, nonseminomatous germ cell tumors  
+- Pure seminoma : classical, spermatocytic(sensitive to RT) *anaplastic 
+- Nonseminomatous germ cell tumors  
+    : embryonal carcinoma, teratoma, yolk sac(endodermal sinus) tumor,    
+      choriocarcinoma, mixed germ cell tumor  
+※ tumor markers  
+ 
+αFP 
+βHCG 
+Seminoma 
+yolk sac tumor 
+chorioca 
+embryonal ca 
+- 
++ 
+- 
++ 
+-(+ in 10%) 
+- 
++ 
++ 
+* Seminoma histology with elevated AFP should be treated as nonseminomas.
+
+=== p.7 ===
+4. Prognostic Factors  
+ 
+stage, extent of disease (level of tumor markers: AFP, βHCG, LDH), histology  
+ 
+5. General Management  
+ 
+1) Stage I  
+(1) Seminoma  
+     ① radical inguinal orchiectomy + postoperative RT (25-30Gy to paraaortic nodes)  
+     ② radical inguinal orchiectomy + surveillance  
+        (serum markers, chest x-rays, and CT scans for > 5 yr)  
+         => recurrence rate (15%, primarily in retroperitoneal nodes)  
+            -> salvage RT or chemotherapy    
+               (5-year overall survival = 97%, cause-specific survival = 99.5%)  
+(2) Nonseminoma  
+     ① radical inguinal orchiectomy  
+        + retroperitoneal lymph node dissection, or surveillance  
+          -> salvage chemotherapy (cure rate : >95%)  
+     ② radical inguinal orchiectomy  
+        + 2 adjuvant courses of cisplatin, etoposide, and bleomycin (PEB)  
+           (relapse rate: < 5%)  
+2) Stage II  
+(1) Seminoma, 'non-bulky(N1,2)'  
+     ① radical inguinal orchiectomy + postoperative RT  
+        (25-30Gy to paraaortic and ipsilateral pelvic nodes)  
+  (2) Seminoma, 'bulky (N3, >5 cm)'  
+     ① radical inguinal orchiectomy + cisplatin-based combination chemotherapy  
+        +/- consolidation radiation therapy, or surgery for >3cm residual  
+     ② radical inguinal orchiectomy + RT to the abdominal and pelvic lymph nodes  
+  (3) Nonseminoma  
+     ① radical inguinal orchiectomy + retroperitoneal lymph node dissection  
+        -> surveillance (relapse rate : 49%) + salvage chemotherapy  
+     ② radical inguinal orchiectomy + retroperitoneal lymph node dissection  
+        + 2 adjuvant courses of cisplatin-based combination chemotherapy  
+          (relapse rate: < 5%)  
+         (=> cure rate: ① ≒ ②)   
+     ③ radical inguinal orchiectomy + chemotherapy + delayed surgery for removal of
+
+=== p.8 ===
+residual masses (if present)  
+3) Stage III (Any pT/Tx, any N, M1, Sx)  
+  : radical orchiectomy + cisplatin-containing combination chemotherapy  
+ 
+6. Radiation Therapy Techniques  
+ 
+- Irradiation to the paraaortic and ipsilateral pelvic nodes<그림 1-3>  
+- Anterior and posterior opposing portals  
+ 
+ 
+ 
+<그림 1-3> Anterior and posterior opposing portals 
+ 
+7. Sequelae of treatment  
+ 
+1) chemotherapy : fertility, secondary leukemias (primarily non-lymphocytic),  
+decreased renal function, hearing deficits, pulmonary toxicity (bleomycin)  
+2) radiation therapy : secondary cancers in the radiation portal, fertility problems due to 
+radiation scatter to the remaining testicle

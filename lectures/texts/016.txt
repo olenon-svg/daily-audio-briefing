@@ -1,0 +1,172 @@
+=== p.1 ===
+내비뇨시술 및 복강경 
+비뇨의학과  김  경 
+ 
+수업성과 
+1. 경피적 신배천자술의 진단적 적응증을 나열할 수 있다. (3-1-1) 
+2. 경피적 신내시경술의 진단 및 치료적 이용가치를 설명할 수 있다.(3-1-1) 
+3. 비뇨기계 수술에서 복강경에 의한 수술방법이 유리한 수술명들을 열거할 수 있다.(3-2-2)  
+ 
+내비뇨기과적 시술 
+➢ 
+선행성 접근 (antegrade approach) 
+➢ 
+역행성 접근 (retrograde approach) 
+ 
+I. 
+피부경유시술 (Percutaneous procedures) 
+ 
+１. Imaging & Puncture techniques 
+① puncture : US guidance 
+➢ pyramid를 통하여 dorsal calyx로의 접근이 이루어져야 한다. 
+② subsequent procedures : fluoroscopy guidance 
+③ intrarenal procedure : endoscopy 
+ 
+２. Indications for percutaneous renal puncture 
+(가) 진단적 적응증  
+① 선행성신우조영술 (Antegrade pyelography) 
+a. 비침습적 방법으로 실패한 경우 
+b. 모든 경피적시술을 시행할 때 
+(나) 치료적 적응증 
+① 경피적신루설치술 (Pecutaneous nephrostomy, PCN) 
+a. 일시적이나 혹은 영구적 배뇨 
+b. 진단적 혹은 치료적 시술의 보조 
+② Antegrade ureteral stenting 
+a. retrograde procedure가 실패한 경우 
+③ Percutaneous nephrolithotomy (PNL) 
+a. 적응증
+
+=== p.2 ===
+➢ 신석 
+➢ 요관신우이음부폐색, 신우협착 또는 요관협착 등 결석 아래의 요관이 좁아진 
+경우와 결석제거와 동시에 협착 부위를 절개 또는 확장해야 하는 경우에도 
+b. 금기 
+➢ 교정되지 않은 출혈 경향 
+➢ 요로감염이 있으면 치료후 수술 
+ 
+c. ·시술방법 
+➢ 경피신루설치술 
+➢ 신루확장술 
+➢ 경피적신석제거술 
+ 
+d. 수술후 합병증 
+➢ 출혈: 대부분 압박으로 멈출 수 있으나 지속되면 도관을 통해 색전술을 시행  
+➢ 요로천공 
+➢ 혈액가슴 (혈흉) 
+➢ 공기가슴증 (기흉) 
+➢ 물가슴증 (수흉) 
+➢ 창자천공: 수술 중 확인되면 장에 콩팥창카테터를 설치하고 콩팥깔때기에 
+요관스텐트를 설치하면 대부분 치유된다.  
+ 
+④ Percutaneous resection and coagulation of urothelial tumors 
+a. 전기나 laser를 사용  
+b. 적응증: 단신, 양측신기능 저하, 핵등급과 병기가 낮은 환자 
+c. 극히 제한적으로만 사용됨 
+ 
+(다) 합병증 
+① 출혈 
+② 감염 
+③ 조영제의 유출 
+④ 주위장기의 손상
+
+=== p.3 ===
+II. 역행성요관경시술 (Retrograde ureteroscopic procedure) 
+ 
+１. 진단적 시술 
+요관이나 신우에 여러 진단방법으로도 확진되지 않는 병소가 있거나 상부요로의 육안적  
+혈뇨를 확인하기 위해 
+ 
+２. 치료적 시술 
+a. 요관결석 치료시 결석을 직접 그대로 제거하거나, 결석을 신우까지 밀어 올리거나, 요관 
+내에서 결석을 깬다.  
+b. 요관의 양성종물은 치료의 좋은 적응증이 되며, 최근 내시경 기구와 술기의 발달로 
+저등급과 크기가 작은 악성 요관종물 또한 적응증이 되고 있음. 
+ 
+III. 복강경 및 로봇수술 (Laparoscopic and robotic surgery) 
+１. 복강경수술의 적용 
+➢ 
+최근 비뇨기과 수술은 비약적인 발전을 이루어 전통적으로 시행되었던 개복수술의 상당 
+부분이 내시경과 복강경 및 로봇을 이용한 새로운 치료법으로 대체되었다.  
+➢ 
+내시경과 복강경 및 로봇을 이용한 수술방법은 기손 수술에 비해 덜 침습적이어서 많은 
+비뇨기계병에 적용되고 있다. 
+ 
+２. 복강경수술의 장점  
+① 수술 후 통증 감소 
+②  빠른 회복과 입원기간의 단축 
+③  수술 흉터의 최소화 
+④  술 후 유착발생의 감소 
+ 
+３. 복강경수술의 단점  
+① 수술 시야의 제한 
+② 고가의 의료장비 
+③ 수술시간의 지연 
+④ 수련 및 경험의 필요 
+ 
+４. 복강경수술의 금기증 
+① 절대적 금기증
+
+=== p.4 ===
+a. 교정되지 않은 응고장애 
+b. 창자막힘 
+c. 배벽감염 
+d. 심한 혈액배막 
+e. 전신적 배막염 
+f. 악성복수 의심 시 
+② 상대적 금기증 
+a. 중등도 비만  
+b. 이전의 배안 또는 골반안 수술 
+c. 골반안 섬유화 
+d. 장기비대 
+e. 복수 
+f. 임신 
+g. 샅굴 
+h. 탈장, 배동맥류  
+ 
+５. 복강경수술 장비 
+(가) CO2 insufflation system  
+(나) Trocars 
+(다) Optical system 
+①  복강경 
+②  카메라/비디오 시스템 
+③  광원 
+(라) Documentation system 
+(마) 수술기구  
+ 
+６. 복강경 수술 방법 (Laparoscopic technique) 
+ 
+(가) 환자의 체위 조정 및 기구 배치 
+(나) 기복의 형성 (Creation of pneumoperitoneum) 
+①  Veress 침을 이용한 방법 
+②  Trocar를 직접 삽입하는 방법 (Hassan cannula technique) 
+(다) Trocar 삽입
+
+=== p.5 ===
+７. 복강경수술의 합병증 
+①  혈관손상 : 복벽혈관, 후복막강 혈관 
+②  위장계 손상 
+③  색전증 
+④  신경학적 손상 
+⑤  피하기종 (subcutaneous emphysema) : 2-4시간내 저절로 흡수 
+⑥  절개탈장 (Incisional hernia)   
+⑦  견갑통 (shoulder pain) : 횡경막의 자극 
+ 
+８. 비뇨기과 영역에서의 복강경수술 
+①  Impalpable testis 
+a. diagnostic laparoscopy 
+b. laparoscopic orchiopexy 
+c. laparoscopic orchiectomy 
+②  성분화 이상의 평가  
+③  정계정맥류 (Varicocele) 결찰 
+④  후복막림프절제술 (retroperitoneal lymph node dissection, RPLND) : 고환암  
+⑤  골반림프절제술 (Pelvic lymph node dissection) : 전립선암 
+a. transperitoneal 
+b. extraperitoneal 
+⑥  전립선전절제술 (radical prostatectomy) 
+⑦  cystectomy 
+⑧  ureterolithotomy 
+⑨  nephrectomy : simple or radical,  total or partial 
+⑩  donor nephrectomy : hand-assisted 
+⑪  renal cyst ablation  
+⑫  pyeloplasty 
+⑬  adrenalectomy

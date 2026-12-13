@@ -1,0 +1,339 @@
+=== p.1 ===
+비뇨생식기계 손상 
+(GENITOURINARY TRACT INJURIES) 
+ 
+ 
+비뇨기과 이상철 
+수업성과 
+1. 
+신손상 환자의 증상을 열거할 수 있다. (1-3-3) 
+2. 
+신손상 의심환자의 진단방법(신체검사, 검사실검사, 방사선학적검사)을 설명할 수 있다. 
+(1-3-3) 
+3. 
+신손상의 정도를 구별하여 설명하고, 그에 따른 치료원칙을 기술할 수 있다. (1-3-3) 
+4. 
+신손상의 후기 합병증을 나열할 수 있다. (1-3-3) 
+5. 
+요관 손상의 흔한 원인들을 열거할 수 있다. (1-3-3) 
+6. 
+방광의 복막내 파열과 복막외 파열의 신체검사 및 방사선학적 소견을 비교할 수 있다. 
+(1-3-4) 
+7. 
+남성 요도손상을 초래하는 손상 종류와 원인 기전을 설명할 수 있다. (1-3-3) 
+8. 
+남성 요도손상 환자의 진단방법과 응급처치를 설명할 수 있다. (1-3-3) 
+9. 
+남성 요도손상 환자의 후기 합병증을 열거할 수 있다. (1-3-3) 
+10. 음낭 및 고환손상의 진단 및 치료원칙을 기술할 수 있다. (1-3-3) 
+11. 음경손상의 원인 및 치료원칙을 기술할 수 있다. (1-3-3) 
+ 
+** 역학 
+ 
+- 20-40대에 주로 발생 
+- 모든 외상 환자의 약 10%에서 비뇨기계 손상을 동반 
+- 비뇨기과 입원환자의 3.7% (4.1%) 
+- 원인: 교통사고(m/c), 추락, 타박상 
+- 빈도순: 신장 > 요도 > 방광 > 외부생식기 > 요관 
+ 
+** 비뇨생식기계 손상의 검사법
+
+=== p.2 ===
+1. 도뇨관 삽입 (Catheterization) 
+2. 요로조영술 (Excretory urography, IVP) 
+3. 역행성방광조영술 (Retrograde cystography) 
+4. 요도조영술 (Urethrography) 
+5. 혈관조영술 (Angiography) 
+6. 전산단층촬영 (Computed tomography: most accurate & fast) 
+7. 방광내시경 (Cystoscopy) & 역행성요로조영술 (RGP): seldom necessary 
+8. 복부초음파 (Abdominal ultrasonography): not informative 
+ 
+I. 신손상 (Renal injury) 
+** 특징  
+(1) Renal protection: 보호벽이 잘 형성되어 있다. 
+   a. back muscle 
+   b. vertebrae and rib 
+   c. viscera anteriorly 
+   d. Gerota's fascia, peri or paranephric fat  
+(2) most common injury of G-U tract (우리나라: 30%) 
+(3) 주로 남자에서 발생 (3:1의 비율)  
+(4) 소아에서는 쉽게 손상이 올 수 있다. (동반 질환이 많고 손상 정도가 크다) 
+(5) 60-80%에서 동반손상이 온다. (골절, 복부장기, 머리손상 등) 
+ 
+1. 손상 원인 
+(1) 둔상 (blunt trauma): 80-85% 
+  1) 교통사고 (m/c cause), 추락, 타박 
+  2) Contact sports 
+  3) 급속한 감속 (rapid deceleration): 혈관 손상을 초래할 수 있다. 
+(2) 관통상 (penetrating injury): 15% 
+  1) 총상, 자상: 둔상과 달리 수술적 치료를 필요로 하는 경우가 많다. 
+2) 우리나라에서는 드물다 
+ 
+2. 손상의 분류
+
+=== p.3 ===
+(1) 경증 신손상 (minor renal trauma): 85%  
+  - 신 좌상 (renal contusion, 타박상) (Grade I) 
+  - 신 열상 (superficial cortical laceration) (Grade II) 
+  - 신피막하 혈종 (subcapsular hematoma) (Grade I)  
+ 
+(2) 중증 신손상 (major renal trauma) : 15%  
+  - 깊은 신실질의 손상 (deep corticomedullary laceration) (Grade III, IV)  
+  - Major urinary extravasation (Grade IV) 
+  - 다발성 신열상 (multiple laceration, shattered kidney) (Grade V) 
+ 
+(3) 신혈관 손상 (vascular injury): <1% 
+  - Avulsion, thrombosis (Grade V)  
+  - Segmental branch thrombosis (Grade IV) 
+ 
+3. 증상 및 징후 
+(1) 현미경적 혹은 육안적 혈뇨 
+  - 가장 흔한 증상이다. (75-95%) 
+- 혈뇨의 정도와 손상의 정도는 무관하다. 
+(2) 옆구리 통증 
+(3) 복부 통증: 동반 손상 의심 
+(4) 출혈 및 쇼크 
+(5) palpable flank mass, 반상출혈 (ecchymosis) 
+(6) 구역, 구토, 장폐색증(ileus): retroperitoneal hematoma 
+ 
+4. 진단 
+(1) 병력 및 신체검사 
+(2) 요검사 (catheterization) 
+(3) 요로조영술 (정맥깔대기조영술, intravenous pyelography) – 감소 추세 
+  - High dose urography with nephrotomogram: 85% of staging accuracy   
+- 정확한 손상 정도를 파악하는데 한계가 있다. 
+- 반대측의 콩팥 상태를 파악한다.   
+(cf) 요로조영술에서 불현신 (non visualization)이 올 수 있는 경우 
+   1) Total pedicle avulsion 
+   2) Arterial thrombosis 
+   3) Severe contusion causing vascular spasm
+
+=== p.4 ===
+4) Absence of kidney (congenital or operation) 
+   
+(4) 컴퓨터단층촬영술 
+1) 장점 
+   a) effective means of staging renal trauma (95-100% 정확도) 
+   b) Clearly defines extravasation 
+   c) Outline surrounding organ (pancreas, liver, contralateral kidney etc.) 
+   d) 3차원 영상구성 가능: 혈관조영술 대체 
+2) 단점 
+   a) 시간과 장소의 제한을 받으며 
+b) 활력 징후가 불안정한 경우 등 시행하기 어려운 상황이 발생할 수 있다.  
+ 
+(5) 신장동맥조영술 (renal arteriography): 제한적으로 사용 
+ 
+5. 치료 
+(1) 응급조치 (emergency measure) 
+(2) 보존적 치료 (conservative measure) 
+    - 가급적이면 개복수술을 피하고 콩팥 실질을 보존하는 방법을 우선 시도  
+- Over 80% cases: bed rest, analgesics, antibiotics 
+- Strenuous physical exercise may be allowed in 6 weeks after injury 
+(3) 외과적 치료의 적응증 
+  1) Uncontrolled bleeding 
+  2) Renovascular injury 
+  3) Non-viable parenchyma 
+  4) Major urinary extravasation 
+  5) Penetrating injury 
+ 
+6. 합병증 
+(1) 초기 합병증  
+  1) Hemorrhage: spontaneous cessation in 80-85% 
+  2) Urinoma ---> abscess ---> sepsis 
+  3) Fever: resolving retroperitoneal hematoma (below 38.3℃) 
+(2) 후기 합병증 
+1) Hypertension: partial renal ischemia, renin-angiotensin induced 
+  a) 신동맥의 협착이나 폐색
+
+=== p.5 ===
+b) Page kidney 
+  c) 동정맥루 (Arteriovenous fistula) 
+  2) Hydronephrosis 
+  3) Arteriovenous fistula 
+  4) Calculus formation 
+  5) Pyelonephritis 
+  6) Heavy late bleeding: 1-4 weeks after injury 
+              
+II. 요관손상 (Ureteral injury) 
+** 특징 
+- 요관은 탄력성과 이동성이 있는 대롱 모양의 구조물로 복막 뒤 깊은 곳에 위치하므로 
+외상에 의한 손상은 다른 장기에 비해 드문 편이다. 
+- 최근에는 내시경 및 복강경수술의 급격한 증가에 따라 의인성 (iatrogenic) 손상의 빈도가 
+증가하는 편이다. 
+    
+1. 원인  
+(1) External trauma: very rare 
+(2) Iatrogenic (m/c) 
+  1) Pelvic surgery 
+  2) Endoscopic manipulation (stone basket, URS) 
+  3) Laparoscopic surgery 
+  
+2. 증상 및 징후: 비특이적이고 지연되어 발견되는 경우가 대부분이다. 
+(1) Fever  
+(2) Flank pain 
+(3) Anuria 
+(4) fistula: 10일 전후에 발생 
+(5) 위장관 증상: nausea, vomiting and paralytic ileus 
+(6) Signs: hydronephrosis, peritonitis, watery discharge 
+         Microscopic hematuria in 90% of cases
+
+=== p.6 ===
+3. 진단 (방사선학적 검사)                                
+(1) 요로조영술 (excretory urography): 컴퓨터단층촬영술로 대체되는 추세 
+  - delayed excretion 
+  - Hydronephrosis 
+  - contrast extravasation     
+(2) 역방향요로조영술 (retrograde ureterography) : exact site 
+(3) 초음파촬영술Ultrasonography: rapid, non-invasive screening test 
+(4) 메틸렌블루 or 인디고카민 등의 주입 
+(5) 배액의 크레아티닌 농도를 측정 
+     
+4. 합병증 
+(1) Stricture, hydronephrosis 
+(2) Urinoma 
+(3) Pyelonephritis 
+ 
+6. 치료 
+** 손상위치, 정도, 발견시기, 요로의 상태, 동반손상유무, 환자의 상태 등을 고려 
+** 경미한 경우에는 보존적 치료만으로 충분하다. (천공, 작은 열상 등) 
+** 수술적 치료: 
+(1) Repair in OR: best 
+(2) Early postoperative period without complication (7-10 days) 
+  - Immediate exploration and repair 
+(3) Late postoperative period or complication 
+  - Proximal urinary drainage and revision later 
+(4) 수술 방법: 손상의 정도와 위치에 따라 결정 
+  1) Ureteral reimplantation: lower ureter 
+  2) Ureteroureterostomy 
+  3) Transureteroureterostomy 
+  4) Autotransplantation 
+ 
+III. 방광손상 (Bladder Injury) 
+1. 원인
+
+=== p.7 ===
+(1) Penetrating 
+(2) Non-penetrating (m/c) 
+  1) Direct blow to lower abdomen when bladder was distended 
+  2) Pelvic bone fracture (concomitant bladder injury in 15%) 
+  3) Iatrogenic 
+ 
+2. 손상의 병인 
+(1) 복막내파열, intra-peritoneal rupture (48%): direct blow 
+(2) 복막외파열, extra-peritoneal rupture (44%): pelvic fracture 
+(3) Combined (8%) 
+ 
+3. 임상적 소견  
+(1) Pelvic or lower abdominal pain 
+(2) Unable to voiding 
+(3) Gross total hematuria 
+(4) Acute abdomen: peritonitis in intraperitoneal rupture 
+(5) hemorrhagic shock: 골반골절 동반시 
+   
+4. 진단 
+(1) History and physical examination 
+(2) catheterization: 요도 출혈이 있을 경우에는 금기 사항 
+(3) IVP  
+(4) 방광조영술 (역방향방광조영술, cystography) 
+  1) 복막내 파열: accumulated dye in paracolic recess 
+  2) 복막외 파열 
+    - pre or perivesical extravasation 
+    - inverted tear drop appearance 
+(5) 방광경검사: contraindication 
+(6) 전산화단층촬영: 골반골절 등 동반 손상이 있을 시 
+         
+5. 치료 
+(1) 응급조치 
+(2) 수술적 치료: 복막내파열시 개복술을 시행
+
+=== p.8 ===
+(3) 관찰요법: 요도카테터 유치 
+ 
+IV. 요도손상 (Urethral injury) 
+** 특징 
+- Men >>> female 
+- m/c site: 구부+막양부 요도손상 (bulbomembranous urethral injury) 
+- 요도의 해부학적 구분 
+   -- 전부요도 (anterior urethra): 귀두부요도, 음경부요도, 구부요도(bulbous urethra) 
+   -- 후부요도 (posterior urethra): 막양부요도, 전립선요도 
+ 
+1. 원인 
+(1) Membranous urethra: pelvic bone fracture 
+(2) Bulbous urethra  
+  - straddle injury  
+  - instrumentation 
+(3) Pendulous urethra 
+  - Direct blow during erection  
+  - Injudicious instrumentation 
+  - Penile fracture  
+  
+2. 임상적 소견 
+(1) Urethral bleeding: single most important sign 
+(2) Hematoma in perineum and scrotum    
+(3) Inability to urinate 
+(4) Floating prostate: membranous urethral injury 
+(5) Pelvic bone fracture : membranous urethral injury 
+ 
+3. 진단 
+(1) 병력 및 신체검사 (history taking and physical examination) 
+(2) X-ray findings 
+  1) 골반골절 (pelvic bone fracture) 
+  2) 역방향요도조영술 (retrograde urethrography, RGU)
+
+=== p.9 ===
+3) Instrumentation should not be done  
+ 
+4. 치료 
+(1) Initial management 
+  a. suprapubic cystostomy (두덩위방광창냄술) & delayed reconstruction 
+  b. primary urethral realignment 
+  c. urethral catheter: only in case of contusion with bleeding 
+(2) Late management (>3months) 
+  a. internal urethrotomy 
+  b. urethral reconstruction 
+ 
+5. 합병증 
+(1) 요도협착, urethral stricture (< 5%) 
+(2) 발기불능, impotence (10-15%) 
+(3) 요실금, incontinence (< 5%)  
+(4) 요도주위농양, periurethral abscess 
+(5) 누공, fistula 
+ 
+V. 음경손상 (Penile Injury) 
+1. 음경골절 (Penile fracture) 
+- 정의: 음경백색막의 파열 (disruption of tunica albuginea) 
+- 원인: during sexual intercourse (파열음이 발생) 
+- 증상: penile pain and hematoma 
+- 검사: 음경해면체조영술이나 초음파검사 등이 필요할 수 있다. 
+- 요도 손상의 유무를 반드시 확인한다. 
+- 치료: 수술적 교정 
+ 
+2. 음경괴저 (음경피부손상, Gangrene and urethral injury) 
+- By obstructing ring around the base of the penis 
+- should be removed surgically
+
+=== p.10 ===
+3. 음경절단 (Penile amputation) 
+- surgically replaced by microsurgical technique (미세혈관 봉합술)   
+ 
+4. Total avulsion of the penile skin 
+- Immediate debridement and skin grafting 
+ 
+(cf) 심한 음경손상은 요도손상까지 동반할 수 있으므로 역행성요도조영술을 반드시 
+시행하여 확인하여야 한다. 
+ 
+ 
+VI. 음낭손상 (Scrotal injury) 
+- 고환 손상의 동반 유무를 반드시 확인한다.  
+- Total avulsion of scrotal skin 
+- Immediate debridement and placing the testis and spermatic cord in the subcutaneous 
+tissue of the upper thigh. 
+- Local hematoma and laceration: observation or primary closure 
+ 
+ 
+VII. 고환손상 (Testicular injury) 
+- 우리나라의 경우 외부 둔상에 의한 경우가 대부분이다. 
+- 20대 청년층에서 많다. 
+- 증상: severe pain. Nausea and vomiting 
+- 진단: ultrasonography 
+- 치료: should be surgically repaired immediately

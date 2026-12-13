@@ -1,0 +1,282 @@
+=== p.1 ===
+신질환 (소아비뇨기과 I) 
+ 
+ 
+비뇨의학과  김  경 
+단원성과 
+비뇨생식기계의 태생학적 발생과정을 이해하고 중요한 기형과 기타 소아질환의 종류를 알고 
+이들의 진단과 치료방법을 설명한다.(3-2-2) 
+ 
+ 
+수업성과 
+제 1 절 신의 기형 및 이상 
+1. 낭성 신형성 장애를 분류하고 흔한 질환의 특징을 약술한다.(1-3-3) 
+2. 유아와 소아에서 가장 흔한 복부 종물들의 원인들을 열거하고, 감별 진단방법을 
+설명한다.(3-1-1) 
+3. 신우요관 이행부 협착의 흔한 발현양상들을 열거한다.(1-3-3) 
+4. 소아 신우요관 이행부 협착환자에서 치료원칙을 설명한다.(3-2-2)
+
+=== p.2 ===
+신 (콩팥)의 기형 (Anomalies of the kidney) 
+ 
+I. 신 (콩팥)의 선천성 이상 질환 (Congenital anomaly) 
+ 
+1. 무발생 (Agenisis) 
+1) 양측신 무발생 (양쪽콩팥무발생증, Bilateral renal agenesis) 
+- 
+1/4,800 cases reported 
+- 
+사산이거나 출산 후 2일 내에 사망한다. (폐저형성을 동반)  
+- 
+Unknown predisposing factors 
+- 
+cf. Potter face: 출생 시 얼굴이 노인처럼 보이고 귀가 정상보다 아래에 위치한다. 
+ 
+2) 일측신무발생 (한쪽콩팥무발생, Unilateral renal agenesis) 
+- 
+빈도 1/1000 birth, 남성, 왼쪽에 더 많다 
+- 
+대개 증상이 없고 우연히 발견, 생명에는 지장이 없다. 
+- 
+반대측 콩팥의 병변이 많다 (수신증, 방광요관역류) 
+- 
+정관이 없는 남성의 약 80%에서 동측의 콩팥이 없다.  
+- 
+원인  
+    (1) failure of ureteral bud (요관싹) to develop 
+    (2) failure of nephrogenic blastema to form 
+    (3) failure of vascular supply to form 
+- 
+진단  
+    (1) cystoscopy    (2) renal angiography, isotopic study, US, CT.  
+ 
+2. 과다신 (과잉콩팥, Supernumerary kidney) 
+- 
+separate metanephric blastemas (뒤콩팥발생모체) 
+  cf) different from duplicated or triplicated pelvis in one kidney. 
+- 
+매우 드물다 (5 kidney reported in only one case)  
+ 
+3. 저형성 (형성저하증, Hypoplasia) 
+- 
+Small kidney : 신원 (nephron, 콩팥단위)이 수가 적으며 조직학적으로 정상이다. 
+cf) hypodysplasia는 이형성을 동반한다. 
+- 
+반대측 신의 보상비대 (Contralateral compensatory hypertrophy) 
+  
+4. 이형성 (형성이상, Dysplasia) 
+- 
+사구체나 세뇨관의 형성과정 이상에 의한 것으로 일부 또는 전체에 나타남 
+- 
+조직학적 진단 근거
+
+=== p.3 ===
+: primitive duct (원시관) 
+- 
+연골이나 낭종은 이차적인 변화에 의한 것이다.  
+- 
+원인: unclear 
+  1) 방광요관역류 
+  2) 요관구멍 위치 이상 (ectopic ureter) 
+  3) 요관꽈리 (ureterocele) 
+  4) 뒤요도판막 (posterior urethral valve) 
+ 
+5. 이소성신 (딴곳콩팥, Ectopic kidney) 
+- 
+발생학적인 콩팥 이동의 장애에 의하여 발생 
+- 
+드물고 남성에서 그리고 왼쪽에 좀더 많다. 
+- 
+요로 및 타 부위 기형을 동반하는 경우가 많다. 
+- 
+대개 신의 회전이상을 동반하다 
+- 
+형태 
+    1) 단순 이소성신 (simple ectopy) 
+-- 골반신 (골반콩팥, 가장 많다), 흉부신 (가슴콩팥), 복부신(허리딴곳콩팥) 
+-- 대부분 회전이상을 동반 
+    2) 교차성 이소성신 (교차성 딴곳콩팥, Crossed ectopic kidney) 
+-- 대부분 융합콩팥의 형태로 존재한다. 
+ 
+6. 신의 융합기형 (Renal fusion anomaly) 
+- 
+빈도 : 1:1000 
+- 
+거의 항상 독립된 2개의 요관을 가진다 
+- 
+마제철신 (말굽콩팥, horseshoe kidney)이 가장 흔한 형태이다.  
+- 
+종류 
+  a. 교차성 융합콩팥 (crossed fused kidney) 
+  b. 골반부 융합콩팥 (pelvic fused kidney) 
+  c. 마제철신 (말굽콩팥, horseshoe kidney) 
+    
+- 
+Horseshoe kidney (마제철신, 말굽콩팥) 
+∙ 
+fused renal segment across midline by a isthmus  
+∙ 
+cf) isthmus(협부) : solid mass or thin strip of parenchyma or dense band of fibrous tissue 
+∙ 
+대부분이 하극에서 융합하며 (95%) 혈관계가 복잡하다. 
+∙ 
+수신증이 흔하다. (원인: isthmus or aberrant vessels) 
+∙ 
+대개는 증상이 없으나 합병증으로 발견된다.
+
+=== p.4 ===
+∙ 
+합병증 
+(1)요로감염, infection (30%)   
+(2) 요로돌, calculus (20%)   
+(3) 물콩팥증 (hydronephrosis)      
+∙ 
+동반기형: hypospadias (요도밑열림증) and cryptorchidism (잠복고환증) in 4% 
+∙ 
+진단 
+- 
+요로조영술 : 콩팥축이 아래쪽에서 교차한다. (특징적인 소견) 
+- 
+전산화단층촬영: 협부를 확인한다. 
+- 
+신주사 (renal scan) 
+∙ 
+치료  
+- 
+합병증의 치료 
+- 
+연결결합절개술 (symphysiotomy) 
+ 
+II. 낭종성 신질환 (Cystic disease of the kidney) 
+콩팥은 낭종이 가장 잘 발생하는 기관 중의 하나로 낭종의 수 위치, 임상적인 양상은 개개의 
+병에 따라 다르지만 낭종 자체의 조직학적인 모양은 유사하다. 
+ 
+1. 분류  
+* 유전성 (Genetic) 
+   1) infantile polycystic disease (autosomal recessive) 
+   2) adult polycystic disease (autosomal dominant) 
+3) multiple malformation syndrome with renal cysts  
+     a. tuberous sclerosis 
+     b. von Hippel-Lindau dis. 
+* 비유전성 (Non-Genetic) 
+   1) multicystic kidney (multicystic dysplastic kidney) 
+   2) benign multilocular cyst (cystic nephroma) 
+   3) simple cyst 
+   4) medullary sponge kidney 
+5) acquired renal cystic disease 
+   6) parapelvic cyst  
+ 
+2. 상염색체우성다낭신, 성인형다낭신, 보통염색체우성소질 뭇주머니콩팥  
+(Autosomal dominant polycystic kidney disease, ADPKD) 
+- 
+보통염색체우성 형식으로 유전 
+- 
+부모 중 한명이 환자이면 자녀의 50%가 이환 된다.
+
+=== p.5 ===
+- 
+빈도: 500명중 1명, 혈액투석환자의 10-15%가 이에 해당  
+- 
+거의 항상 양측으로 나타난다. (95%) 
+- 
+진행성으로 콩팥기능의 상실이 온다 (60대에 50% 정도) 
+- 
+60%에서 고혈압 발생  
+- 
+대개 40세 이전에는 증상이 없는 경우가 많으며 합병증으로 발견된다. 
+  1) back or flank pain  
+    2) bilateral flank mass (64%) 
+    3) hypertension (60-70%) 
+    4) hematuria (50%) 
+    5) pyelonephritis 
+- 
+진단 
+  1) 가족력을 조사한다. 
+2) History and physical examination 
+  3) 요로조영술, 초음파검사, 전산화단층촬영 
+- 
+치료 
+1) 합병증의 치료: 고혈합, 요로감염, 요로돌, 급성통증의 치료 
+2) 혈액투석이나 콩팥이식 
+ 
+3. 상염색체열성다낭신, 유아형다낭신, 보통염색체열성소질 뭇주머니콩팥 
+(Autosomal recessive polycystic kidney disease) 
+- 
+6p21.1-p12에 위치하는 유전자의 이상으로 발현 
+- 
+매우 드물며 (4만명 중 1명) 대개 영유아기 (생후 2개월내)에 신부전으로 사망한다. 
+- 
+장기생존자에게는 congenital hepatic fibrosis (간섬유화증)가 더 문제가 되는 경우가 많다. 
+ 
+4. 해면신 (속질해면콩팥, Medullary sponge kidney) 
+- 
+정의: cystic dilatation of the renal collecting tubules (콩팥유두에 발생) 
+- 
+confined in renal medulla (콩팥수질)  
+- 
+bilaterally in 80% 
+- 
+합병증으로 인한 요로영상검사에서 우연히 발견된다. 
+- 
+합병증 
+  1) renal colic due to calculi (most common) 
+  2) infection 
+  3) gross hematuria 
+- 
+진단 : 요로조영술 
+  1) grape-like clusters of cysts filled with medium 
+  2) pericaliceal pyramidal calcification
+
+=== p.6 ===
+- 
+치료: 합병증의 치료 
+ 
+5. 단순신낭종 (단순콩팥낭종, Simple renal cyst) 
+- 
+가장 흔한 형태로 나이가 들수록 빈도가 증가한다. (50세에 50%) 
+- 
+양성질환으로 대개 경과만 관찰하지만 증상이 있을 경우에는 치료의 대상이 된다. 
+- 
+증상: 옆구리 통증, 고혈압, 위장관증상, 요로막힘 등 
+- 
+진단: 대부분 우연히 발견된다. 
+- 
+Bosniak (1986) classification (Grade I to IV) 
+낭종의 내부구조가 균일하지 않거나 격막이 있고 두꺼우며 석회화를 동반하는 
+경우에는 악성종양일 가능성을 배제하여야 한다. 
+- 
+치료 
+1) observation (Bosniak type I & II, asymptomatic) 
+2) 흡인고정술 (interventional cyst ablation) 
+  3) 개창술 (window operation, marsupialization) 
+4) nephrectomy (Bosniak type III & IV)  
+ 
+6. 다낭성이형성신 (다낭형성이상콩팥, Multicystic dysplastic kidney) 
+- 
+전체이형성신에 낭종이 생긴 형태로 대개 한쪽에만 발생한다. 
+- 
+원인: unknown 
+1) faulty union of the nephron and the collecting system 
+2) secondary to ureteral obstruction, reflux, posterior urethral valve 
+- 
+병리학적으로·primitive duct를 확인한다. 
+- 
+정상적인 콩팥실질이나 배설관은 존재하지 않는다. (콩팥기능이 없음) 
+- 
+동반기형: 반대쪽 신우요관협착 (3-12%) 요관방광역류 (18-43%) 
+- 
+신생아의 흔한 복부 종물로 타 질환과 감별이 중요하다. 
+- 
+수신증과 감별이 중요 
+  (1) 초음파검사 
+  (2) DMSA 콩팥스캔 - no functioning renal mass 
+ 
+- 
+감별진단 
+                   수신증           vs      다낭성이형성신 
+    a. P/Ex.       smooth                   cluster of grapes 
+    b. US         communication(+)          communication (-) 
+    c. scan        function (+)                function (-) 
+ 
+- 
+치료: no treatment or nephrectomy

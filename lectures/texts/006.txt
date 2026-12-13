@@ -1,0 +1,242 @@
+=== p.1 ===
+신질환의핵의학
+⚠ 이미지 슬라이드 (텍스트 적음 — 원본 PDF 직접 확인 필요)
+
+=== p.2 ===
+수업성과
+1.
+Tc-99m 표지DTPA, MAG3, DMSA 신장스캔의원리를설명한다(1-1-1)
+2.
+Tc-99m DTPA와MAG3 신장스캔의정상소견을설명한다(1-1-2)
+3.
+정상신기능곡선의소견을설명한다(1-1-2)
+4.
+Tc-99m DTPA와MAG3 이뇨신장스캔과신기능곡선을보고요로폐쇄를
+진단한다(1-3-4)
+5.
+Captopril renal scan의원리와영상소견을설명한다(1-3-4)
+6.
+신우신염의Tc-99m DMSA 신장스캔소견을설명한다(1-3-4)
+7.
+방광요관역류의진단을위한방사성핵종방광촬영술의장점을설명한다
+(1-3-4)
+
+=== p.3 ===
+NUCLEAR MEDICINE IN NEPHROLOGY & 
+UROLOGY
+• 신피질영상
+• Tc-99m DMSA scan
+• 하부요로영상
+• Radionuclide voiding 
+cystography
+• 이뇨신장스캔
+▫Tc-99m DTPA renal scan 
+▫Tc-99m MAG3 renal scan
+▫Captopril Tc-99m DTPA 
+renal scan
+
+=== p.4 ===
+Renal physiology for excretion
+99mTc-DTPA
+99mTc-MAG3
+
+=== p.5 ===
+Radiopharmaceuticals for renal scan
+
+=== p.6 ===
+Renal Function Measurements
+⚠ 이미지 슬라이드 (텍스트 적음 — 원본 PDF 직접 확인 필요)
+
+=== p.7 ===
+Diuretic Renal Scan
+⚠ 이미지 슬라이드 (텍스트 적음 — 원본 PDF 직접 확인 필요)
+
+=== p.8 ===
+Tc-99m DTPA
+•사구체여과약제
+•사구체여과율의영상화및정량화
+- Excreted primarily by Glomerular Filtration (95%)
+- Excellent for the visualization of the  pelvocalyceal
+system (ideal for the evaluation of obstructive 
+uropathy)
+- Poor image in case of renal dysfunction
+
+=== p.9 ===
+Tc-99m MAG3
+•신세뇨관약제
+- 신장에서의추출율: DTPA의3배
+- 신장/  배후방사능비: DTPA 의약2배
+- Better to evaluate functionally impaired kidneys
+
+=== p.10 ===
+Tc-99m DTPA 이뇨신장스캔
+•
+검사방법
+-
+Tc-99m DTPA 주사후적절한시간에lasix를주사하고
+time-activity curve로부터반감기를계산한다.
+•
+적응증
+-
+DDx. obstructive & non-obstructive hydronephrosis
+-
+Obstruction site의확인
+-
+수술후치료효과판정및경과관찰
+•
+진단성능
+-
+Sensitivity: ~100% / Specificity: 78~94%
+-
+위음성: 저강도폐쇄
+-
+위양성: 신생아, 신기능저하,탈수, full bladder
+
+=== p.11 ===
+Time-Activity Curve (TAC)
+⚠ 이미지 슬라이드 (텍스트 적음 — 원본 PDF 직접 확인 필요)
+
+=== p.12 ===
+Perfusion phase
+⚠ 이미지 슬라이드 (텍스트 적음 — 원본 PDF 직접 확인 필요)
+
+=== p.13 ===
+Uptake and Excretory phase
+⚠ 이미지 슬라이드 (텍스트 적음 — 원본 PDF 직접 확인 필요)
+
+=== p.14 ===
+Interpretation of dynamic renal scan
+
+=== p.15 ===
+Renogram
+⚠ 이미지 슬라이드 (텍스트 적음 — 원본 PDF 직접 확인 필요)
+
+=== p.16 ===
+상대신기능
+⚠ 이미지 슬라이드 (텍스트 적음 — 원본 PDF 직접 확인 필요)
+
+=== p.17 ===
+Factors
+⚠ 이미지 슬라이드 (텍스트 적음 — 원본 PDF 직접 확인 필요)
+
+=== p.18 ===
+Pathophysiology of obstructive uropathy
+
+=== p.19 ===
+F/52, Rt hydronephrosis
+Perfusion
+
+=== p.20 ===
+Excretory
+⚠ 이미지 슬라이드 (텍스트 적음 — 원본 PDF 직접 확인 필요)
+
+=== p.21 ===
+Lasix
+⚠ 이미지 슬라이드 (텍스트 적음 — 원본 PDF 직접 확인 필요)
+
+=== p.22 ===
+Renogram
+⚠ 이미지 슬라이드 (텍스트 적음 — 원본 PDF 직접 확인 필요)
+
+=== p.23 ===
+Captopril renal scan
+⚠ 이미지 슬라이드 (텍스트 적음 — 원본 PDF 직접 확인 필요)
+
+=== p.24 ===
+Captopril Tc-99m DTPA Renal scan
+
+=== p.25 ===
+검사방법및소견
+• 검사방법
+- 검사전준비: captopril-2일전, enalapril-7일전, diruetics-7일전에중단
+• 소견
+- Basal scan: Normal or Delayed excretion due to decreased filtration fraction and flow
+- Captopril scan: Delayed cortical transit, Decreased renal function
+- Renogram: Captopril 투여전후의상대사구체여과율비를측정하고,   Tmax의변화를
+확인한다.
+- Low specificity/Sensitivity(50-60%): Chronic pyelonephritis, renal vein thrombosis, 
+ureteral  obstruction, 양쪽신장깊이의차이
+
+=== p.26 ===
+Basal scan
+⚠ 이미지 슬라이드 (텍스트 적음 — 원본 PDF 직접 확인 필요)
+
+=== p.27 ===
+Captopril scan
+⚠ 이미지 슬라이드 (텍스트 적음 — 원본 PDF 직접 확인 필요)
+
+=== p.28 ===
+⚠ 이미지 슬라이드 (텍스트 적음 — 원본 PDF 직접 확인 필요)
+
+=== p.29 ===
+Basal scan
+⚠ 이미지 슬라이드 (텍스트 적음 — 원본 PDF 직접 확인 필요)
+
+=== p.30 ===
+Captopril scan
+⚠ 이미지 슬라이드 (텍스트 적음 — 원본 PDF 직접 확인 필요)
+
+=== p.31 ===
+DMSA renal scan
+⚠ 이미지 슬라이드 (텍스트 적음 — 원본 PDF 직접 확인 필요)
+
+=== p.32 ===
+Tc-99m DMSA
+⚠ 이미지 슬라이드 (텍스트 적음 — 원본 PDF 직접 확인 필요)
+
+=== p.33 ===
+⚠ 이미지 슬라이드 (텍스트 적음 — 원본 PDF 직접 확인 필요)
+
+=== p.34 ===
+F/2
+⚠ 이미지 슬라이드 (텍스트 적음 — 원본 PDF 직접 확인 필요)
+
+=== p.35 ===
+⚠ 이미지 슬라이드 (텍스트 적음 — 원본 PDF 직접 확인 필요)
+
+=== p.36 ===
+M/1
+⚠ 이미지 슬라이드 (텍스트 적음 — 원본 PDF 직접 확인 필요)
+
+=== p.37 ===
+Radionuclide voiding 
+cystography
+
+=== p.38 ===
+Radionuclide voiding cystography
+1. 간접방사성동위원소배뇨방광조영술
+- 배뇨중, 배뇨후역류관찰이가능
+- 그러나방광을채울때나타나는역류는못찾는다.
+- 방광요관역류환자중20%에서는방광충만시에만
+역류관찰가능.
+2. 직접방사성동위원소배뇨방광조영술
+
+=== p.39 ===
+⚠ 이미지 슬라이드 (텍스트 적음 — 원본 PDF 직접 확인 필요)
+
+=== p.40 ===
+⚠ 이미지 슬라이드 (텍스트 적음 — 원본 PDF 직접 확인 필요)
+
+=== p.41 ===
+F/5
+⚠ 이미지 슬라이드 (텍스트 적음 — 원본 PDF 직접 확인 필요)
+
+=== p.42 ===
+Voiding cystourethrography와비교
+• 진단적예민도가높다
+- 역류가intermittent하게발생할수있으며, 핵의학적검사는
+continuous monitoring 이가능하다. 
+- 그러나하부요로에국한된역류를놓칠수가있다. 
+• 방사선피폭량이적다
+
+=== p.43 ===
+Voiding cystourethrography와비교
+• 반복하여추적검사가가능하다.
+• 방광및하부요료계의해부학적구조이상을찾기어렵다.
+• 잔류요량, 총방광용적, 역류량, 역류발생시방광용적을구할
+수있다. 역류발생시방광용적이serial follow-up에서점점
+증가하면역류가자연적으로호전될가능성이많아진다.
+
+=== p.44 ===
+감사합니다
+⚠ 이미지 슬라이드 (텍스트 적음 — 원본 PDF 직접 확인 필요)

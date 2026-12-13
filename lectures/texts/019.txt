@@ -1,0 +1,213 @@
+=== p.1 ===
+폐색성 요로질환 (막힘요로병증) 
+ 
+비뇨기과 이상철 
+ 
+수업성과  
+1. 방광이하 폐색시 일어나는 방광의 변화를 단계적으로 기술하고, 이때 나타날 수 있는  
+증상을 기술할 수 있다. (1-1-1) 
+2. 하부요로 폐색시 일어나는 집뇨계 (신배, 깔대기, 요관)의 변화를 설명할 수 있다. (1-1-1) 
+3. 요로막힘의 치료원칙을 설명할 수 있다. (2-1-1) 
+4. 요로막힘이 교정된 후 나타날 수 있는 이뇨현상을 설명할 수 있다. (1-3-4)  
+5. 요로막힘을 일으킬 수 있는 흔한 질환을 나열하고 감별진단을 위해 필요한 검사를  
+   설명할 수 있다. (3-2-1)  
+ 
+** 정의 
+- 콩팥은 체내의 수분, 전해질 또는 대사산물을 배설을 조절하여 생체 항상성을 유지시키는 
+기능을 한다.  
+- 소변이 생성되고 통과하여 배설되는 계통을 요로라 한다. 
+- 어떠한 원인으로 요로에 막힘이 발생하고 이로 인하여 요로계통에 변화가 오는 현상을 
+막힘요로병증 (obstructive uropathy)이라 한다.  
+ 
+I. 원인  
+** 폐색의 분류 (Classification) 
+(1) 원인에 따른 분류 
+- 선천성 vs 후천성 
+- 내인성 vs 외인성 (intrinsic vs extrinsic) 
+(2) 폐색의 기간 (duration) : 급성 vs 만성 
+(3) 폐색의 정도 (degree) : 부분적 vs 완전 (partial vs complete) 
+(4) 폐색의 부위 (level): 상부 혹은 하부 
+(5) 폐색의 기전 (mechanism): 기능적 vs 기계적 (functional vs anatomical) 
+ 
+1. 기능적 막힘
+
+=== p.2 ===
+- 해부학적 막힘이 없어도 요류 (urine flow)의 장애가 있을 수 있는데 이를 기능적 
+막힘이라고 하며, 기능적 막힘이 진행되면 이차적으로 기계적 막힘을 일으키게 된다.  
+ 
+(1) 요관의 연동운동장애 (disturbance of the peristaltic movement of the ureter)  
+a) 선천성 요관신우이음부 폐색 (congenital UPJ obstruction) 
+b) 선천성 거대요관증 (congenital megaureter) 
+(2) 방광요관역류 (vesico-ureteral reflux) -VUR 
+(3) 신경인성방광  
+ 
+2. 기계적 막힘  
+    
+(1) 내인병 (intrinsic disease):  
+a) 요로결석  
+b) 종양  
+c) 염증성 혹은 선천성 협착  
+d) 후부요도판막 (posterior urethral valve), 원위요도구협착증 (distal urethral stenosis) 
+e) 전립선비대증 
+  
+(2) 외인병 (extrincsic disease):  
+a) 요관주위의 염증, 종양, 섬유증식증  
+b) 혈관성원인 
+-- 이행혈관 (aberrant vessels), 대정맥뒤요관 (retrocaval ureter) 등 
+c) 복막뒤 종양 (retroperitoneal tumor)  
+d) 특발성후복막섬유증 (idiopathic retroperitoneal fibrosis)  
+e) 임신 (Pregnancy) 
+f) 자궁탈출 (Uterine prolapse)  
+g) 의인성 (Iatrogenic ureteral ligation) 
+ 
+II. 병리 및 병인  
+ 
+1. 신장 
+- 폐색의 정도, 부위, 기간 및 신우의 해부학적 특성에 의존한다. 
+- 막힘의 부위가 위쪽일수록 신손상이 빠르다.
+
+=== p.3 ===
+- 신장외신우(extrarenal pelvis) > 신장내신우(intrarenal pelvis) 
+ 
+(1) 신배 (calyx)의 변화  
+- 가장 먼저 변화가 일어난다 
+- 포도잔 모양의 패임(calyceal cupping)의 소실  
+- 천장(fornix)의 끝이 무뎌짐 (forniceal blunting) 혹은 곤봉형(clubbing)  
+ 
+(2) 신장 실질의 손상 (기전) 
+a) 역압(back pressure) -> 압박 위축(compression atrophy)  
+b) 콩팥피흐름의 변동으로 인한 국소적 허혈위축(ischemic atrophy) 
+ 
+** 막힘 부위 상부에 정체되어 있는 요의 역류 
+a) 신우림프관역류 (pyelolymphatic reflux),  
+b) 신우세관역류 (pyelotubular reflux) 
+c) 신우간질역류 (pyelointerstitial reflux) 
+d) 신우정맥역류 (pyelovenous reflux)  
+ 
+** 역류의 기능 
+- 폐색된 요의 역류 현상은 신우 내의 압력을 감소시켜  
+- 신장 기능을 보존시키는 역할을 하나 시간이 경과하면  
+- 이러한 평형상태가 깨어지면서 기능의 소실을 초래한다.   
+ 
+(3) 막힘에 의한 신장 기능의 변화  
+- 역압↑ → 토리여과압 ↓ → GFR ↓ & 콩팥세관의 위축 → 콩팥세관의 소변농축능력 ↓  
+- 역압↑ → 콩팥실질의 압박 & 혈관의 수축 → 콩팥피 흐름 ↓  
+- 막힘   → 요중 urea는 계속 흡수 (urine Urea/Cr ↓)   
+- 반대측 신장의 보상비대 (compensatory hypertrophy)  
+ 
+2. 요관  
+ 
+(1) 보상기(compensation stage): 요관근육층의 비대 
+(2) 보상실패기(decompensation stage): 수축력의 소실 
+ 
+3. 방광
+
+=== p.4 ===
+(1) 보상기  
+- 폐색으로 인한 배뇨장애를 극복하기 위한 변화가 일어나며 완전 배뇨가 가능하다 
+- 초기에는 막힘으로 인한 배뇨장애를 극복하기 위하여 방광의 수축력이 항진되고 
+방광근육이 두꺼워진다.  
+- 이를 잔기둥형성 (trabeculation)이라 한다. 막힘이 진행되면 근육다발사이의 점막이 
+밖으로 돌출되는데 이를 작은주머니 (cellule)라고 부른다.  
+- 작은주머니가 커지면 주머니 (saccule)가 되고 더 진행되면 곁주머니 (diverticulum)를 
+형성하게 된다.  
+- 나아가 삼각부가 비후되면 요관방광이음부에서 요흐름의 장애가 초래되어 물콩팥증을 
+일으키게 된다.  
+ 
+(2) 보상실패기  
+- 장기간 방광이행부폐색이 진행되면 방광은 늘어나 수축력이 떨어져서 긴장없음증상태 
+(atonic bladder)가 되며 배뇨는 불완전하게 되어 다량의 잔뇨 (residual urine)가 방광에 
+남게 된다.  
+ 
+4. 요도  
+- 요도의 막힘은 몸쪽요도의 확장을 초래하며 전립샘관(prostatic duct)도 확장된다.  
+- 요도벽은 얇아지고 감염이 수반되면 고름집을 형성하여 자연 파열되어 요도피부샛길 
+(urethrocutaneous fistula)를 형성한다.  
+- 또한 요가 정관을 따라 역류하여 부고환염  (epididymitis)을 일으키기도 한다.  
+ 
+ 
+III. 증상  
+ 
+1. 상부요로 
+- 통증: 급성상부요로 막힘의 가장 흔한 증상은 옆구리동통이다. 이것은 콩팥깥대기, 
+요관의 확장과 콩팥피막의 긴장으로 인하여 발생한다. 
+- 혈뇨 및 위장관 증상이 나타날 수 있다  
+- 감염이 동반되면 발열, 오한, 혼탁뇨 등이 발생한다. 
+ 
+2. 하부요로:  배뇨증상(LUTS)이 나타난다. 
+(1) 자극증상: 빈뇨 (frequency), 요절박 (urgency), 후중감 (tenesmus), 야간뇨 (nocturia)
+
+=== p.5 ===
+(2) 막힘증상: 약한요흐름 (weak stream), 배힘주기 (straining voiding), 소변주저 (hesitancy) 
+(3) 배뇨후지림 (postvoiding dribbling) 
+(4) 혈뇨 (hematuria), 요정체 (retention), 혼탁뇨 (cloudy urine), 배뇨통 
+3. 감염 
+ - 요로감염이 쉽게 생기고 재발되면 적절한 항균제로 치료해도 잘 낫지 않는다.  
+4. 요복수 
+- 소아의 뒤요도판막으로 인한 막힘에서 신배의 천장(fornix)를 통해 소변이 유출되면 
+요복수(urinary ascites)를 일으킬 수 있다.  
+ 
+5 요독증  
+ 
+IV. 진단  
+1. 병력 및 신체 검사   
+2. 혈액검사, 소변검사, 콩팥기능 검사 
+3. 영상진단 
+(1) 신장요관방광단순촬영 (KUB)  
+(2) 배설요로조영술 (excretory urography: IVP)  
+(3) 역방향요로조영술 (retrograde urography : RGP)  
+(4) 정방향요로조영술 (antegrade urography : AGP)  
+(5) 방광요도조영술  
+(6) 배뇨중방광요도조영술 (voiding cystourethragraphy: VCU)  
+(7) 초음파촬영 및 전산화단층촬영  
+ 
+4. 핵의학검사
+
+=== p.6 ===
+(1) 이뇨성신장촬영술 (diuretic renography) 
+- furosemide 0.5 mg/kg IV → T1/2이 10분 이내면 정상, 20분 이상이면 폐색  
+(2) 신장동위원소 조영상 
+ 
+5. 기타특수 검사 
+(1) 방광경검사 (cystoscopy)  
+(2) 요역동학검사  
+(3) 신우관류시험(pelvis perfusion test: Whitaker test) 
+ 
+ 
+V. 합병증  
+(1) 감염 (폐색+감염+요석의 삼각 관계) – 농신증(pyonephrosis) 
+(2) 요로결석 형성  
+(3) 신장기능 상실  
+ 
+VI. 치료  
+ 
+1. 막힘의 제거  
+(1) 적응증 
+1) 조절되지않는 통증 (unresolved pain) 
+2) 발열:  Temperature ≥ 101°F : true urologic emergency 
+3) 심한 위장관증상 (Persistent nausea & vomiting) 
+4) 고도폐색 (High-grade obstruction) 
+5) BUN & Cr ↑ 및 요독증 발생시 
+(2) 치료방법 
+1) ESWL, URS, lithotripsy, endoscopic 
+2) 수술적 처치 
+3) 요로전환술 
+  - 신루설치술 (nephrostomy) 
+  - 요관피부문합술 
+  - 방광루설치술 (cystostomy)
+
+=== p.7 ===
+- 영구적 요로전환술 
+4) 신절제술 
+2. 통증조절: NSAIDs, narcotics 
+3. 항생제 투여 
+ 
+** 막힘 후 이뇨 (post-obstructive diuresis)  
+(1) 정의: 시간당 200ml 이상 
+(2) 기전 
+1) 생리적 이뇨: 막힘으로 인해 축적된 요소, 나트륨과 수분에 의하여 다뇨가 발생하게 
+되며 일부 사구체요세관의 경한 수분 농축능 장애에 의해서 발생한다. 대개의 환자에서 
+다뇨현상이 나타나다가 정상으로 회복되는 경우가 많으므로 수분섭취만으로 충분하지만 
+지속될 때는 치료는 세심한 관찰과 전해질검사 등이 필요하다.  
+2) 병적인 이뇨: 하부세뇨관의 손상(distal tubular damage)으로 저삼투성 이뇨와 나트륨 
+소실에 의한 병적인 반응으로 발생하며 소실된 나트륨을 보충해 주어야 한다.

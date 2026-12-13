@@ -1,0 +1,277 @@
+=== p.1 ===
+Won Tae Kim
+Chungbuk National University, 
+South Korea
+
+=== p.2 ===
+수업성과
+1. 요도카테터를넣어야하는적응증을설명할수있다. (1-2-1)
+2. 요도카테타의종류를열거하고크기와단위를설명할수있다. (1-2-1)
+3. 요도카테타의삽입방법을설명할수있다. (1-2-1)
+4. 비뇨기계용내시경의종류를열거할수있다. (1-2-1)
+5. 비뇨기계용절제경용도를설명할수있다. (1-2-1)
+6. 요도카테터의오랫동안유치할경우발생가능한합병증에대하여
+설명할수있다. (1-2-3)
+
+=== p.3 ===
+I. 요도카테터
+1. 적응증
+①급성또는만성요폐발생시방광내요배출
+②수술중이나수술후에요량을측정
+③요배양을위한요채취또는잔뇨량측정
+④요역동학검사나방광조영술과같은영상진단검사
+⑤방광암환자에서BCG나항암제의방광내도포
+⑥심한혈뇨가있는환자에서방광내세척및혈괴의제거
+
+=== p.4 ===
+I. 요도카테터
+2. 카테터의종류
+•
+카테터는크기, 형태, 재질, 내강의크기와유치방식에따라여러가지종류로
+구분됨
+직선으로된고무나라텍스재질의카테터는주로1회용도뇨를위해사용
+- 방광내세척이나혈괴제거또는방광내약물도포에는이상적이나실리콘
+재질에비해내구성이약하고장기간유치시요로감염이발생할위험이높은
+단점
+•
+크기
+①카테터의크기는통상외경으로표시함
+②단위: charrier’s French scale (Fr)로표시되며1Fr는0.33mm로30Fr는약
+10mm 정도의외경에해당함
+
+=== p.5 ===
+I. 요도카테터
+2. 카테터의종류
+•
+Number of lumen
+①Two-way catheter (두길카테터): 요배출을목적으로함
+②Three-way catheter (세길카테터): 방광내세척과요배출을목적으로함
+- 장기간카테터유치가필요한경우에는폴리카테터를사용함
+- 요배출이목적인때는외경이작은카테터를사용하는것인좋음
+- 성인에서는대개16-18Fr 카테터가사용됨
+
+=== p.6 ===
+I. 요도카테터
+A, Conical tip urethral catheter, one eye
+B, Robinson urethral catheter
+C, Whistle-tip urethral catheter
+D, Coude hollow olive-tip catheter
+E,
+Malecot
+self-retaining,
+four-wing
+&
+two-wing catheter (F)
+G, Pezzer self-retaining drain, open-end
+head, used for cystotomy drainage.
+H, Foley-type balloon catheter, balloon
+inflation (i), one for drainage (ii).
+I, Foley-type, three-way balloon catheter,
+infusion of irrigation solution (iii).
+
+=== p.7 ===
+I. 요도카테터
+• 요배출방법
+(가) 남성
+1. 음경과주위를넓게멸균제로소독한후멸균된방포를덮음
+2. 한손으로음경을가볍게잡아수직으로세워배꼽쪽으로향하게함.
+3. 다른손으로집게(forcep)을이용해서카테터의끝을잡고부드럽게삽입함.
+4. 바깥조임근부위에서약간의저항이느껴지나이부위통과후쉽게
+방광으로들어간다. 따라서바깥조임근부위를통과할때환자에게서서히
+심호흡을하게하여이완을유도하면삽입이용이해짐.
+
+=== p.8 ===
+I. 요도카테터
+5. 폴리카테터인경우카테터를끝까지밀어넣고풍선을부풀린후아랫배를
+눌러서요배출을확인함.
+6. 심한저항으로더이상삽입되지않으면무리하게밀어넣지말고
+요도협착을의심해야함.
+7. 집뇨할때는폐쇄식배출장치가요로감염을줄일수있다.
+8. 남성에서장기간카테터가필요한경우에는카테터를복부에고정시켜
+망울요도의급격한굴곡으로인한압박을방지하도록한다.
+a. 망울요도의압박은요도점막의허혈손상으로요도협착의원인이된다.
+9. 바깥요도구멍을청결하게관리하여요도분비물의배출을쉽게하고감염을
+막도록해야한다.
+
+=== p.9 ===
+I. 요도카테터
+(나) 여성
+음부를소독한후바깥요도구멍에서카테터를약4-5cm 정도만전진시키면
+방광안으로들어감
+
+=== p.10 ===
+Urethral Catheterization
+⚠ 이미지 슬라이드 (텍스트 적음 — 원본 PDF 직접 확인 필요)
+
+=== p.11 ===
+II. 내시경(Endoscopes)
+1. Composition
+(가) sheath, obturator, and telescope
+Rigid cystoscope
+A. Metal sheath
+B. Obturator 
+C. Bridge 
+D. Deflector system 
+E.
+Lens
+
+=== p.12 ===
+2. Types of telescopes
+(가) examining : cystoscope, urethroscope, ureterorenoscope
+(나) catheterizing
+(다) operating : visual internal urethrotome, resectoscope
+(라) photographing
+3. Instruments using with endoscopes
+(가) stone basket
+(나) electrode
+(다) biopsy forceps
+(라) scissors
+(마) Ellick evacuators
+II. 내시경(Endoscopes)
+
+=== p.13 ===
+Cystoscopy Introduction
+⚠ 이미지 슬라이드 (텍스트 적음 — 원본 PDF 직접 확인 필요)
+
+=== p.14 ===
+III. 요도확장및속요도절개술
+(Urethral dilation & internal urethrotomy)
+남성에서요도확장술은내시경을위치시키기위한전처치로시행되거나
+요도협착이나방광목협착의치료로사용됨
+1. 요도확장
+Bougies : calibration
+Sound : calibration, palpation and dilation of urethra
+Amplatz dilators or balloon expansion
+
+=== p.15 ===
+Bougies a boul
+⚠ 이미지 슬라이드 (텍스트 적음 — 원본 PDF 직접 확인 필요)
+
+=== p.16 ===
+Metal Sound
+⚠ 이미지 슬라이드 (텍스트 적음 — 원본 PDF 직접 확인 필요)
+
+=== p.17 ===
+Sound dilation
+⚠ 이미지 슬라이드 (텍스트 적음 — 원본 PDF 직접 확인 필요)
+
+=== p.18 ===
+Amplatz dilator & sheath set
+⚠ 이미지 슬라이드 (텍스트 적음 — 원본 PDF 직접 확인 필요)
+
+=== p.19 ===
+2. 속요도절개술
+- 요도협착이심하거나요도확장의방법으로실패한경우에시행
+- 요도를관찰할수있는0° 렌즈와절개용칼이부착된작동부분으로되어
+있는요도절개경을사용하여협착부위를찾아서흉터조직의층을칼로
+직접절개하는방법
+- 절개는주로12 방향으로시행함.
+III. 요도확장및속요도절개술
+(Urethral dilation & internal urethrotomy)
+
+=== p.20 ===
+Visual internal urethrotomy (VIU)
+
+=== p.21 ===
+Visual internal urethrotomy (VIU)
+
+=== p.22 ===
+IV. 방광요도경검사(Cystourethroscopy)
+1. 적응증
+- 외래또는수술실에서하부요로질환의진단과치료목적
+- 상부요로의병변에대한검사및처치
+- 가장흔한적응증은현미경적또는육안적혈뇨이며,
+요세포검사와조직검사에필요한검체를얻을수
+- 요도암이나방광암이의심되거나추적검사를위해, 비정상요세포검사
+소견, 상부요로의요로상피세포암의추적검사를위해, 재발성요로감염,
+요도협착, 하부요로증상등과같은배뇨장애시
+
+=== p.23 ===
+2. 내시경장비
+(가) Type: Rigid (경성), Flexible (연성)
+(나) Advantage of rigid cystourethroscopy
+- 관류액이빠르게유입되어시야가좋고보조기구들을삽입할수있는
+통로가굵고일직선으로되어있어다양한시술이가능
+(다) Advantage of flexible cystourethroscopy
+- 환자의통증이나불편감을줄일수있고, 다양한자세에서시술할수
+있을뿐아니라렌즈의방향을자유로이돌릴수있어서방광
+내부구조를골고루관찰
+IV. 방광요도경검사(Cystourethroscopy)
+
+=== p.24 ===
+Cystourethroscopy
+• 내시경장비
+–Type: Rigid (경성), Flexible (연성)
+
+=== p.25 ===
+Cystoscopy 동영상
+⚠ 이미지 슬라이드 (텍스트 적음 — 원본 PDF 직접 확인 필요)
+
+=== p.26 ===
+경성내시경
+• Advantage of rigid cystourethroscopy
+- Better optic
+- Large working channel
+- Larger lumen for water flow
+- Easy of manipulation and maintaining orientation
+
+=== p.27 ===
+연성내시경
+• Advantage of flexible cystourethroscopy 
+- Greater comfort for patient
+- Ability to perform the procedure with the patient supine position
+- Ease of passing the instrument over an elevated neck
+- Ability to inspect to at any angle with deflection of tip of instrument
+
+=== p.28 ===
+V. 요관카테터(Ureteral Catheter)
+1. Type: Double-J, cone-tip, balloon 카테터, 등
+2. 적응증
+역행성신우조영술, 상부요로의요세포검사나요배양검사를위한요채취,
+요관카테터유치등을위해시행되며, 내인성또는외인성압박에의한
+요관폐색시에요배출을위한요관부목Double-J stent의유치를위해서도
+시행
+
+=== p.29 ===
+Ureteral catheters
+Commonly used ureteral catheters, from top
+to bottom, have round, olive, spiral, and
+conical or "bulb" tips.
+Double-J catheter
+
+=== p.30 ===
+D‐J stent 동영상
+⚠ 이미지 슬라이드 (텍스트 적음 — 원본 PDF 직접 확인 필요)
+
+=== p.31 ===
+RGP: 역행성요로조영술
+⚠ 이미지 슬라이드 (텍스트 적음 — 원본 PDF 직접 확인 필요)
+
+=== p.32 ===
+VI. 경요도수술(Transurethral surgery)
+요도경유절제경은아래요로에발생한병변을제거하기위해제작된기구임
+1. Type of transurethral surgery
+- Transurethral resection of prostate (TUR-P)
+- Transurethral resection of bladder tumor (TUR-BT)
+- Visual internal urethrotomy (VIU)
+- Transurethral incision of prostate (TUI-P)
+- 기타: VLAP, TUNA, TUMT
+
+=== p.33 ===
+VI. 경요도수술(Transurethral surgery)
+
+=== p.34 ===
+TURP 동영상
+⚠ 이미지 슬라이드 (텍스트 적음 — 원본 PDF 직접 확인 필요)
+
+=== p.35 ===
+TURB 동영상
+⚠ 이미지 슬라이드 (텍스트 적음 — 원본 PDF 직접 확인 필요)
+
+=== p.36 ===
+TURB 동영상
+⚠ 이미지 슬라이드 (텍스트 적음 — 원본 PDF 직접 확인 필요)
+
+=== p.37 ===
+Thank you for your attention!
+⚠ 이미지 슬라이드 (텍스트 적음 — 원본 PDF 직접 확인 필요)

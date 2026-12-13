@@ -1,0 +1,378 @@
+=== p.1 ===
+방광, 요관 질환 (소아비뇨기과 II) 
+ 
+ 
+비뇨기과 윤석중 
+단원성과 
+비뇨생식기계의 태생학적 발생과정을 이해하고 중요한 기형과 기타 소아질환의 종류를 알고 
+이들의 진단과 치료방법을 설명한다.(3-2-2) 
+ 
+수업성과 
+1. 요관방광 이행부의 구조 및 정상 배뇨시 역류가 일어나지 않는 기전을 
+설명한다.(1-1-1) 
+2. 방광요관 역류를 초래할 수 있는 원인을 열거한다.(1-3-3) 
+3. 방광요관역류가 신장에 초래할 수 있는 변화를 기술한다.(1-4-4) 
+4. 방광요관 역류의 영상 진단법을 열거한다.(3-1-1) 
+5. 방광요관 역류환자의 내과적 및 외과적 치료의 적응증을 설명한다.(3-2-2) 
+6. 야뇨증의 주요원인을 열거하고 그에 따른 치료방법을 계획한다.(3-2-2) 
+7. 소아 배뇨장애의 증상을 열거하고 그 기전을 설명한다.(1-4-4)
+
+=== p.2 ===
+소아에서 요로 질환의 특징 (Genitourinary presentation) 
+ 
+- 증상이 비특이적이다. 
+In newborn 
+In childhood 
+In adolescence 
+·abnormality of voiding 
+·abdominal mass 
+·abnormal genitalia 
+·pain 
+·fever 
+·voiding dysfunction 
+·hematuria and incontinence 
+·sexual abuse 
+·stress hematuria 
+·ambiguous genitalia 
+ 
+- 주로 요로의 기형과 관련이 있다. 
+- 산전초음파의 사용으로 조기 발견이 증가하였다. 
+- 요로 기형이 있을 경우 다른 장기에도 이상이 발견될 수 있다. 
+- 요로의 발생 과정을 이해하여야 한다. 
+ 
+I. 요관신우이행부폐색 (Ureteropelvic junction obstruction) 
+ 
+- 가장 흔한 선청성 요관막힘병으로 물콩팥증으로 진단된다. 
+- 남자에서 흔하고 (M:F=5:2) 좌측에 호발한다.  
+- 양측성으로 울 수 있다. (10-15%)  
+ 
+1. 원인  
+ 
+내인성 
+외인성 
+a. dyskinetic segment                
+b. valvular mucosal folds            
+c. persistent fetal convolution        
+d. ureteral polyp 
+e. high inserted ureter 
+a. aberrant vessels 
+b. fibrous band 
+c. VUR 
+ 
+ 
+2. 동반기형 (Associated anomalies) 
+  a. 대측신의 이형성신  
+  b. 방광요관역류 : 15-40%  
+ 
+3. 증상 : 산전초음파의 보급으로 대부분 증상 없이 출생 전에 진단된다. 
+  a. asymptomatic mass (50%) 
+  b. failure to thrive, infection (30%) 
+  c. hematuria (25%)
+
+=== p.3 ===
+d. 기타 식욕부진, 고혈압, 구토, flank pain 등이 나타난다. 
+ 
+4. 진단적 검사  
+  a. 초음파검사 (산전초음파가 보편화됨) 
+  b. 배설요로조영술,. 역행성요로조영술 (역방향깔대기조영술) 
+  c. 배뇨방광요도조영술 (VCUG) 
+  d. diuretic DTPA scan (이뇨콩팥스캔) 
+ 
+5. 치료 : 추적관찰 및 수술적치료 
+1) 목적: preservation of renal function 
+2) 수술 
+  (1) 절단식신우성형술 (dismembered Pyeloplasty) 
+(2) 수술의 indication 
+: 신기능 감소, 심한 수신증, 양측 수신증, 감염, 요로결석 등 증상을 초래하는 경우 
+(3) 증상이 없고 신기능이 보존되어 있으면 수술 없이 추적관찰.  
+이 경우 약 20-25%에서 수술이 필요 
+  (3) 수술의 원칙 
+    a. funnel shaped reconstruction 
+    b. dependant position 
+    c. adequate drainage 
+    d. watertight anastomosis 
+ 
+ 
+II. 중복요관 (Ureteral duplication) 
+- 병인 
+  a. development of two ureteral buds 
+  b. early division or splitting of single ureteral bud (Y type)   
+- 형태: complete, incomplete, inverse (inverted Y) 형태로 구분한다. 
+- 빈도: 0.8-0.9% of a autopsy series 
+- 여성에서 흔하며 양쪽에서 생길 수도 있다. 
+- 임상증상 및 특징: 대부분 증상이 없이 우연히 발견된다. 
+  a. 지속성 재발성 요로감염이 가장 흔하다. 
+  b. 방광요관역류 (Weigert-Meyer 법칙) 
+  c. 요관꽈리 (ureterocele): frequently coexist 
+  d. 요관요관역류 (ureteroureteral reflux, yo-yo phenomenon) 
+- 진단: 초음파, 배설요로조영술, 배뇨방광요도조영술, 콩팥스캔 등.
+
+=== p.4 ===
+- 치료: 변수가 많아 수술적 치료의 결정과 방법은 다양하다.  
+  a. surgical repair for obstruction or reflux 
+  b. heminephroureterectomy 
+ 
+III. 요관류 (요관꽈리, Ureterocele) 
+- 정의: 요관 끝 부분이 방광안에서 낭종 모양으로 확장된 형태\ 
+ (cystic dilatation of intravesical submucosal ureter) 
+- 이소성요관류 (딴곳요관꽈리)가 방광내요관꽈리보다 4배 더 흔하다. 
+- 단일요관에서는 방광내요관꽈리가 중복요관에서는 딴곳요관꽈리가 흔하다. 
+- 여아가 남아보다 7배 더 많다 
+- 10-15%에서는 양측성으로 온다 
+- 증상 
+  a. flank pain 
+  b. stone related 
+  c. urinary retention 
+  d. incontinence 
+- 진단 
+  a. 초음파검사 
+  b. 배설요로조영술: cobra head appearance or spring onion filling outline in bladder 
+  c. 배뇨방광요도조영술 : 필수검사 
+ 
+- 치료: 상황에 따라 선택한다. 
+  a. transurethral incision 
+  b. ureterocelectomy with ureteroneocystostomy 
+  c. nephroureterectomy 
+ 
+IV. 이소성요관 (딴곳요관, Ectopic ureteral orifice) 
+- 대부분 요관류나 중복요관과 관련되어 나타난다.  
+- 증상 
+  a. incontinence in female 
+  b. infection - pyelonephritis, epididymitis 
+  c. vesicoureteral reflux 
+ 
+(cf) 남녀의 차이 
+  a. in boy : no incontinence but epididymitis
+
+=== p.5 ===
+- open into posterior urethra, vas deferens, epididymis, or seminal vesicles. 
+  b. in girl : incontinence 
+     - opened in urethra or just adjacent to external urethral meatus, vagina, perineum. 
+- 진단 
+  a. 초음파검사와 배설요로조영술 : suggestive clue 
+  b. 방광요도경검사 
+  c. 역방향깔대기조영술 (retrograde pyelography) 
+  d. 콩팥스캔 
+  e. 전산화단층촬영, 자기공명영상 등 
+- 치료  
+  a. ureteroneocystostomy in uninfected cased 
+  b. nephroureterectomy 
+ 
+V. 요관 위치의 기형 (Abnormal type of ureteral position) 
+1. 하대정맥후요관 (아래대정맥뒤요관, Retrocaval ureter, Circumcaval ureter) 
+- persistence of Rt. subcardinal vein 
+- 20-30대에 증상이 나타나며 옆구리통증, 요로감염, 혈뇨 등이 초래된다. 
+- 치료는 요관끝끝연결술 (ureteral end to end anastomosis)를 시행한다. 
+2. 엉덩동맥뒤요관 (Retroiliac ureter) 
+ 
+VI. 거대요관 (큰요관증, Megaureter) 
+·분류 
+  a. 폐색성(막힘성, obstructing) 
+  b. 역류성(refluxing) 
+  c. 비폐색비역류성(비역류-비막힘, non-obstructing non-refluxing) 
+ 
+1. 페색성 거대요관 (Obstructive megaureter) 
+- 여자와 좌측에 호발 
+- 대측 신장의 무형성이나 이형성을 동반 : 10-15% 
+- 원인: failure of the distal ureter to transmit the normal peristaltic wave (adymanic segment) 
+- 증상  
+  a. infection 
+  b. fever 
+  c. abdominal pain d. 
+  d. hematuria
+
+=== p.6 ===
+e. stone 
+- 진단 
+  a. 요로조영술 
+  b. 역행성요로조영술 
+  c. 이뇨콩팥스캔 (diuretic perfusion study) 
+- 치료: ureteral reimplantation (요관방광재이식술) +/- ureteral tailoring (요관재단술) 
+       50%에서 확장 요관이 자연소실되므로 신기능 저하가 없고 무증상인 경우 추적관찰 
+ 
+2. 역류성 거대요관 
+ 
+VII. 방광외번증 (방광뒤집힘증, Exstrophy of bladder) 
+  complete ventral defect of the urogenital sinus and the overlying skeletal system 
+1. 병리 
+  1) cloacal exstrophy -rare  
+  2) classical exstrophy - common  
+  3) supravesical fissure or glandular epispadias 
+ 
+2. 증상 
+  1) 만성적인 요로감염 
+  2) 수신증 
+  3) waddling gait (separated pubic bone) 
+  4) 직장탈장 
+  5) 방광의 섬유화 및 용적감소 (vesical fibrosis with small capacity) 
+ 
+3. 진단 : inspection 
+4. 치료  
+  1) reconstructive operation 
+  2) 요로전환술 (urinary diversion) 
+ 
+VIII. 요막관병 (Persistent Urachus) 
+ 
+Embryologically, the allantois connects the urogenital sinus with umbilicus. Normally, the 
+allantois is obliterated  and is represented by a fibrous cord (median ligament). Lack of descent 
+of bladder is more commonly associated with patent urachus
+
+=== p.7 ===
+Type :  urachal sinus, urachal diverticulum, urachal fistula, urachal cyst  
+ 
+ 
+방광요관역류 (Vesicoureteral reflux) 
+ 
+1. 빈도  
+- normal children: 1 - 18.5%  
+- children with UTI: 70% 
+- age: 1세이하의 UTI 환아에서 70%가 reflux(+) 
+      4에서 12세의 UTI 환아의 15-25%가 reflux(+) 
+- 환자의 형제·자매는 아닌 경우보다 역류를 가질 확률이 높다. 
+ 
+2. 요관방광이행부의 형태 및 기능 
+* 방광요관결합부의 역할 
+  a. prevent urine regurgitation into the ureter 
+  b. protection of kidney from the high pressure in the bladder and 
+                      from contamination by infected vesical urine. 
+1). Anatomy of UVJ 
+  (1) 중배엽성 
+    a. ureter 
+    b. superficial trigone: longitudinal fiber of intravesical ureter  
+    c. Waldeyer's sheath and the deep trigone 
+  (2) 내배엽성 : 방광배뇨근 (intertwined detrusor muscle) 
+ 
+2). Physiology of the ureterovesical junction 
+  (1) flap-valve effect: passive   
+  (2) ureterotrigonal complex: active, during micturition 
+ 
+3). maintain competence of UVJ 
+  (1). 방광내요관의 oblique course  
+  (2). 점막하요관의 충분한 길이 
+  (3). 적절한 근육의 부착 (proper muscular attachment)-fixation and posterior support 
+ 
+3. 원인  
+1) 일차성역류 (Primary reflux) 
+- most common
+
+=== p.8 ===
+- incompetent ureterovesical junction  
+(cf) adequate ratio of length to diameter (5 : 1) 
+- 요로기형에 동반 : 중복요관, 이소성요관, 요관류, 요관옆게실 등  
+ 
+2) 이차성역류 (Secondary reflux) 
+- 방광내압력이 고압일 경우에 발생 (high intravesical pressure) 
+(1) 후부요도판막 (posterior urethral valve) 
+(2) 신경인성방광 (neurogenic bladder) 
+(3) Himman's syndrome (non-neurogenic neurogenic bladder) 
+(4) 불안정방광 (bladder instability) 
+ 
+3). Lower urinary tract infection 
+- 방광 순응도의 감소 (lessening compliance) 
+- 방광내압증가  
+- ureterovesical junction의 약화 
+ 
+4. Classification of reflux grade by cystogram 
+     (International classification) 
+ 
+Grade I.  lower ureteral filling only 
+      II  ureteral and pelvicocalyceal filling without dilatation 
+      III. pelicocalyceal filling with mild calyceal blunting 
+      IV. ureter, pelvicocalyceal filling, calyceal clubbing, moderate pelvic dilatation without 
+          tortuosity 
+      V.  massive ureteral dilatation with tortuosity 
+ 
+5. 증상  
+1) 요로감염 (UTI 소아의 29 - 50%에서 reflux 발견) 
+2) fever 
+3) abdominal discomfort 
+4) failure to thrive 
+5) lethargy 
+  
+6. 진단: first UTI 소아에서도 full workup를 실시하여야 한다. 
+1) 배뇨중방광요도조영술  VCUG 
+2) Nuclear cystography 
+3) 초음파검사 Ultrasonography: doppler
+
+=== p.9 ===
+4) 배설요로조영술 
+5) DMSA 콩팥스캔  
+ 
+7. 합병증 (refluxing nephropathy) 
+1) 신반흔 (renal scarring) 
+2) 신발육부전 
+3) 고혈압 
+4) 신부전 
+5) small for their age: due to recurrent UTI  
+ 
+8. 치료 
+1) 내과적치료  
+- rationale: 20-30% resolving during each 2 years period 
+- 적응증 : low grade reflux 
+- 항생제 : ampicillin  
+          Bactrim: antibiotics of choice 
+          nitrofurantoin 
+- 추적검사 : periodic US and nuclear cystography (every 12 - 18 months) 
+  
+2) 수술적치료   
+  (1) high grade reflux 
+  (2) impossible to keep the urine sterile and persistent reflux 
+  (3) recurrent pyelonephritis despite medical therapy 
+  (4) increased renal damage 
+   
+(cf) 수술방법 
+  Politano-Leadbetter, Glenn-Anderson, Cohen ----  
+ 
+야뇨증 (Nocturnal enuresis, 유뇨증) 
+1. 정의 
+- involuntary loss (wet) of urine 
+- night time wet after age of 5 - 7 years 
+- nocturnal (80%), Vs diurnal,    
+- primary Vs secondary(25%) 
+ 
+2. 빈도 (laws of 15)
+
+=== p.10 ===
+- age of 5 years: 15% 
+- age of 15years: 1% 
+- spontaneous resolution: 15% yearly  
+ 
+3. 원인 
+1) Urodynamic factors 
+  - reduced bladder capacity (저방광용적) 
+  - bladder instability (배뇨근과다활동) 
+2) Sleep disturbance (수면중 각성장애) 
+3) Nocturnal polyuria (야간다뇨증, alteration in vasopressin secretion) 
+4) Developmental delay (발달지연)  
+  - improvement with time 
+5) genetic factor (유전적요인) 
+6) organic urinary tract disease 
+7) psychological factor: emotional disturbance 
+ 
+"Psychodynamics"   
+ Training in bladder control should begin after age 1 1/2; attempts made before 
+ this time are usually fruitless and may be harmful. If the parents are emotionally 
+ unstable, their anxieties may be transmitted to the child, who may express 
+ tension through enuresis 
+ 
+4. 진단과 평가   
+  1) History and physical examination 
+  2) urinalysis 
+  3) plain films,  IVP,  VCUG 
+  4) cystoscopy - rarely 
+  5) CMG with EMG 
+ 
+5. 치료  
+1) 대중적요법 
+  - limited fluid after suffer, completely awaken a little before the usual bedwetting time  
+2) 약물요법 
+  (1) imipramine:  anticholinergic, antispasmodic, sympathomimetic action 
+       25mg at bed time 
+       side dffect : G-I symptom, headache, nervousness 
+  (2) oxybutinin (ditropan)
+
+=== p.11 ===
+(3) desmopressin (vasopressin analogue) 
+3) conditioning therapy: mechanical device with alarm, most effective (자명종치료) 
+4) 방광훈련 (bladder training)- increase the time interval between voiding 
+5) Responsibility reinforcement program

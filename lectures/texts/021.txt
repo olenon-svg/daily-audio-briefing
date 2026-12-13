@@ -1,0 +1,340 @@
+=== p.1 ===
+요로결석 
+Urinary Stone Disease 
+비뇨기과 이상철 
+수업성과 
+1. 신결석 형성의 세가지 기전을 설명할 수 있다. (1-1-1) 
+2. 요로결석 환자에서 대사이상을 찾기 위한 기본 검사방법을 열거할 수 있다. (1-3-4) 
+3. 고칼슘뇨증을 분류하고 정의할 수 있다. (1-3-1) 
+4. 고칼슘뇨증을 분류하고, 각각의 치료약제를 열거할 수 있다. (1-3-1) 
+5. 요로결석 성분에 따른 특징을 임상적 특징을 설명할 수 있다. (1-3-1) 
+6. 요로 감염석의 화학적 성분을 밝히고 흔한 원인균을 나열할 수 있다. (1-3-3) 
+7. 요산결석의 호발 요인들을 나열할 수 있다. (1-3-4) 
+8. 요관 결석과 감별질환을 열거할 수 있다. (3-1-1) 
+ 
+(역학) 
+- 3rd m/c affliction of the urinary tract 
+- Common in both animals and humans. 
+- History of Stone 
+- Treatment >> etiology of calculus 
+- 평생 유병률: 8-12% (국내: 1.9%) 
+- 연간 발병률: 약 0.1-0.4%  
+ 
+(위험인자) 
+- 유전적 요인: absorptive hypercalciuria, RTA, hereditary xanthinuria 
+- 연령과 성별 
+    -- 20-40대에 호발 
+    -- 남자>여자 (3:1): Role of sex hormone? 
+- 지리적 조건 및 날씨: 음식문화 온도 습도 등의 차이 
+- 식습관, 수분섭취, 직업, 체질량지수 등 
+ 
+I. 요로결석의 형성 기전 
+1. 포화 및 과포화 (Saturation-supersaturation) 이론
+
+=== p.2 ===
+- Stone formation requires supersaturated urine -   
+ 
+         Stable zone (undersaturation) 
+                    1. No nucleation or growth 
+                    2. Increased solubility 
+                    3. Dissolution or aggregation may occur 
+ 
+        --- solubility product (Ksp): 용해도곱상수 a point of saturation -------------- 
+  
+        Metastable zone (supersaturation) 준안정영역 
+                    1. Initiation crystal growth 
+                    2. Heterogeneous nucleation 
+                    3. Dissolution of stone unusual 
+                    4. Aggregation of previously formed crystals  
+ 
+        --- formation product (Kfp) : 형성상수 a point of supersaturation ---------- 
+ 
+         Unstable zone (oversaturation) 
+                    1. Spontaneous homogenous nucleation 
+                    2. Rapid growth occur 
+                    3. Aggregation more likely 
+ 
+2. 핵화설 (Nucleation theory) 
+Urinary stones originate from crystals or foreign bodies immersed in supersaturated urine  
+Ex) epitaxy: heterogeneous nucleation)                    
+ 
+3. 기질설 (Matrix theory)  
+The amount of matrix substance in the stone is commonly ranging from 2 to 10% by weight 
+that is composed predominantly of protein. 
+ 
+4. 결정형성 억제물질 억제설 (Crystal inhibitor theory) 
+Calculi form due to the absence or low concentration of natural stone inhibitors including 
+magnesium, citrate, pyrophosphate, acid glycoprotein, and a variety of trace metals.
+
+=== p.3 ===
+5. 결정의 정체 (crystal retention) 
+(1) 유리입자기전 (free particle mechanism) 
+(2) 고정입자기전 (fixed particle mechanism, Randall’s plaque) 
+ 
+ 
+II. 요로결석 관련 물질 (Urinary Ions) 
+ 
+1. 칼슘 (Calcium) 
+- 소변 내 결정의 주된 이온 물질 
+- 여과된 칼슘의 98%가 신세뇨관에서 재흡수 된다. 
+- 구연산과 복합체를 형성하여 용해도가 증가한다. 
+  Cf.) Interfered by monosodium urate and low pH 
+- 하루 평균 배설량: 남자<300mg/day, 여자< 250mg/day 
+ 
+2. 수산 (Oxalate)   
+- 상대적으로 용해도가 낮다. 
+- 수산의 근원 
+  -- 85-90%: endogenous, metabolic end product from glycine or ascorbic acid 
+  -- 10-15%: exogenous, from the diet, more impact in the urine 
+- 하루 평균 배설량: 25-45mg/day 
+ 
+3. 인 (Phosphate) 
+- Important buffer and complexes with calcium in urine  
+- Key component in calcium phosphate and 
+                    Ammonium magnesium phosphate stones (Struvite) 
+- Predominant crystal in hyperparathyroidism, RTA 
+ 
+4. 요산 (Uric acid) 
+- By-product of purine metabolism 
+- 5.75 of pKa  
+- Radiolucent in nature
+
+=== p.4 ===
+5. 나트륨 (Sodium)  
+- Bicarbonaturia → metabolic acidosis 
+- calcium excretion ↑ (Na 100mEq/d -→ Ca 25-50mg/d) 
+ 
+6. 억제제 (Inhibitors) 
+(1) 구연산 (Citrate) 
+- Most active inhibitory components in preventing the urinary stones. 
+- Mechanism of inhibitory action 
+  -- Complexation with calcium 
+  -- decreasing aggregation, spontaneous nucleation, and crystal growth  
+  -- decreasing the monosodium urate 
+ 
+(2) 마그네슘 (Magnesium) 
+- Dietary magnesium deficiency is associated with urinary stone disease. 
+- Unknown mechanism: complexation with oxalate 
+- Component of struvite stone 
+ 
+(3) Sulphate 
+- preventing urinary calculi, mechanism: complex with calcium 
+ 
+(4) 불화물 (Fluoride) 
+- may be an inhibitor or urinary stone formation 
+ 
+(5) glycosaminoglycan, 피로인산염(pyrophosphate), uropontin 
+ 
+III. 요로결석의 병태생리 (STONE VARIETIES) 
+ 
+1. 칼슘석: 80 to 85% of all urinary stones
+
+=== p.5 ===
+(1) 고칼슘뇨증 (Hypercalciuric nephrolithiasis) 
+1) 흡수성 고칼슘뇨증 (Absorptive hypercalciuria) 
+① Type I (15% of all calcium stone)  
+  - Independent of diet, Tx: cellulose phosphate 
+② Type II (50%) 
+  - Most common cause of stone disease 
+  - Dietary dependent 
+③ Type III (5% of all urinary calculi) 
+  - Secondary to phosphate renal leak, Tx: Orthophosphate 
+   
+2) 골흡수성 고칼슘뇨증 (Resorptive hypercalciuria) 
+① less than 5% 
+② Cause: hyperparathyroidism  
+    - About 50% of the patients present with nephrocalcinosis 
+③ Hypercalcemia: most important clue 
+④ Tx.: Surgical removal of parathyroid adenoma 
+ 
+3) 신성 고칼슘뇨증 (Renal induced hypercalciuria) 
+① intrinsic renal tubular defect in calcium excretion 
+② Cascade: excessive urinary Ca excretion --> serum Ca↓ --> PTH↑ 
+             --> bone resorption & Ca absorption↑ 
+③ Clue  
+  - Fasting hypercalciuria,    
+  - elevated parathyroid hormone 
+  - Normal s-Ca level 
+④ Tx: Hydrochlorothiazide  
+ 
+(2) 고뇨산뇨증 (Hyperuricosuric calcium nephrolithiasis) 
+ 
+1) 기전  
+① absorption of urinary stone inhibitors 
+② facilitating heterogeneous nucleation (epitaxy) 
+ 
+2) 검사실 소견  
+  - urinary uric acid↑
+
+=== p.6 ===
+- Urinary pH greater than 5.5 (DDx. with uric acid stone) 
+ 
+3) 치료: low purine diet, Allopurinol  
+ 
+(3) 고수산뇨증 (Hyperoxaluric calcium nephrolithiasis) 
+- Definition: more than 40-45mg/24hr 
+- Endogenous from the vitamin C (40%) and glyoxylic acid (40-50%) 
+ 
+(고수산뇨증의 원인) 
+1) Malabsorption 
+    (a) Inflammatory bowel disease (malabsorption)  
+       : increased luminal fat --> bind to luminal calcium --> saponification 
+      --> intraluminal Ca↓--> unbounded oxalate↑ --> absorbed by a diffusion 
+      --> urinary oxalate↑ 
+    (b) Intestinal bypass surgery 
+    (c) Chronic diarrheal state: malabsorption and dehydration  
+2) Excessive intake: ethylene glycol, methoxyflurane, oxalic acid 
+                          cf) ascorbic acid: unknown 
+3) Pyridoxine deficiency 
+4) Phenylketonuria 
+5) Endogenous overproduction (primary hyperoxaluria) 
+   (a) Hereditary disease 
+   (b) Type I: deficiency of 2-oxoglutarate:glyoxylate carboligase 
+      Type II: deficiency of D-glycerate dehydrogenase  
+ 
+(4) 저구연산뇨증 (Hypocitraturic calcium nephrolithiasis) 
+ 
+Low urinary citrate 
+High urinary citrate 
+Metabolic acidosis 
+Alkalosis 
+Hypokalemia (Thiazide therapy) 
+Fasting 
+Alkaline-ash diet 
+Estrogen 
+Hypomagnesemia 
+Growth hormone 
+Androgens 
+Parathyroid hormone 
+Gluconeogenesis 
+Vitamin D 
+Acid-ash diet
+
+=== p.7 ===
+2. 감염석 (Struvite stone) 
+ 
+(1) 특징 
+- Magnesium ammonium phosphate (MAP) +/- carbonate apatite, (Triple phosphate) 
+- m/c in women 
+- As staghorn calculi 
+- Incidence: 2-20% 
+  
+Cf.) infection stones associated with urea splitting organism: 
+  - Proteus, Pseudomonas, Providencia, Klebsiella, Staphylococcus, Mycoplasma 
+ 
+(2) 유발 인자 
+- Women with recurrent UTI, foreign body, neurogenic bladder     
+ 
+(3) 치료 
+- If untreated, 30% died from renal causes 
+- Treatment Goals: total stone removal & prevention of recurrent infection 
+ 
+1) 외과적 제거  
+  (a) Open surgery 
+  (b) SWL 
+  (c) PCNL (1st-line therapeutic option) 
+  (d) PCNL + SWL + PCNL (Sandwich therapy) 
+ 
+2) 용해 요법 
+  (a) Hemiacidrin (Renacidin) irrigation   
+     - Low pH range from 3.95 to 4.6 
+     - Side effect : magnesium toxicity 
+  (b) Acetohydroxamic acid (AHA):  inhibiting urease, AE↑ 
+ 
+3. 요산석 (Uric acid stones)
+
+=== p.8 ===
+(1) 특징 
+- Less than 5-10% of all urinary calculi (이중 75-80%는 pure uric acid form이다) 
+- Usually found in men 
+- Hyperuricemia: rare  
+- Consistent low urinary pH: m/c Risk factor 
+ 
+(2) 위험인자 
+1) Low urinary pH 
+2) Chronically dehydrated 
+3) Hyperuricemia: gout, myeloproliferative disease, Lesch-Nyhan syndrome 
+4) Dietary protein excess 
+ 
+(3) 치료 
+1) Urine alkalization (above 6.0 of pH)   
+2) Hydration (greater than 3L/day) 
+3) Low purine diet 
+4) Allopurinol   
+ 
+4. 시스틴석 (Cystine stone) 
+ 
+(1) 특징 
+- Autosomal recessive fashion 
+- Inborn error of metabolism: arginine, cystine, ornithine, lysine   
+- 1-2% of all urinary stones 
+- pH dependent  
+- No known inhibitor for cystine calculi 
+- Recalcitrant to ESWL 
+ 
+(2) 진단적 단서 (Diagnostic clues) 
+- Family history of urinary stones
+
+=== p.9 ===
+- Radiographic appearance: faintly opaque, ground-glass, smooth-edged stone  
+- Hexagonal crystals in U/A    
+ 
+(3) 진단 
+- Sodium cyanide nitroprusside test  
+- 24 hours urine cystine (quantitative) 
+ 
+(4) 치료 
+1) High fluid intake (more than 3L/day) 
+2) Urine alkalinization (pH value above 7.5) 
+3) Drug  
+  - D-penicillamine 
+  - N-acetylcytein 
+- Alpha mercaptopropionylglycine: formation of soluble complex 
+  - Captopril  
+ 
+5. 기타 
+① Xanthine stone 
+- congenital deficiency of xanthine oxidase (25%에서 stone 발생) 
+- Allopurinol: iatrogenic xanthinuria but no case report of stone 
+② silicate stone: long-term use of antacids containing silicate 
+③ triamterene stones: radiolucent, antihypertensive drug containing triamterene 
+ 
+IV. 증상 및 증후  
+ 
+① Pain: colic pain  
+  - Renal calyx: deep, intermittent, dull ache in the flank and back 
+  - Upper ureter: lumbar region and flank, pain in testicle 
+  - Mid ureter: mid or lower abdominal pain 
+  - Distal ureter: radiating to groin or scrotum in male, to labia major in female 
+  - Intramural stones: cystitis, prostatitis 
+② Hematuria: in 90% 
+③ Infection: surgically active stone
+
+=== p.10 ===
+④ Non-renal symptom 
+  - Gastrointestinal symptom 
+  - Similar neurologic innervation of the kidney and stomach by celiac ganglia 
+ 
+V. 진단적 평가   
+ 
+1. 진단 
+  - Clinical presentation & radiologic study 
+ 
+2. 병력 
+  - Past stone history 
+- Socioeconomic factors, Diet, climate, occupation, family history, medication  
+- HYN, DM, Metabolic syndrome …. 
+ 
+3. 영상의학적 진단 
+(1) 단순요로촬영 (KUB) 
+(2) 배설성 요로조영술 (Excretory urography, IVP) 
+(3) Tomography 
+(4) Ultrasonography 
+(5) Retrograde or antegrade pyelography 
+(6) Computed tomography 
+(7) Renal scan 
+ 
+4. 감별진단 
+- Appendicitis, pancreatitis, diverticular disease, bowel obstruction, peptic ulcer  
+  - Renal artery embolism, aortic embolism,  
+  - Ectopic pregnancy, twisted ovarian cyst

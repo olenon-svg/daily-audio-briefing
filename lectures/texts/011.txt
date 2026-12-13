@@ -1,0 +1,665 @@
+=== p.1 ===
+Genitourinary Tract Tumors (비뇨기계 종양)  
+ 
+비뇨의학과 윤 석중 
+ 
+수업성과 
+비뇨생식기계에 발생하는 각종 종양과 그 생물학적 근성(biological behavior)을 
+이해하고, 진단 및 치료의 기초를 설명한다. (1-3-3)  
+콩팥종양  
+ 1. 콩팥종양의 주요증상과 진단법을 열거한다. (1-3-3)  
+ 2. 악성 콩팥종양의 병기를 설명하고, 그에 따른 치료방법을 약술한다.(1-3-3)  
+ 3. 윌름스 종양의 치료와 예후 인자를 열거한다. (1-3-3) 
+ 4. 콩팥종양과 콩팥낭의 감별진단법을 열거하고 그 소견을 구별한다.(2-1-1)  
+ 
+요도의 종양  
+ 1. 요도종양의 가장 흔한 조직학적 명칭을 기억한다. (1-3-3)   
+고환의 종양  
+1. 고환의 생식세포 종양을 분류하고, 가장 흔한 종류를 소아, 성인에 따라 
+지적한다. (1-3-3) 
+2. 고환의 생식세포 종양의 전이 특징을 임파선 경로와 연관지어 설명하고, 호발전이 
+부위를 열거한다.  (1-3-3) 
+3. 고환종양의 진단법과 병기결정 방법을 설명한다. (1-3-3) 
+4. 고환의 생식세포 종양에 이용되는 종양지표의 종류와 이들이 발현되는 종양의 
+종류를 열거하고 임상적 의의를 설명한다. (1-3-3)  
+5. 정상피종과 비정상피종성 생식세포 종양의 치료법을 비교한다. (2-1-1)  
+음경의 종양  
+ 1. 음경에 발생하는 종양을 열거한다. (1-3-3)   
+ 2. 음경에 발생하는 악성종양 중 가장 흔한 조직학적 유형을 기술한다. (1-3-3)    
+ 3. 음경암과 강별 진단해야 할 질환을 나열한다. (2-1-1)
+
+=== p.2 ===
+I. 신종양 
+ 
+1. 양성 콩팥종양(Benign Renal Tumor)  
+   ․대부분 악성에 준하는 수술적 치료를 하고, 수술 후 병리조직검사에서 확진 
+ 
+   1) 단순신낭종 (simple renal cyst) 
+     -가장 흔한 신실질 종물 (70%), 50대 이상에서 50% 이상 
+     -하나 또는 다발성, 편측 또는 양측 
+     -육안소견: “blue-domed” 
+     -증상이 없으면 관찰 
+   2) 콩팥혈관근육지방종(Angiomyolipoma)  
+     ․세가지 성분으로 구성: 혈관, 평활근, 지방조직  
+     ․Two distinct clinical pattern: 조직학적 차이는 없음.  
+          (1) with tuberous sclerosis(TS): TS 환자의 45-80%에서 발생, bilateral  
+               TS triad ; epilepsy (80%), adenoma sebaceum (75%),  
+mental retardation (60%)  
+          (2) without TS: unilateral  
+     ․약 25%에서 자연 파열 될 수 있음. 
+     ․진단: 초음파 - 지방으로 인한 high echo pattern  
+            CT- 지방과 혈관으로 인한 low attenuation(HU: -20 ~ -80)  
+     ․치료 ; 크기와 증상이 가장 중요  
+          . sx(-), size <4cm: 관찰, 1 년 마다 USG or CT  
+          . sx(-) or mild, size >4cm: 6 개월 마다 USG or CT  
+          . size >4cm & 출혈 or 통증: selective renal arterial embolization 
+          . AML with TS: everolimus  
+   3) 콩팥호산성과립세포종 (Renal oncocytoma)  
+     ․renal tumor 의 3-5%  
+     ․20% flank pain and/or hematuria  
+     ․육안적으로 RCC 와 감별이 가능하나 USG, CT 등으로는 감별이 어려움  
+     ․보통 치료는 RCC 와 동일  
+ 
+   4) 기타 양성종양 
+     -fibroma, lipoma, leiomyoma, lymphangioma, hemangioma,  
+juxtaglomerular tumor etc.  
+ 
+2. 신세포암종 (Renal cell carcinoma)  
+ 
+     ․꾸준히 증가 (매년 2%씩 발생률 증가), 그러나 사망률은 감소 
+     ․incidentaloma: 50-60% 
+     ․40 대 이후 남성에서 흔함(M/F : 1.5-2/1)  
+     ․악성 신종양 중 가장 흔함(85%)
+
+=== p.3 ===
+(1) 원인(Etiology)   
+   . 미상 (흡연, 비만, 고혈압 등) 
+   . 희귀한 유전성 질환인 von Hippel Lindau 씨병, 마제신(horse-shoe kidney), adult 
+polycystic renal disease, acquired renal cystic disease from CRF
+에서 
+콩팥세포암의 발생이 증가  
+   . Familial RCC 
+1) von Hippel-Lindau (VHL) disease 
+- RCC (bilateral > unilateral), pheochromocytoma, retinal, cerebella or  
+   spinal hemangioblastoma 
+- inactivation or mutation of VHL gene in 3p25-26 
+  -> hypoxia-inducible factor 1,2 축적 
+  -> vascular endothelial growth factor (VEGF) 증가 
+  -> 신세포암 발생 
+2) hereditary papillary RCC  
+- c-MET missense mutation  
+   . Sporadic RCC: PTEN loss 흔함. Multiple renal cysts in CRF에서 RCC 30배 이상 
+ 
+(2) 병리(Pathology)  
+∙ 
+proximal renal tubular epithelium 에서 기원하는 adenocarcinoma 
+∙ 
+대부분 pseudocapsule 에 둘러싸임. 그러나 collecting duct RCC 나 
+sarcomatoid 는 infiltration 하면서 커짐. 
+∙ 
+10%는 tumor thrombus (+) – renal vein, IVC 
+∙ 
+노랜색 또는 갈색, 괴사나 출혈로 비균질성 
+∙ 
+10-20%에서 cystic degeneration 이 관찰됨. 
+∙ 
+대부분 편측, 2% 양측, 4% 비동시성 양측 
+ 
+ (3) 신세포암의 분류  
+        . 투명세포신세포암(clear cell RCC): 70-80%  
+        . 유두상신세포암(papillary RCC): 10-15%  
+        . 혐색소신세포암(chromophobe RCC): 3-5%, better prognosis  
+        . 집합관신세포암(collecting duct RCC): <1%, poor prognosis 
+        . 신수질암종(renal medullary carcinoma): 3%, poor prognosis 
+        . 상세불명(unclassified)  
+          
+(4) 종양의 병기 및 분화도  
+   
+        . 원발성 종양 (T)  
+           TX : 원발종양의 평가가 불가능  
+           T0 : 원발종양이 보이지 않음  
+           T1 : 최대지름이 7.0 cm 이하로 콩팥에 국한하는 종양
+
+=== p.4 ===
+T1a : 최대지름이 4.0 cm 이하로 콩팥에 국한하는 종양  
+                T1b : 최대지름이 4.0 cm 를 넘지만 7.0 cm 이하이며,  
+                      콩팥에 국한하는 종양  
+           T2 : 최대지름이 7.0 cm 를 넘고, 콩팥에 국한하는 종양  
+                T1a : 최대지름이 7.0 cm 를 넘지만 10cm 이하로  
+콩팥에 국한하는 종양  
+                T1b : 최대지름이 10.0 cm 를 넘는 콩팥에 국한하는 종양  
+           T3 : 종양은 주된 정맥을 침범하거나 콩팥주위조직을 침범하지만 동측 부신을  
+침범하지 않고 Gerota 근막을 넘지 않는 종양  
+                T3a : 육안적으로 신정맥을 침범하거나 신정맥의 분절정맥을  
+침범하거나 신장주위조직이나 신동지방 (renal sinus fat)을  
+침범한 종양으로 Gerota 근막을 넘지 않는 종양  
+                T3b : 육안적으로 횡경막 아래의 하대정맥을 침범한 종양  
+                T3c : 육안적으로 횡경막 위의 하대정맥을 침범하거나 대정맥의 벽을  
+침범한 종양 
+           T4 : 동측 부신을 침범한 경우를 포함하여 Gerota 근막을 넘어서 자란 종양  
+        . 임파절 (N)  
+           NX : 소속림프절의 평가가 불가능  
+           N0 : 소속림프절 전이 없음  
+           N1 : 소속림프절 전이 있음 
+        . 전이 (M)  
+           MX : 원격전이의 유무를 판별할 수 없는 경우  
+           M0 : 원격전이가 없는 경우  
+           M1 : 원격전이가 있는 경우  
+           
+   .병기 구분 :  
+        Stage I :   
+T1     N0     M0  
+        Stage II :    T2     N0     M0  
+        Stage III :    T1     N1     M0  
+                     T2     N1     M0  
+                    
+T3a    N0,N1 M0  
+                     T3b    N0,N1 M0  
+        Stage IV :   T4     any N  M0  
+                     any T N2 M0  
+                     any T any N M1
+
+=== p.5 ===
+(5) 증상 및 징후   
+∙ 
+초음파 또는 CT 에 의해 우연히 발견 : 50% 이상  
+∙ 
+Classic triad : 육안적 혈뇨(gross hematuria), 종물(mass), 측복부 동통(flank 
+pain) – 최근엔 매우 드물다  
+∙ 
+체중감소, 발열, 야간 발한 등 
+∙ 
+신생물딸림증후군 (Paraneoplastic syndrome): 20%  
+- 
+polycythemia, thrombocytosis, hypercalcemia, cachexia, pyrexia, 
+hypertension, and hepatic dysfunction 
+- 
+erythrocytosis : erythropoietin : 3-10%  
+- 
+hypercalcemia : PTH like hormone, osteolytic bone metastasis  
+- 
+HT : renin  
+- 
+Stauffer syndrome : reversible Sd of hepatic dysfunction ass. with RCC  
+- 
+진단 당시 이러한 증상들이 반드시 나쁜 예후를 의미하지는 않는다.  
+- 
+신적출술 후 이러한 증상이 남아있는 경우 예후는 불량하다. 
+ 
+(6) 진단  
+∙ 
+CT: 반드시 시행  
+∙ 
+MRI: CT 와 큰 차이가 없다. 
+∙ 
+뼈스캔: 필수 검사는 아니다. 뼈 전이가 의심될 때 시행 
+∙ 
+양전자방출단층촬영: 진단보다는 치료반응 추적에 유용 
+∙ 
+신생검: 과거는 금기였으나 최근에는 적응적에 따라 빈도가 증가 
+ 
+(7) 감별진단  
+∙ 
+simple cyst
+
+=== p.6 ===
+∙ 
+angiomyolipoma  
+∙ 
+renal abscess  
+∙ 
+xanthogranulomatous PN 
+∙ 
+renal pelvis tumor (TCC)  
+∙ 
+adrenal cancer  
+ 
+(8) 치료   
+∙ 
+국소 신세포암종  
+- 
+표준치료: radical nephrectomy, partial nephrectomy  
+- 
+기타: cryoablation, radiofrequency ablation 
+- 
+Active surveillance: 고령, 3cm 이하 
+∙ 
+전이 신세포암종 (20-30%) 
+- 
+수술적 치료, 방사선치료, 표적치료, 면역치료 등 
+- 
+소수의 전이만 있는 경우: Cytoreductive nephrectomy, metastatectomy 
+- 
+1 차 치료제: 면역+표적 또는 면역+면역 병합치료 
+- 
+2 차 치료제: 표적치료 - 10-70% response rate 
+◆ Tyrosine kinase inhibitor: sunitinib, pazopanib, axitinib, cabozantinib, 
+lenvatinib 
+◆ mTOR inhibitor: temsilonimus, everolimus 
+◆ 면역치료: INF-a, IL-2 
+◆ 면역관문저해제: PD-1(nivolumab), PD-L1, CTLA-4 
+◆ 방사선치료: palliative 개념이었으나 stereotactic radiosurgery 도 사용 
+ 
+ (9) 예후; 5 년 생존율
+
+=== p.7 ===
+∙ 
+신장 국한: 70-90% 
+∙ 
+신주위 지방조직 침범: 50-70% 
+∙ 
+신정맥 혹은 하대정맥 침범: 20-60% 
+∙ 
+림프절 침범: 0-20% 
+∙ 
+전신전이: <10% 
+ 
+3. Wilms' Tumor  
+∙ 
+most common solid tumor of childhood (모든 소아기 종양의 6-7%) 
+∙ 
+80%는 5 세 이전, 평균 연령 3.5 세  
+∙ 
+10%: 선천성, 5-10%: 양측성, 1-2%: 가족성 
+∙ 
+WT gene (11p13) loss 
+ 
+   1)증상 및 징후 
+- 
+Palpable mass: most common 
+- 
+Hypertension 
+- 
+Abd pain (30%): d/t hemorrhage 
+2) 진단 
+- 
+USG 
+- 
+DDx: neuroblastoma (midline 을 넘어가는 mass. 석회화 동반. 혈중 
+catecholamine 증가) 
+- 
+생검: 종양이 작을 때는 비권장. 종양이 너무 커서 neoadjuvant 예정이면 
+생검 
+3) 병리  
+Favorable (FH) 
+multilocular cyst  
+congenital mesoblastic nephroma  
+rhabdomyosarcoma 
+Unfavorable (UH) 
+Anaplastic 
+Clear cell sarcoma (분리됨) 
+Rhabdoid tumor (분리됨) 
+4) 병기  
+        stage I  신장내 국한, 완전 절제 가능  
+        stage II  신장외 침범, 완전 절제 가능  
+        stage III 복강내의 비혈행성 전파(LN, 복강내 오염, 복막, unresectable)  
+        stage IV 먼곳 림프절 또는 혈행성 전파(lung, liver, bone, brain)  
+        stage V bilateral  
+5) 치료  
+∙ 
+병기에 따라 치료 
+∙ 
+근치신절제술, 방사선치료, 화학요법을 적절히 병용하여 치료함. 
+6) 예후  
+∙ 
+relapse free survival: 85%  
+∙ 
+survival: 92.4%
+
+=== p.8 ===
+∙ 
+bilateral tumor: 3 YSR (82%)  
+II. 고환종양 (Testicular Tumor)  
+일차 종양 
+생식세포종양  
+(Germ cell neoplasm) 
+정상피종 (seminoma) 
+배아암종 (embryonal carcinoma) 
+난황낭종양 (yolk sac tumor) 
+기형종 (teratoma) 
+융모막암종 (choriocarcinoma) 
+혼합 생식세포종양 (mixed) 
+비생식세포종양  
+(non-germ cell tumor) 
+Leydig 세포종양 
+Sertoli 세포종양 
+성선모세포종 (Gonadoblastoma) 
+이차 종양 
+악성림프종 (malignant lymphoma) 
+전이종양 
+부고환, 고환주위종양, 정삭종양 
+ 
+1. 생식세포 종양(Germ cell neoplasm)  
+ 
+1) 역학  
+∙ 
+빈도: 전체 종양의 1-2%  
+∙ 
+2.5%에서 양측, 10-30% 전이가 있는 상태로 발견 
+∙ 
+Age 
+소아    yolk sac tumor > mature teratoma  
+            20-30 세 choriocarcinoma, embryonal carcinoma, teratocarcinoma  
+            35-39 세 seminoma  
+            > 50 세 spermatocytic seminoma, lymphoma  
+∙ 
+seminoma(40%), teratoca(25-30%), Embryonal ca(20-25%), 
+chorioca(1%)  
+2) 원인 
+∙ 
+잠복고환 
+- 
+위험도 4-6 배 높다. 
+- 
+사춘기 이전에 고환고정술을 받으면 위험도가 2-3 배로 감소 
+∙ 
+기타: 가족력, 고환종양의 기왕력, 상피내암종 
+3) 조직학적 분류 
+(1) 정상피종 (seminoma) 
+∙ 
+가장 흔하다 
+∙ 
+30-40 대에 흔함. 
+∙ 
+Spermatocytic seminoma: 2-12%, 50 대 이후에 흔함. 예후가 좋다. 
+∙ 
+Anaplastic seminoma: 5-10%, 30 대에 호발. 예후 불량 
+(2) 배아암종 
+∙ 
+주로 20-30 대에 발생 
+∙ 
+Seminoma 에 비해 악성이며 약 1/3 에서 진단 시 이미 전이
+
+=== p.9 ===
+(3) 난황난종양 
+∙ 
+대부분 신생아, 영아 및 소아에 발생. 특히 4 개월-3 세가 대부분 
+∙ 
+예후가 좋다. 
+∙ 
+AFP 생산 
+(4) 기형종 
+∙ 
+소아와 성인에서 모두 관찰 
+∙ 
+성숙형 & 미성숙형 
+(5) 융모막암종 
+∙ 
+1% 미만이지만 악성도가 매우 높다. 
+∙ 
+젊은 연령 (24-26 세)에서 호발, 혈행성 전이가 흔함. 
+∙ 
+hCG 상승 
+(6) 혼합 생식세포종양 
+(7) 고환 상피내암종 
+ 
+4) 증상 및 소견 
+∙ 
+무통증의 고환결절 
+∙ 
+약 10%에서는 출혈 및 경색으로 통증 동반 
+5) 진단 
+∙ 
+진찰: 부고환염과 감별 
+∙ 
+영상진단 
+- 
+초음파촬영: 비침습적이고 매우 유용 
+- 
+컴퓨터단층촬영: 후복막림프절 침범 평가 
+∙ 
+혈청 종양표지자 
+- 
+AFP 
+- 
+hCG 
+- 
+LDH 
+ 
+- 
+고환절제술 후 혈청 종양표지자가 정상범위로 떨어지지 않거나 수술 후 
+새롭게 상승하는 경우 전이가 있음을 의미함. 
+6) 병기 
+TNM stage (2017 년 병기) 
+종양병기 (T) 
+TX : 원발종양이 평가되어 있지 않을 때 
+T0 : 원발종양이 보이지 않음
+
+=== p.10 ===
+Tis : 정세관 내에 국한됨 (CIS) 
+T1 : 고환과 부고환 내에 국한되어 있고 혈관 침범은 없음 
+T2 : 백색막을 넘었거나 혈관 침범됨 
+T3 : 정삭 침범됨 
+T4 : 음낭 침범됨 
+림프절병기 (N) 
+NX : 부위림프절이 평가되어 있지 않을 때 
+N0 : 부위림프절전이가 없음 
+N1 : 크기가 2cm 이하이고 5 개 이하의 림프절전이 
+N2 : 크기가 2cm 초과 5cm 미만이고, 5 개 초과의 림프절전이 
+N3 : 크기가 5cm 초과의 림프절 침범 
+먼곳전이병기 (M) 
+MX : 먼곳전이가 평가되어 있지 않을 때 
+M0 : 먼곳전이가 없음 
+M1 : 먼곳전이가 있음 
+S0 : 혈청종양표지자가 정상 범위임 
+S1 : LDH 가 정상의 1.5 배 미만이고 hCG 가 5,000mlU/mL 미만이고 
+AFB 가 1,000ng/mL 미만임 
+S2 : LDH 가 정상의 1.5~10 배이거나 hCG 가 
+5,000~50,000mlU/mL 이거나 AFB 가 1,000~10,000ng/mL 임 
+S3 : LDH 가 정상의 10 배를 초과하거나 hCG 가 5,000mlU/mL 를 
+초과하거나 AFB 가 10,000ng/mL 을 초과함 
+병기I 
+IA 
+T1 
+N0 
+M0 
+S0 
+IB 
+T2 
+N0 
+M0 
+S0 
+ 
+T3 
+N0 
+M0 
+S0 
+ 
+T4 
+N0 
+M0 
+S0 
+IS 
+Tany N0 
+M0 
+Sany 
+병기 II 
+IIA 
+Tany N1 
+M0 
+S0 
+ 
+Tany N1 
+M0 
+S1 
+IIB 
+Tany N2 
+M0 
+S0 
+ 
+Tany N2 
+M0 
+S1 
+IIC 
+Tany N3 
+M0 
+S0 
+ 
+Tany N3 
+M0 
+S1 
+병기 III 
+IIIA 
+Tany Nany M1 
+S0 
+ 
+Tany Nany M1 
+S1 
+IIIB 
+Tany Nany M0 
+S2 
+ 
+Tany Nany M1 
+S2 
+IIIC 
+Tany Nany M0 
+S3
+
+=== p.11 ===
+Tany Nany M1 
+S3 
+7) 전이 
+∙ 
+조기에 혈행전이를 하는 융모막암종을 제외한 대부분은 주로 림프절 전이를 
+통해 단계적으로 전이함. 
+ 
+A: 좌측 고환암, B: 우측 고환암 
+8) 치료 
+∙ 
+근치적고환절제술로 일차병소를 절제 후 병리조직학적 진단하면서 CT, tumor 
+marker 를 시행하여 병기를 결정 
+∙ 
+근치적고환절제는 반드시 서혜관 위쪽을 통해 시행. 음낭절개를 통한 
+고환절제술은 금기 (혈행파급) 
+∙ 
+임신을 원하는 모든 환자에게 정자냉동보관을 권유 
+(1) 정상피종의 치료 
+ 
+ 
+(2) 비정상피종의 치료
+
+=== p.12 ===
+2. 생식세포종양(Non-Germ Cell Tumor of Testis)           
+        ․고환 종양의 5-10%  
+1) Leydig 세포종양 (Leydig cell tumor)  
+        ․고환 종양의 1-3%  
+        ․5-9 세, 25-35 세  
+        ․소아는 거의가 양성이나 성인의 경우는 악성이 흔하다.  
+        ․소아는 조기 성성숙을 보이는 경우가 흔하다.  
+2) Sertoli 세포종양 (Sertoli cell tumor)  
+        ․고환 종양의 1%  
+        ․1 세 전후, 20-45 세  
+        ․거의 양성이나 10%정도에서 악성.  
+        ․소아에서는 남성화 현상을, 성인에서는 30%에서 여성형 유방  
+3) 성선모세포종 (Gonadoblastoma)  
+        ․gonadal dysgenesis 가 원인  
+        ․어느 연령에서도 발생 가능  
+        ․bilaterality 가 강하므로 대측 고환도 절제하는 것이 바람직.  
+ 
+3. 전이 또는 이차 고환종양           
+1) lymphoma  
+∙ 
+고환 종양의 5%  
+∙ 
+50 대 이후의 가장 흔한 고환 종양  
+∙ 
+치료: orchiectomy 후 oncologist 에 의뢰하여 chemoTx or RTx  
+2) leukemic infiltration(주로 ALL)  
+∙ 
+50% bilaterality, ALL 의 primary initial relapse site 가 고환임.
+
+=== p.13 ===
+∙ 
+biopsy 후 bilateral RTx --> 2 차로 adjuvant chemotherapy  
+3) metastatic tumor  
+∙ 
+prostate, lung, GI tumor, renal tumor
+
+=== p.14 ===
+III. 기타 종양 (Other Tumors)  
+1. 음경암(Penile Cancer)  
+1) 역학 
+∙ 
+선진국에서 매우 드물다.  
+∙ 
+poor hygiene 과 관련  
+2) 원인 
+∙ 
+불결한 위생상태와 포경 
+∙ 
+포경수술이 음경암 발생의 예방에 중요한 요인임. 
+∙ 
+HPV: 16, 18 형 
+∙ 
+흡연 
+3) 분류 
+(1) 암전구 피부병변(precancerous dermatologic lesion)  
+        -leukoplakia  
+        -balanitis xerotica obliterans  
+        -giant condylomata acuminatum  
+  (2) Carcinoma In Situ  
+        -Bowen's disease  
+        -Erythroplasia of Queyrat: 1/3 에서 invasive cancer 로 진행  
+(3) Invasive carcinoma  
+        -主; squamous cell carcinoma  
+        -varrucous carcinoma: variant of SCC, 5-16%, well demarcated margin  
+   4) 병기 (TNM, 2017)
+
+=== p.15 ===
+5) 증상 및 징후 
+∙ 
+발생부위: 귀두 (48%), 포피 (21%), 귀두와 포피 (9%), 귀두경부 (6%), 체부 
+(2%) 
+∙ 
+피부병변, 50% 환자에서 서혜부 임파선 종대  
+6) 진단 
+∙ 
+의심병변 생검 
+∙ 
+초음파, MRI, CT 
+∙ 
+서혜부림프절에 대한 세침흡인검사를 권장 
+7) 치료 
+∙ 
+림프절 절제술이 치료효과가 있지만 complication rate 가 높고 시기 및 범위에 
+대해 논란이 있음. 
+(1) 원발 병소의 치료 
+∙ 
+Partial penectomy: low stage 의 경우 
+∙ 
+Total penectomy 
+(2) 부위림프절의 치료 
+∙ 
+저위험군에서는 림프절절제술을 권장하지 않지만 고위험군에서는 양측 
+림프절절제술을 시행해야 함. 
+∙ 
+합병증: 상처감염, 피부괴사, 다리부종 
+ 
+ 
+2. 요도 종양(Urethral cancer)  
+        ․rare, 1% 미만, 환자의 75% 이상이 50 대 이후    
+   1) 여성 요도종양(female urethra cancer)  
+      -SCC 60%, TCC 20%, adenoca 10%, sarcoma 8%, melanoma 2%.
+
+=== p.16 ===
+-증상: 요도 출혈, 종괴, 배뇨장애, 빈뇨, 회음부 동통, 20-25%가 요폐.  
+      -panendoscopy 와 biopsy 로 진단. stage w/u 으로 bone scan, CT or MRI(더정확)  
+      -치료: 근치적 요도 및 방광 전적출술이 standard treatment  
+               병변이 작고 표재성인 경우 소작술이나 부분 절제술도 가능  
+               진행된 경우 항암요법 and/or 방사선 치료  
+   2) 남성 요도종양(male urethra cancer)  
+        -bulbous urethra(60%), penile urethra(30%), prostatic urethra(10%)  
+        -posterior urethra: 주로 TCC, anterior urethra: 주로 SCC  
+        -증상: 요도폐색, 혈뇨, 종물, 요도 출혈, 잦은 요도협착이나 농양 또는 누공 등  
+        -진단: panendoscopy and biopsy, staging: CT<MRI, bone scan,  
+        -치료;  
+           penile urethra: 표재성-> TUR or fulguration  
+                         심부성: distal 1/2 --> 부분 음경적출술,  
+                                 prox 1/2 --> 음경전적출술  
+           bulbous urethra: 표재성 --> TUR or fulguration  
+                           심부성 --> 국소 재발 방지 및 치유를 위해 복합요법; 
+치골음경전적출술, 
+전립선 
+정낭방광적출술, 
+양측골반림프절적출술 및 회음조직의 절제  
+           prostatic urethra: bulbous urethra cancer 와 동일

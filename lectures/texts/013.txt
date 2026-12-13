@@ -1,0 +1,153 @@
+=== p.1 ===
+음경 및 남성요도병 (소아비뇨기과 III) 
+비뇨기과 윤석중 
+ 
+단원성과 
+남성요도에서 생기는 질환을 이해한다.  
+ 
+수업성과 
+1. 뒤요도판막의 증상을 설명한다. (1-3-3) 
+2. 요도밑열림증의 증상을 설명한다.(1-3-3) 
+ 
+ 
+I. Posterior Urethral Valve (뒤요도판막) 
+ 
+1. Classification  
+1) Type I - 95%  
+-요도둔덕(verumontanum) 뒤에서 막요도(membranous urethra)의 전방으로 
+방사형태로 발생하는 폐쇄막, verumontanum 전방에 opening 이 위치  
+2) Type II - veru 로부터 방광경부의 후외측으로 방사되는 폐쇄막, not obstructive  
+3) Type III - incomplete dissolution of urogenital diaphragm  
+- situated distal to the veru.  
+4) Type IV - see often in Prune-Belly synd. Prostate fold itself  
+ 
+2. Clinical Presentation  
+*폐쇄 정도와 증상 유무는 age-dependent  
+1) Newborn  
+- palpable abdominal mass (distended bladder, HN-물콩팥증)  
+- very thick walled bladder  
+- neonatal ascites: 40%, obstructive uropathy 에 의해 발생  
+- pulmonary hypoplasia: 50%정도가 respiratory cause 로 사망  
+- 그외: urosepsis, dehydration, electrolyte abnormality, renal failure  
+2) Toddler age
+
+=== p.2 ===
+- somewhat better renal function  
+- urinary infection or voiding dysfunction  
+3) School age  
+- voiding dysfunction(주로 urinary incontinence)  
+3. Pathophysiology  
+1) reduced glomerular filtration  
+- renal dysplasia: VURD syndrome(valve, unilateral VUR, dysplasia)  
+- recurrent UTI  
+- glomerular sclerosis ass. with hyperfiltration  
+2) abnormal renal tubular function  
+3) Hydronephrosis  
+4) VUR: 1/3-1/2 of children  
+high intravesical pressure, development of paraureteral diverticula  
+loss of ureterovesical valvular competence  
+5) Detrusor dysfunction  
+- 25% varying degree of abnormal bladder function (mainly incontinence)  
+6) "Pop-off valve" mechanism: fetal development 중에 lower intraluminal  
+pressure 를 유지하기 위한 condition  
+- massive unilateral vesicoureteral reflux  
+- large bladder diverticula  
+- ascites(urinoma)  
+4. Management  
+* Renal function 에 따라 치료 결정  
+criteria: 1) nadir s-Cr ≥ 1.8 mg/dl (극도로 심한 물콩팥증) 
+-> transurethral drainage  
+--> cutaneous loop ureterostomy(피부고리요관 창냄술)  
+2) nadir s-Cr 1.5-1.8  
+-> endoscopic management or loop ureterotomy  
+3) nadir s-Cr ≤ 1.5  
+-> primary valve ablation with a wait-and-see approach  
+* 최근 prenatal USG 로 HN 가 조기 발견되어 prenatal intervention 도 가능  
+ 
+II. Other Urethral Anomaly  
+1. Anterior urethral valve  
+2. Megalourethra  
+3. Urethral duplication
+
+=== p.3 ===
+III. Hypospadias (요도밑열림증) 
+* failure of the urethral fold to unite over and cover the urethral groove in male  
+1. Etiology  
+- genetic factor  
+- endocrine factor  
+stimulating factors are inadequate to force penile development  
+the tissue is incapable of responding to the stimulant  
+2. Incidence and Classification  
+1) 1/300  
+2) higher monozygote twin: 8.5 배  
+3) according to meatal position (Duckett)  
+- glandular, coronal: 50%  
+- distal, mid, and proximal shaft: 30%  
+- penoscrotal, scrotal, and perineal: 20%  
+4) sexual ambiguity must be ruled out  
+- adrenogenital syndrome  
+- mixed gonadal dysgenesis  
+- incomplete male pseudohermaphroditism, type 1(reinfenstein)  
+- incomplete male pseudohermaphroditism, type 2  
+(pseudovaginal-perineal-scrotal hypospadias)  
+- true hermaphroditism  
+- micropenis  
+5) Associated anomaly  
+- UDT(undescended testis, cryptorchidism): 9.3%  
+- inguinal hernia: 9.1%  
+- VUR  
+- enlargement of utriculus muscularis: residual prostatic urethral outgrowth  
+6) Timing of surgical repair  
+; 가능하면 빨리 시행한다. 반드시 2 세 이전에는 수술해야 한다.  
+; small gland or limited preputial skin  
+-> TTT 25 mg IM for 6 weeks and preop 3 weeks TTT cream apply  
+3. Chordee (curvature)  
+* Chordee without hypospadias  
+Type 1 : spongiosum is absent from the point of origin of chordee to glans  
+urethra is paper-thin, "concealed hypospadias"
+
+=== p.4 ===
+Type 2 : urethra is more completely developed,  
+Buck's and Dartos layers are abnormal  
+Type 3 : abnormality of supf. fascia(Dartos), "skin chordee"  
+Type 4 : disproportion in length btw dorsal and ventral portion  
+* Chordee with hypospadias  
+caused by thickened bands formed by rudimentary spongiosum  
+by the thickening of the deep penile fascia  
+by both  
+4. Treatment  
+1) Phase of surgical repair  
+- meatoplasty and glanuloplasty  
+- orthoplasty (straightening): chordectomy 포함  
+- urethroplasty  
+- skin cover  
+- scrotoplasty  
+2) Surgical technique  
+- ant. type: MAGPI, onlay island flap, pyramid,  
+TIP(tubularized incised plate): 최근 가장 많이 사용  
+- middle type: onlay or TPIF < TIP  
+- post. type: TPIF, double-face island flap, bladder or buccal mucosal graft  
+ 
+ 
+IV. 기타 소아 질환  
+ 
+포경(Phimosis)  
+좁은 꺼풀고리 때문에 꺼풀이 귀두부가 완전히 노출되도록 뒤로 당겨지지 않는 상태 
+포경과 음경암 및 자궁암의 관계는 명확하지 않으나 포경시 귀두꺼풀염 (balanoposthitis)이 
+잘 발생할 수 있고 귀두목에 귀두지가 끼면 악취가 나며 조루 원인이 되기도 한다.  
+ 
+감돈포경(Paraphimosis)  
+좁고 단단한 조직의 띠가 있는 꺼풀이 귀두 뒤로 당겨진 뒤 정상으로 돌아오지 않아 생기는 
+병 (Urological emergency) 
+ 
+귀두꺼풀염(Balanoposthitis)  
+귀두염(balanitis)과 꺼풀염(posthitis)은 대게 수반되어 나타남. 국소부위 청결과 국소항생제 
+요법으로 치료하며 심한 경우 음경꺼풀절제술(circumcision)로 치료한다.
+
+=== p.5 ===
+요도협착(Urethral stricture)  
+선천성 : 여자보다 남자에서 흔하다.  
+후천성 : 감염, 외상, 요도카테터의 장기 유치  
+  외상 : 골반골절시 막요도, 말안장형 손상(straddle injury)시 망울요도  
+합병증 : 전립선염, 잔뇨의 증가, VUR, 물콩팥증, 콩팥기능상실, 요도샛길,  
+요도주위 고름집

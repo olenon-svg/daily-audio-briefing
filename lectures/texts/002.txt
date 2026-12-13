@@ -1,0 +1,210 @@
+=== p.1 ===
+비뇨기계 발생학 
+EMBRYOLOGY OF THE GENITOURINARY SYSTEM 
+비뇨의학과 이상철 
+ 
+-- 요로생식계는 기능적으로 요로계와 생식계로 나눌 수 있는 데, 이들은 서로 전혀 관계가 없는 
+것처럼 보이나 사실은 발생학적으로 매우 밀접한 관계를 갖고 있다.  
+-- 요로생식기계의 발달은 중간중배엽 (intermediate mesoderm)에서 시작하며 원시대동맥 양측에 
+있는 요로생식능선 (urogenital ridge)에서 발달한다. (genital ridge + nephrogenic ridge) 
+ 
+= 5 subdivisions of G-U tract development = 
+(1) nephric system (신장 및 요관) 
+(2) vesicourethral unit (방광 및 요도) 
+(3) gonads (성선) 
+(4) genital duct system (내부 생식기관)  
+(5) external genitalia (외부 생식기관) 
+ 
+I. 신장 및 요관 (NEPHRIC SYSTEM) 
+수업성과 
+1. 신장의 발생과정을 설명할 수 있다. (1-1-1) 
+2. 중신의 흡수과정과 요관 발생기전을 설명할 수 있다. (1-1-1) 
+3. 방광의 발생 및 남성과 여성 요도 발생의 차이를 설명할 수 있다. (1-1-1) 
+4. 성선의 발생을 설명할 수 있다. (1-1-1) 
+5. 성별에 따른 성선, 생식관 및 외부생식기의 발생의 차이를 설명할 수 있다. (1-1-1) 
+6. 고환의 하강을 설명할 수 있다. (1-1-3)
+
+=== p.2 ===
+-- 포유류의 신장은 공통적으로 전신(pronephros), 중신(mesonephros), 후신(metanephros)의 뚜렷
+한 3단계를 거쳐 발달한다. 
+1. 전신 (Pronephros) (4주 이전) 
+-- 거의 모든 척추 동물의 가장 초기 형태의 nephric stage 
+-- 배설기능이 전혀 없으며 발생 4주에 퇴화하여 완전이 없어진다. 
+2. 중신 (Mesonephros) (4주 → 4개월) 
+-- 고등 어류나 양서류의 배설기관 (principal excretory organ during early embryonic life 4-8 weeks) 
+-- mesonephric tubule develop as Bowman's capsule and a glomerulus 
+-- primary nephric duct-caudally join with the cloaca (mesonephric duct) 
+-- 일부는 internal genital organ으로 발전된다. 
+3. 후신 (Metanephros) (9주 →) 
+-- bud like outgrowth from the mesonephric duct (ureteral bud, 요관싹) 
+-- collection of the mesoderm around tip of mesonephric duct (metanephric cap) 
+-- Dichotomous branching  
+-- the glomeruli are fully developed by the 36 weeks  
+-- ascent of the kidney due to actual cephalic migration 
+-- differential growth in the caudal part of the body 
+-- during the ascent, the kidney was rotated 90 degree 
+** 신장 계통의 기형 
+-- ectopic kidney - failure to ascent 
+-- malrotated kidney - failure to rotate 
+-- horseshoe kidney - fusion anomaly 
+-- duplicated ureter 
+-- ectopic ureter 
+-- supernumerary kidney
+
+=== p.3 ===
+그림: 신장의 발생과정 
+ 
+II. 방광 및 요도 (VESICOURETHRAL UNIT) 
+1. the division of the cloaca (7th weeks) 
+-- 총배설강 (Cloaca)는 urogenital septum (요로직장중격)에 의하여 앞쪽 urogenital sinus (배뇨생
+식동)과 뒤쪽의 anorectal canal (항문직장관)으로 나뉘며 각각의 출구를 갖게 된다. 
+-- 요막 (allantois)과 연결되는 요로생식동의 하부는 방광이 되고 원위부는 요막관 urachus를 형
+성한다. 후에 요막관은 막혀 정중배꼽인대 median umbilical ligament가 된다. 
+2. Urogenital sinus  
+- receives the mesonephric duct  
+- caudal part of ureteral bud - absorbed into the urogenital sinus 
+- forming the trigone 
+- 2 opening  
+a. ureteral orifice from the ureteral bud  
+b. ejaculatory duct from the mesonephric duct 
+- urogenital sinus is divided onto 2 main segments by the Müller's tubercle 
+(1) ventral & pelvic portion 
+-- bladder, supramontanal portion of the prostatic urethra in the male
+
+=== p.4 ===
+-- whole urethra in the female 
+(2) urethral or phallic portion 
+-- inframontanal part of the prostatic urethra and membranous urethra in the male 
+-- lower fifth of the vagina and vaginal vestibule in the female  
+** penile urethra-formed by fusion of the urethral fold (cf. labia minora in the female) 
+** glandular urethra-by canalization of the urethral plate 
+** Muller's tubercle 
+-- the junction of the mullerian duct into the urogenital sinus 
+-- most fixed reference point in the whole structure  
+-- 남성에서 verumontanum이 된다.  
+** Weigert-Meyer law 
+-- the 2 ureteral buds reverse their relationship as they move from the mesonephric duct to the 
+urogenital sinus lack of the ureteral bud -- solitary kidney and hemitrigone 
+ 
+** 방광 요도의 기형 
+-- Persistent cloaca (Exstrophy) ex) recto-vesical fistula 
+-- urachal anomalies 
+-- Hypospadias
+
+=== p.5 ===
+그림: 중신관에서 요관싹의 발생과 상관관계 
+3. PROSTATE 
+-- 임신 10~12주에 요로생식동에서 분화한다.  
+-- fetal testis에서 분비되는 남성호르몬의 영향을 받는다.  
+-- 여성의 Skene’s gland와 상동 (cf. Bartholin’s gland: Cowper’s gland in male) 
+ 
+III. 성선 (GONADS) 
+-- at first morphologically bisexual (either testis or ovary) 미분화 성선 
+   수질(medulla)과 피질(cortex)로 나뉘어 존재한다. 수질이 testis 피질이 ovary가 된다. 
+-- Primitive sex gland appears at 5-6th weeks (Genital ridge): Mesenchyme + primordial germ cell 
+   난황막에 위치하고 있던 원시생식세로가 이동하여 성선능선을 형성하게 된다.   
+-- 7주째 Y염색체의 SRY (sex determining region) 유전자의 영향으로 분화가 일어난다. 
+-- Sertoli cell이 형성되고 MIS (Mullerian inhibiting substance)가 분비되면서 Paramesonephric duct
+
+=== p.6 ===
+가 퇴화된다.  
+1. Differentiation of the gonad (7th weeks) 
+(1) testis - broad attachment to the mesonephros (rete testis, seminiferous tubules)  
+(2) ovary - attachment to the paramesonephric duct (=Mullerian duct) 
+2. Descent of the gonad 
+(1) testis 
+-- reaches the scrotal sac by the end of the 8th month 
+** gubernaculum: fibromuscular band extending from the lower pole of the testis to the scrotal 
+swelling 
+** processus vaginalis: peritoneal herniation as a diverticulum 
+ 
+IV. GENITAL DUCT SYSTEM  
+1. Different duct alongside the indifferent gonads 
+(1) Wolffian duct (mesonephric duct) 
+-- at first nephric duct 
+-- joins the ventral part of the cloaca (urogenital sinus) 
+-- from which ureteral bud is developed  
+-- male duct system: epididymis, vas deferens, seminal vesicles and ejaculatory duct 
+-- Müllerian duct degeneration; upper remnant-appendix testis / lower remnant-prostatic utricle 
+(2) Müllerian duct (paramesonephric duct) 
+-- genital structure from the start 
+-- Müllerian duct fusion at 13 weeks → sinovaginal node at urogenital sinus 
+-- female genital system: fallopian tube, uterus, most of the vagina 
+** hymen: remnant of the Müllerian tubercle 
+** labia minora: from the urethral fold
+
+=== p.7 ===
+그림: 성선 및 중신관과 중신옆관의 변화 
+ 
+V. EXTERNAL GENITALIA (8th weeks) 
+-- from the 8th weeks  
+-- 3 small protuberances: genital tubercle + 2 genital swelling 
+1. Male external genitalia
+
+=== p.8 ===
+-- genital tubercle + urogenital opening (urethral groove 요도고랑 + urethral fold 요로생식주름) 
+-- phallus; elongation of the genital tubercle 
+-- corpora cavernosa: mesenchymal columns within the shaft of the penis (7th weeks) 
+-- fusion of the urethral fold between 9th weeks ant 14th weeks (penile urethra) 
+cf. corpus spongiosum  
+-- glans penis: development of the coronary sulcus 
+cf. glandular urethra - canalization of the ectodermal epithelial cord  
+-- prepuce: growing of a fold of skin at the base of the glans 
+-- genital swelling: caudally shift and formation of scrotal swelling  
+2. Female external genitalia 
+-- resembles that of the male genitalia 
+-- genital tubercle (생식결절): clitoris (corpora cavernosa and coronary sulcus identified) 
+-- urethral fold (요로생식주름): labia minora 
+-- genital swelling (음순음낭융기): labia majora
+
+=== p.9 ===
+⚠ 이미지 슬라이드 (텍스트 적음 — 원본 PDF 직접 확인 필요)
+
+=== p.10 ===
+** 남성과 여성의 상동 구조물 
+발생 구조물 
+남성 
+여성 
+중신관 
+부고환 
+정관 및 정낭 
+사정관 
+부고환수 
+난소위체 
+Gartner관 
+ 
+자궁관술수 
+Muller관 (중신옆관) 
+고환수 
+전립선소실 (Utricle) 
+자궁관 
+자궁 
+질 (근위부 4/5) 
+Muller 결절  
+(fused paramesonephric duct) 
+정구 (Verumontanum) 
+처녀막 부위 
+동질망울 (sinovaginal bulb) 
+전립선소실의 일부 
+질 (원위부 1/5) 
+동질망울과 요로생식동의 접합부 
+자연소실 
+처녀막 
+요로생식동 (근위부) 
+방광 (삼각부 제외) 
+전립선요도 (정구 위쪽) 
+방광 (삼각부 제외) 
+요도 전체 
+요로생식동 (원위부) 
+전립선요도 (정구 아래쪽) 
+막양부요도 
+질전정 
+생식결절 
+음경 
+음핵 
+요도생식주름 
+음경요도 
+소음순 
+음순음낭융기 
+음낭 
+대음순

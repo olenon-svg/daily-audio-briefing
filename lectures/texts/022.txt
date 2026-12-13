@@ -1,0 +1,214 @@
+=== p.1 ===
+요로결석의 치료 
+Management of Urolithiasis 
+비뇨기과 이상철 
+수업성과 
+1. 요로결석의 치료방법과 적응증을 열거할 수 있다. (3-1-2) 
+2. 요로결석의 종류에 따른 예방법을 설명할 수 있다. (3-2-2) 
+3. 요로결석의 일반적인 식이요법을 설명할 수 있다. (2-1-1) 
+4. 특수한 경우의 요로결석에 대한 치료방법을 설명할 수 있다. (3-2-2) 
+5. 체외충격파쇄석술의 원리와 금기증을 열거할 수 있다. (2-2-1) 
+ 
+ 
+I. 치료 방법  
+ 
+1. 대기요법 
+- 자연 배출률: 60-70%  
+  - 4~5mm: 40-50% chance (4mm 이하: 90%) 
+  - More than 6mm: less than 5% 
+  - Distal ureter (50%), mid ureter (25%), upper ureter (10%) 
+  - Mostly within a 6-week period after the onset of symptom 
+  
+2. 체외충격파쇄석술 (ESWL) 
+  - 1st choice for almost urinary tract stone 
+ 
+3. 내비뇨기과적 처치 
+(1) 요관경하배석술 (ureteroscopic stone extraction, URS) 
+  - 66-100% of success rate 
+  - 5-30% complication rate 
+  - lithotrite의 종류:  electrohydraulic, ultrasonic, laser system, lithoclast
+
+=== p.2 ===
+(2) 경피적신절석술 (percutaneous nephrolithotomy, PNL) 
+  - Treatment of choice for large renal stone (more than 2cm) 
+  - For staghorn calculi, diverticular stone, renal anomaly 
+ 
+4. 외과적 치료: rarely indicated 
+ 
+5. 내과적 치료  
+(1) 용해 요법: Dissolution therapy 
+1) Uric acid stone 
+  - Sodium bicarbonate (650-1000mg/day) 
+  - K-citrate 
+  - Allopurinol 
+     
+2) Cystine stone 
+  - D-penicillamine  
+  - N-acetylcysteine 
+  - alpha-mercaptopropionylglycine  
+- Captopril 
+ 
+3) Struvite stone 
+  - Acetohydroxamic acid(AHA) : urease inhibitor 
+  - Urinary acidification 
+    -- Suby's G solution 
+    -- Hemiacidrin, Renacidin (Cx: magnesium toxicity) 
+  - Antibiotics  
+ 
+(2) 배출촉진요법 (Medical expulsive therapy, MET) 
+- 알파차단제 
+- 칼슘통로차단제 
+ 
+II. 요석의 예방 (PREVENTION) 
+(1) 수분 섭취
+
+=== p.3 ===
+- 하루 배뇨량 2000cc 이상을 권장 
+  - 야간 이뇨 
+  - 일정한 간격으로 섭취 
+(2) periodic office visit: 주기적인 상담 
+(3) 식이요법  
+  - 비특이적 요법 
+  - 특이적 요법: 대사 검사를 이용 
+(4) 약물요법: potassium citrate, Thiazide, Allopurinol, Magnesium, etc. 
+(5) 대사 검사 방법:  
+ 
+III. 특수한 경우의 요석 
+ 
+1. 임신부의 요석 
+- Relatively rare incidence: 1:1500 
+- Mostly during 2nd and 3rd trimester (90%) 
+- Initial investigation: ultrasonography, limited abdominal X-ray 
+- Treatment 
+    -- Conservative: spontaneous expel (70%) 
+    -- Urinary diversion: double-J stent, nephrostomy 
+    -- delayed until after delivery 
+ 
+2. 신기형에 동반된 요석 
+(1) 해면신 (Medullary Sponge Kidney) 
+  - Tubular ectasia 
+  - Nephrolithiasis in 50% of affected patients 
+ 
+(2) 마제철신 (Horseshoe kidney, 말굽콩팥) 
+  - Most common renal fusion anomaly (1 in 4000 births) 
+  - displace collecting system with high insertion of ureters 
+  - predisposing to UTI and renal calculi (20%) 
+  - 치료: ① ESWL(60-70% success rate), ② PCNL(75-90%, 1st-line option) 
+ 
+(3) 골반신 (Pelvic kidney) 
+  - bounded posteriorly by bony pelvis & anteriorly by bowel
+
+=== p.4 ===
+(cf.) Transplanted kidney, ectopic kidney 
+  - 치료: ① ESWL(1st-line option), ② URS, ③ laparoscopically-assisted 
+ 
+3. 폐색에 동반된 요석 (Intrarenal obstruction) 
+(1) 신배게실 (Caliceal diverticula) 
+  - Fluid-filled cavity that communicates with the collecting system by narrow neck 
+  - Congenital in origin 
+  - 0.2-0.5% of the population 
+  - Calculi in diverticula: 50% 
+  - 증상: asymptomatic (m/c). Recurrent UTI, dull flank pain 
+  - 치료: ①SWL, ②PCNL (1st-line option), ③RIRS, ④laparoscopic approach 
+ 
+(2) 신우요관협착 (Ureteropelvic junction obstruction) 
+  - Stone occurrence: 16-30% 
+  - 치료: ① PCNL with endopyelotomy, ② laparoscopically 
+ 
+4. Patients Body Habitus 
+(1) 병적 비만 (morbid obesity)  
+  - BMI > 25 
+  - ① URS (1st-line option), ② PCNL 
+ 
+(2) 소아의 요석 (small body) 
+  - ① open surgery, ② SWL(1st-line therapy), ③ PCNL, ④ URS  
+ 
+5. 신세뇨관산증 (Renal Tubular Acidosis) 
+  - Type I: distal tubular hydrogen ion excretion defect 
+          Acidemia, family history, nephrocalcinosis, hypocitraturia 
+          Fasting urinary pH greater than 6.0 
+          Calcium phosphate stone 
+   
+Cf) Nephrocalcinosis: RTA, HPT, PHO, Vitamin D metabolic disorder 
+Dent’s disease, Bartter’s syndrome, medullary sponge kidney
+
+=== p.5 ===
+6. 소아의 요석: requiring thorough metabolic evaluation 
+ 
+IV. 방광석 (BLADDER STONES) 
+ 
+1. 분류 
+(1) 원발성 방광석 (Primary bladder stones) 
+  - Commonly in children in parts of India, Indonesia, Middle East, and China 
+  - composed of ammonium acid urate 
+ 
+(2) 속발성 방광석 (Secondary bladder stone) 
+  - As a result of underlying urologic pathology 
+  - Nearly always occur in men 
+  - Etiology 
+     a. BPH                            b. urethral stricture 
+     c. neurogenic bladder dysfunction   d. chronic indwelling catheter 
+     e. foreign body: suture material      f. ureteral stones passing into bladder  
+  - Composition of stones 
+     a. calcium oxalate: in USA      b. Uric acid and urate : in European 
+ 
+2. 진단  
+- Symptom 
+-- Hematuria, frequency, hesitancy, dysuria, dribbling 
+    -- Chronic urinary tract infection 
+    -- Sudden interruption of urinary stream 
+  - Mostly radiopaque: apparent on a plain film 
+  - Cystoscopy: confirming the diagnosis 
+ 
+3. 치료 
+  - Cystoscopic litholapaxy, lithotripsy 
+  - Cystolithotomy    
+  - TUR-P
+
+=== p.6 ===
+(cf) 기타: 요도석, 전립선석 및 정낭석 
+ 
+ 
+V. 체외충격파쇄석술 (Extracorporeal Shock Wave Lithotripsy) 
+ 
+1. ESWL의 개발 
+(1) experimental study (1974∼1980)   
+  - Experimental canine study (Chaussy): successful results 
+(2) Clinical application 
+  - 1980. Feb. 20: first trial 
+  - HM-3 (1983): 1st generation ESWL 
+  - FDA approval (1984) 
+ 
+2. ESWL의 구성  
+(1) Energy source (generator)  
+- Electrohydraulic energy 
+- Piezoelectric energy 
+- Electromagnetics 
+(2) Coupling system (gantry): water cushion, water bath 
+(3) Localization system (X-ray, US) 
+ 
+3. 요석 분쇄의 기전 (Mech. of stone fragmentation) 
+(1) Reflected tensile wave 
+(2) Cavitation theory 
+ 
+4. Bio-effect of ESWL 
+- Effect on cells: transient and almost recovered rapidly 
+- Effect on organs 
+-- Lung-hemoptysis 
+-- Embryo-fatal
+
+=== p.7 ===
+5. ESWL의 금기증  
+(1) 상대적 금기증  
+- Children 
+- Pacemaker 
+- bleeding diathesis 
+- Aortic aneurysm 
+- Obesity, distal obstruction  
+- Deformity, Infection etc. 
+(2) 절대적 금기증 
+  - Pregnant women 
+ 
+6. 성공률 
+- 50-80%   
+- 분쇄 정도: uric acid > COD > Struvite > apatite > COM > brushite > cystine

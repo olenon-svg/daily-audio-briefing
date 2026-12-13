@@ -1,0 +1,740 @@
+{
+  "subject": "신장요로의학",
+  "synced_at": "2026-12-14T00:46:57.048861+09:00",
+  "exams": [
+    {
+      "name": "기초의학 종합시험",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "1차 평가 (요로의학, 001~034)",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "2차 평가 (신장학, 035~080)",
+      "date": "2027-01-08"
+    }
+  ],
+  "lectures": [
+    {
+      "num": "001",
+      "professor": "김원태",
+      "title": "비뇨기계해부학",
+      "date": "2026-12-14",
+      "period": "1교시",
+      "has_text": true,
+      "text_file": "lectures/texts/001.txt"
+    },
+    {
+      "num": "002",
+      "professor": "이상철",
+      "title": "발생학",
+      "date": "2026-12-14",
+      "period": "2교시",
+      "has_text": true,
+      "text_file": "lectures/texts/002.txt"
+    },
+    {
+      "num": "003",
+      "professor": "김경",
+      "title": "성분화이상",
+      "date": "2026-12-14",
+      "period": "3교시",
+      "has_text": false,
+      "note": "강의록 PDF 누락 (구족보 003_이상철_성분화이상 참고)"
+    },
+    {
+      "num": "004",
+      "professor": "조범상",
+      "title": "신장요로계영상의학1",
+      "date": "2026-12-14",
+      "period": "5교시",
+      "has_text": true,
+      "text_file": "lectures/texts/004.txt"
+    },
+    {
+      "num": "005",
+      "professor": "조범상",
+      "title": "신장요로계영상의학2",
+      "date": "2026-12-14",
+      "period": "6교시",
+      "has_text": true,
+      "text_file": "lectures/texts/005.txt"
+    },
+    {
+      "num": "006",
+      "professor": "김철한",
+      "title": "신질환의핵의학",
+      "date": "2026-12-14",
+      "period": "7교시",
+      "has_text": true,
+      "text_file": "lectures/texts/006.txt"
+    },
+    {
+      "num": "007",
+      "professor": "김원태",
+      "title": "비뇨기계영상검사",
+      "date": "2026-12-14",
+      "period": "8교시",
+      "has_text": true,
+      "text_file": "lectures/texts/007.txt"
+    },
+    {
+      "num": "008",
+      "professor": "김원태",
+      "title": "비뇨의학과기계와사용법",
+      "date": "2026-12-14",
+      "period": "9교시",
+      "has_text": true,
+      "text_file": "lectures/texts/008.txt"
+    },
+    {
+      "num": "009",
+      "professor": "이옥준",
+      "title": "비뇨기계종양병리",
+      "date": "2026-12-15",
+      "period": "1~2교시",
+      "has_text": true,
+      "text_file": "lectures/texts/009.txt"
+    },
+    {
+      "num": "010",
+      "professor": "김원태",
+      "title": "전립선비대증",
+      "date": "2026-12-15",
+      "period": "3교시",
+      "has_text": true,
+      "text_file": "lectures/texts/010.txt"
+    },
+    {
+      "num": "011",
+      "professor": "윤석중",
+      "title": "비뇨기종양(신장요도고환음경종양)",
+      "date": "2026-12-16",
+      "period": "1~3교시",
+      "has_text": true,
+      "text_file": "lectures/texts/011.txt"
+    },
+    {
+      "num": "012",
+      "professor": "윤석중",
+      "title": "비뇨기종양(요관방광질환)",
+      "date": "2026-12-16",
+      "period": "1~3교시",
+      "has_text": true,
+      "text_file": "lectures/texts/012.txt"
+    },
+    {
+      "num": "013",
+      "professor": "윤석중",
+      "title": "비뇨기종양(음경 및 남성요도병)",
+      "date": "2026-12-16",
+      "period": "1~3교시",
+      "has_text": true,
+      "text_file": "lectures/texts/013.txt"
+    },
+    {
+      "num": "014",
+      "professor": "윤석중",
+      "title": "비뇨기종양(비뇨기종양요로상피)",
+      "date": "2026-12-16",
+      "period": "1~3교시",
+      "has_text": true,
+      "text_file": "lectures/texts/014.txt"
+    },
+    {
+      "num": "015",
+      "professor": "김용준",
+      "title": "비뇨기종양전립선",
+      "date": "2026-12-16",
+      "period": "5교시",
+      "has_text": true,
+      "text_file": "lectures/texts/015.txt"
+    },
+    {
+      "num": "016",
+      "professor": "김경",
+      "title": "내비뇨시술및복강경",
+      "date": "2026-12-16",
+      "period": "6교시",
+      "has_text": true,
+      "text_file": "lectures/texts/016.txt"
+    },
+    {
+      "num": "017",
+      "professor": "김경",
+      "title": "감염성질환",
+      "date": "2026-12-16",
+      "period": "7교시",
+      "has_text": true,
+      "text_file": "lectures/texts/017.txt"
+    },
+    {
+      "num": "018",
+      "professor": "김원동",
+      "title": "비뇨기계종양의방사선치료",
+      "date": "2026-12-16",
+      "period": "8교시",
+      "has_text": true,
+      "text_file": "lectures/texts/018.txt"
+    },
+    {
+      "num": "019",
+      "professor": "이상철",
+      "title": "폐쇄성 요로이상",
+      "date": "2026-12-17",
+      "period": "1교시",
+      "has_text": true,
+      "text_file": "lectures/texts/019.txt"
+    },
+    {
+      "num": "020",
+      "professor": "이상철",
+      "title": "손상",
+      "date": "2026-12-17",
+      "period": "2교시",
+      "has_text": true,
+      "text_file": "lectures/texts/020.txt"
+    },
+    {
+      "num": "021",
+      "professor": "이상철",
+      "title": "요로결석",
+      "date": "2026-12-17",
+      "period": "3교시",
+      "has_text": true,
+      "text_file": "lectures/texts/021.txt"
+    },
+    {
+      "num": "022",
+      "professor": "이상철",
+      "title": "요로결석치료",
+      "date": "2026-12-17",
+      "period": "5교시",
+      "has_text": true,
+      "text_file": "lectures/texts/022.txt"
+    },
+    {
+      "num": "023",
+      "professor": "김용준",
+      "title": "요역동학적검사",
+      "date": "2026-12-17",
+      "period": "6교시",
+      "has_text": true,
+      "text_file": "lectures/texts/023.txt"
+    },
+    {
+      "num": "024",
+      "professor": "김용준",
+      "title": "신경인성방광",
+      "date": "2026-12-17",
+      "period": "7교시",
+      "has_text": true,
+      "text_file": "lectures/texts/024.txt"
+    },
+    {
+      "num": "025",
+      "professor": "김용준",
+      "title": "신경인성방광치료",
+      "date": "2026-12-17",
+      "period": "8교시",
+      "has_text": true,
+      "text_file": "lectures/texts/025.txt"
+    },
+    {
+      "num": "026",
+      "professor": "김경",
+      "title": "소아신장질환",
+      "date": "2026-12-21",
+      "period": "1교시",
+      "has_text": true,
+      "text_file": "lectures/texts/026.txt"
+    },
+    {
+      "num": "027",
+      "professor": "김경",
+      "title": "소아 요관질환",
+      "date": "2026-12-21",
+      "period": "2교시",
+      "has_text": false,
+      "note": "강의록 PDF 누락"
+    },
+    {
+      "num": "028",
+      "professor": "김경",
+      "title": "소아 하부요로질환",
+      "date": "2026-12-21",
+      "period": "3교시",
+      "has_text": false,
+      "note": "강의록 PDF 누락"
+    },
+    {
+      "num": "029",
+      "professor": "하태선",
+      "title": "소아요로감염과VUR",
+      "date": "2026-12-21",
+      "period": "5~7교시",
+      "has_text": true,
+      "text_file": "lectures/texts/029.txt"
+    },
+    {
+      "num": "030",
+      "professor": "김경",
+      "title": "[소그룹토의] 요실금",
+      "date": "2026-12-21",
+      "period": "8교시",
+      "has_text": false,
+      "note": "강의록 PDF 누락"
+    },
+    {
+      "num": "031",
+      "professor": "김경",
+      "title": "[소그룹토의] 배뇨곤란",
+      "date": "2026-12-21",
+      "period": "9교시",
+      "has_text": false,
+      "note": "강의록 PDF 누락"
+    },
+    {
+      "num": "032",
+      "professor": "김경",
+      "title": "소아생식기질환",
+      "date": "2026-12-22",
+      "period": "1교시",
+      "has_text": true,
+      "text_file": "lectures/texts/032.txt"
+    },
+    {
+      "num": "033",
+      "professor": "김경",
+      "title": "염증성질환",
+      "date": "2026-12-22",
+      "period": "2교시",
+      "has_text": false,
+      "text_file": ""
+    },
+    {
+      "num": "034",
+      "professor": "김원태",
+      "title": "[소그룹토의] 요도분비물",
+      "date": "2026-12-22",
+      "period": "3교시",
+      "has_text": true,
+      "text_file": "lectures/texts/034.txt"
+    },
+    {
+      "num": "035",
+      "professor": "이상진",
+      "title": "신장의구조와기능",
+      "date": "2026-12-24",
+      "period": "1교시",
+      "has_text": false,
+      "text_file": ""
+    },
+    {
+      "num": "036",
+      "professor": "이상진",
+      "title": "사구체",
+      "date": "2026-12-24",
+      "period": "2교시",
+      "has_text": false,
+      "text_file": ""
+    },
+    {
+      "num": "037",
+      "professor": "이상진",
+      "title": "근위세뇨관의재흡수기능",
+      "date": "2026-12-24",
+      "period": "3교시",
+      "has_text": false,
+      "text_file": ""
+    },
+    {
+      "num": "038",
+      "professor": "이상진",
+      "title": "헨레고리와원위네프론",
+      "date": "2026-12-24",
+      "period": "5교시",
+      "has_text": false,
+      "text_file": ""
+    },
+    {
+      "num": "039",
+      "professor": "이상진",
+      "title": "체액량의조절",
+      "date": "2026-12-24",
+      "period": "6교시",
+      "has_text": false,
+      "text_file": ""
+    },
+    {
+      "num": "040",
+      "professor": "이상진",
+      "title": "칼륨,전해질조절",
+      "date": "2026-12-24",
+      "period": "7교시",
+      "has_text": false,
+      "text_file": ""
+    },
+    {
+      "num": "041",
+      "professor": "이상진",
+      "title": "산염기조절",
+      "date": "2026-12-24",
+      "period": "8교시",
+      "has_text": false,
+      "text_file": ""
+    },
+    {
+      "num": "042",
+      "professor": "이상진",
+      "title": "QA-신장의기능",
+      "date": "2026-12-24",
+      "period": "9교시",
+      "has_text": false,
+      "text_file": ""
+    },
+    {
+      "num": "043",
+      "professor": "김찬형",
+      "title": "이뇨제1",
+      "date": "2026-12-28",
+      "period": "1교시",
+      "has_text": false,
+      "text_file": ""
+    },
+    {
+      "num": "044",
+      "professor": "김찬형",
+      "title": "이뇨제2",
+      "date": "2026-12-28",
+      "period": "2교시",
+      "has_text": false,
+      "text_file": ""
+    },
+    {
+      "num": "045",
+      "professor": "김양미",
+      "title": "신장의호르몬",
+      "date": "2026-12-28",
+      "period": "3교시",
+      "has_text": false,
+      "text_file": ""
+    },
+    {
+      "num": "046",
+      "professor": "김지혜",
+      "title": "저나트륨혈증, 고나트륨혈증강의록",
+      "date": "2026-12-28",
+      "period": "5교시",
+      "has_text": false,
+      "text_file": ""
+    },
+    {
+      "num": "047",
+      "professor": "김지헤",
+      "title": "수액요법",
+      "date": "2026-12-28",
+      "period": "6교시",
+      "has_text": false,
+      "text_file": ""
+    },
+    {
+      "num": "048",
+      "professor": "김혜영",
+      "title": "저칼륨혈증고칼륨혈증",
+      "date": "2026-12-28",
+      "period": "7교시",
+      "has_text": false,
+      "text_file": ""
+    },
+    {
+      "num": "049",
+      "professor": "김혜영",
+      "title": "대사성산증,대사성알카리즘",
+      "date": "2026-12-28",
+      "period": "8교시",
+      "has_text": false,
+      "text_file": ""
+    },
+    {
+      "num": "050",
+      "professor": "김혜영",
+      "title": "신질환의 임상적접근법",
+      "date": "2026-12-28",
+      "period": "9교시",
+      "has_text": false,
+      "text_file": ""
+    },
+    {
+      "num": "051",
+      "professor": "신경섭",
+      "title": "신장 비뇨기계의 진단의학검사",
+      "date": "2026-12-29",
+      "period": "1~2교시",
+      "has_text": false,
+      "text_file": ""
+    },
+    {
+      "num": "052",
+      "professor": "조현정",
+      "title": "사구체구조,신증후군",
+      "date": "2026-12-29",
+      "period": "3교시",
+      "has_text": false,
+      "text_file": ""
+    },
+    {
+      "num": "053",
+      "professor": "조현정",
+      "title": "사구체질환1",
+      "date": "2026-12-29",
+      "period": "5교시",
+      "has_text": false,
+      "text_file": ""
+    },
+    {
+      "num": "054",
+      "professor": "조현정",
+      "title": "사구체질환2",
+      "date": "2026-12-29",
+      "period": "6교시",
+      "has_text": false,
+      "text_file": ""
+    },
+    {
+      "num": "055",
+      "professor": "조현정",
+      "title": "당뇨병과 신장",
+      "date": "2026-12-29",
+      "period": "7교시",
+      "has_text": false,
+      "text_file": ""
+    },
+    {
+      "num": "056",
+      "professor": "김혜영",
+      "title": "[소그룹토의]저칼륨혈증,대사성산증,대사성알카리증",
+      "date": "2026-12-29",
+      "period": "8~9교시",
+      "has_text": false,
+      "text_file": ""
+    },
+    {
+      "num": "057",
+      "professor": "조현정",
+      "title": "감염과신장",
+      "date": "2026-12-30",
+      "period": "1교시",
+      "has_text": false,
+      "text_file": ""
+    },
+    {
+      "num": "058",
+      "professor": "조현정",
+      "title": "낭성신질환",
+      "date": "2026-12-30",
+      "period": "2교시",
+      "has_text": false,
+      "text_file": ""
+    },
+    {
+      "num": "059",
+      "professor": "조현정",
+      "title": "유전성신질환",
+      "date": "2026-12-30",
+      "period": "3교시",
+      "has_text": false,
+      "text_file": ""
+    },
+    {
+      "num": "060",
+      "professor": "조현정",
+      "title": "HUSTTP",
+      "date": "2026-12-30",
+      "period": "5교시",
+      "has_text": false,
+      "text_file": ""
+    },
+    {
+      "num": "061",
+      "professor": "이호창",
+      "title": "사구체질환의손상기전형태학적변화",
+      "date": "2026-12-30",
+      "period": "6~7교시",
+      "has_text": false,
+      "text_file": ""
+    },
+    {
+      "num": "062",
+      "professor": "김선문",
+      "title": "급성신손상",
+      "date": "2026-12-31",
+      "period": "1교시",
+      "has_text": false,
+      "text_file": ""
+    },
+    {
+      "num": "063",
+      "professor": "김선문",
+      "title": "급성신손상치료 강의(1)",
+      "date": "2026-12-31",
+      "period": "2교시",
+      "has_text": false,
+      "text_file": ""
+    },
+    {
+      "num": "064",
+      "professor": "김선문",
+      "title": "급성신손상치료 문제(2)",
+      "date": "2026-12-31",
+      "period": "2교시",
+      "has_text": false,
+      "text_file": ""
+    },
+    {
+      "num": "065",
+      "professor": "김선문",
+      "title": "고혈압과신장",
+      "date": "2026-12-31",
+      "period": "3교시",
+      "has_text": false,
+      "text_file": ""
+    },
+    {
+      "num": "066",
+      "professor": "김지혜",
+      "title": "간질성질환",
+      "date": "2026-12-31",
+      "period": "5교시",
+      "has_text": false,
+      "text_file": ""
+    },
+    {
+      "num": "067",
+      "professor": "김지혜",
+      "title": "횡문근융해증,출혈열신증후군",
+      "date": "2026-12-31",
+      "period": "6교시",
+      "has_text": false,
+      "text_file": ""
+    },
+    {
+      "num": "068",
+      "professor": "김지혜",
+      "title": "독성신병증-조영제,항생제",
+      "date": "2026-12-31",
+      "period": "7교시",
+      "has_text": false,
+      "text_file": ""
+    },
+    {
+      "num": "069",
+      "professor": "김혜영",
+      "title": "만성신질환",
+      "date": "2027-01-04",
+      "period": "1교시",
+      "has_text": false,
+      "text_file": ""
+    },
+    {
+      "num": "070",
+      "professor": "김혜영",
+      "title": "만성신질환합병증",
+      "date": "2027-01-04",
+      "period": "2교시",
+      "has_text": false,
+      "text_file": ""
+    },
+    {
+      "num": "071",
+      "professor": "김혜영",
+      "title": "투석요법",
+      "date": "2027-01-04",
+      "period": "3교시",
+      "has_text": false,
+      "text_file": ""
+    },
+    {
+      "num": "072",
+      "professor": "김선문",
+      "title": "신장이식",
+      "date": "2027-01-04",
+      "period": "5교시",
+      "has_text": false,
+      "text_file": ""
+    },
+    {
+      "num": "073",
+      "professor": "정기욱",
+      "title": "신장이식과이식면역검사",
+      "date": "2027-01-04",
+      "period": "6교시",
+      "has_text": false,
+      "text_file": ""
+    },
+    {
+      "num": "074",
+      "professor": "유권철",
+      "title": "외과계수술혈관이식수술",
+      "date": "2027-01-05",
+      "period": "1교시",
+      "has_text": false,
+      "text_file": ""
+    },
+    {
+      "num": "075",
+      "professor": "하태선",
+      "title": "소아사구체질환1",
+      "date": "2027-01-05",
+      "period": "2교시",
+      "has_text": false,
+      "text_file": ""
+    },
+    {
+      "num": "076",
+      "professor": "하태선",
+      "title": "소아사구체질환2",
+      "date": "2027-01-05",
+      "period": "3교시",
+      "has_text": false,
+      "text_file": ""
+    },
+    {
+      "num": "077",
+      "professor": "김선문",
+      "title": "[소그룹토의]핍뇨",
+      "date": "2027-01-05",
+      "period": "7~8교시",
+      "has_text": false,
+      "text_file": ""
+    },
+    {
+      "num": "078",
+      "professor": "이상진",
+      "title": "[POGIL] 대사성산증대사성알칼리증",
+      "date": "2027-01-06",
+      "period": "1~2교시",
+      "has_text": false,
+      "text_file": ""
+    },
+    {
+      "num": "079",
+      "professor": "이상진",
+      "title": "[POGIL]저칼륨혈증고칼륨혈증",
+      "date": "2027-01-06",
+      "period": "3~5교시",
+      "has_text": false,
+      "text_file": ""
+    },
+    {
+      "num": "080",
+      "professor": "이상진",
+      "title": "[POGIL]저나트륨혈증고나트륨혈증",
+      "date": "2027-01-06",
+      "period": "6~7교시",
+      "has_text": false,
+      "text_file": ""
+    }
+  ]
+}

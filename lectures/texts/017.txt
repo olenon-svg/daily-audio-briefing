@@ -1,0 +1,1052 @@
+=== p.1 ===
+감염 및 염증성 질환 
+ 
+비뇨의학과 김경 
+ 
+ 수업성과 
+I. 비특이성 감염 
+1. 
+세균뇨, 
+재감염(reinfection), 
+재발감염(relapse), 
+지속세균뇨, 
+복합감염
+(complicated UTI)을 정의할 수 있다.(1-3-3) 
+2. 
+급성방광염의 증상과 요검사소견을 나열하고 치료원칙을 설명할 수 있다.(1-3-3) 
+3. 
+여성의 질과 요도의 해부학적 근접성과 젊은 여성에서의 성교 후 발생하는 방광염
+의 상관관계를 설명하고, 처치에 대하여 기술할 수 있다.(1-3-3) 
+4. 
+급성전립샘염의 증상과 신체검사 소견을 기술할 수 있다.(1-3-3) 
+5. 
+요로감염에 있어서 치료에도 불구하고 세균뇨가 지속될 때 주원인들을 나열할 
+수 있다.(1-3-3) 
+6. 
+비뇨생식기계의 세균감염 경로를 열거할 수 있다.(1-3-3) 
+7. 
+급성깔때기콩팥염의 치료원칙을 설명할 수 있다.(1-3-3) 
+8. 
+깔때기콩팥염의 합병증과 일반적 예후에 대하여 설명할 수 있다.(1-3-3) 
+9. 
+콩팥고름집의 발병기전을 이해하여 급성깔때기콩팥염과 치료의 차이점을 설명할 
+수 있다.(2-1-1) 
+10. 콩팥주위고름집의 전형적인 임상소견(증상, 검사실 소견 및 방사선검사)을 기술하
+고 감별진단 및 치료를 설명할 수 있다.(2-1-1) 
+11. 만성비세균성 전립샘염의 원인을 열거하고, 치료방법을 기술할 수 있다.(1-3-3) 
+12. 만성전립샘염을 분류하고 전립선통과 비교할 수 있다.(2-1-1) 
+13. 음낭의 급성 동통성 부종을 유발하는 질환들을 열거하고 급성 부고환염과의 감별
+진단을 기술할 수 있다.(2-1-1) 
+14. 급성 부고환염의 원인과 증상을 열거하고 치료방법을 기술할 수 있다.(1-3-3) 
+15. 임산부의 요로감염에서 항생제 선택에 대하여 설명할 수 있다.(3-2-2)
+
+=== p.2 ===
+II. 특이성 감염 
+1. 
+요로의 특이성 감염의 종류를 열거할 수 있다. (1-3-3) 
+2. 
+결핵의 비뇨생식기계의 침입경로 및 병인에 대하여 설명할 수 있다. (1-3-3) 
+3. 
+생식기계 결핵을 의심할 수 있는 신체소견을 열거할 수 있다. (1-3-3) 
+4. 
+비뇨생식기계 결핵의 내과적 및 외과적 치료원칙을 설명할 수 있다. (1-3-3) 
+5. 
+비뇨생식기계의 결핵의 합병증을 기술할 수 있다. (1-3-3) 
+6. 
+요로결핵의 주요 증상을 열거할 수 있다. (1-3-3) 
+7. 
+요로결핵의 진단방법을 열거할 수 있다. (1-3-3) 
+8. 
+신결핵의 배설성 요로조영상 소견을 열거할 수 있다. (1-3-3) 
+9. 
+무균방광염의 원인을 열거할 수 있다. (1-3-3) 
+ 
+III. 성교전파성 질환 
+1. 
+임균성 요도염의 잠복기와 증상을 설명할 수 있다. (1-3-3) 
+2. 
+임균성 요도염이 의심되는 환자에서 검사방법을 열거할 수 있다. (1-3-3) 
+3. 
+임질후 요도염(postgonococcal urethritis)을 정의할 수 있다. (1-3-3) 
+4. 
+비임균 요도염의 원인에 대하여 설명할 수 있다. (1-3-3) 
+5.  남성 외성기의 궤양을 일으킬 수 있는 성병의 종류와 육안적 감별법을 설명할수 있
+다.(2-1-1) 
+6.  임균성 요도염과 비임균성 요도염의 잠복기. 증상. 검사소견을 비교할 수 있다.(2-1-1) 
+7.  임균성 요도염과 비임균성 요도염의 치료상의 차이점을 설명할 수 있다.(2-1-1) 
+8.  비뇨기계의 성전파성 질환의 원인균을 열거하고 남성과 여성에서 증상을 나타내는 정도
+를 비교할 수 있다.(2-1-1)
+
+=== p.3 ===
+감염총론 
+ 
+I. 분류 및 정의 
+ 
+1. 일차감염 (first infection)    
+-일차감염을 일으킨 여성 중 약 25%가 재발 
+2. 재발성감염 
+1) 미해결세균뇨 (unresolved bacteriuria) 
+-불충분한 치료로 인하여 (inadequate therapy) 
+-same pathogen 
+2) 지속세균뇨 (bacterial persistence) 
+-same bacterial infection after sterilization of urine 
+-대부분 요로의 기형과 연관됨 (associated with GU anomaly)   
+3) 재감염 (reinfection) 
+-a new infection with new pathogens 
+-most common type of recurrent infection (80%) 
+ 
+(cf) 지속세균뇨의 원인 (Cause of bacterial persistence) 
+·감염석 (infection stones) 
+·만성세균성전립선염 (chronic bacterial prostatitis) 
+·감염된 위축신 (unilateral infected atrophic kidney) 
+·중복요관 or 이소성신 (ureteral duplication and ectopic kidney) 
+·이물질 (foreign bodies) 
+·요도게실 (urethral diverticula) 
+·해면신 (unilateral medullary sponge kidney) 
+·수술 후 남아있는 감염된 요관잘린끝  
+(infected ureteral stumps following nephrectomy) 
+·감염성 요막낭종 (infected urachal cysts) 
+·infected communicating renal caliceal cysts 
+·신유두괴사 (papillary necrosis) 
+·paravesical abscess with fistula to bladder 
+ 
+3. 세균뇨와 요로감염 
+세균뇨와 함께 요로감염의 증상이 있을 경우에 요로감염으로 진단
+
+=== p.4 ===
+4. 위요로감염과 아래요로감염 
+·upper : kidney, ureter 
+·lower : bladder, prostate, urethra 
+ 
+5. 복잡성(complicated) 및 단순(simple, uncomplicated)요로감염 
+ 
+II. 비뇨생식기감염의 세균성원인  
+(Bacterial causing G-U infections) 
+ 
+·대부분 G(-) 세균성 감염 
+·E. coli, proteus, ...  
+ 
+ <표 2> 요로감염의 세균성 원인균 
+ 
+III. 요로감염의 경로 
+ 
+1. Ascending(상행성) infection: most common type 
+2. Hematogenous(혈행성): primarily staphylococcal, tuberculosis, abscess  
+formation 
+3. Lymphatogenous(림프성): very rare 
+4. Direct extension(직행성) of infection: from neighboring organs 
+G(+) cocci 
+G(-) rod 
+Other 
+Staphylococcus aureus 
+Staphylococcus epidermidis 
+Staphylococcus saprophyticus 
+Streptococcus, group D 
+  Streptococcus faecalis 
+  Streptococcus bovis 
+Streptococcus, group B 
+Citrobacter 
+Escherichia coli 
+Enterobacter sp. 
+Gardnerella vaginalis 
+Klebsiella sp. 
+Morganella morganii 
+Proteus sp, (P. mirabilis) 
+Providencia stuartii 
+Pseudomonas aeruginosa 
+Serratai sp. 
+Chlamydiae(C. trachomatis) 
+Mycoplasma 
+    (Ureaplasma urealyticum) 
+G(-) cocci 
+Neisseria gonorrhoeae
+
+=== p.5 ===
+IV. 요로감염의 인자 (감수성 및 방어기전) 
+ 
+1. 세균인자 (Bacterial Factors, 병독력, virulence) 
+1) 세균의 부착능력 및 이행능력 (adherence and migration)  
+  (cf) E. coli(대장균) 
+    (1) 단순요로감염의 90% 이상에서 원인균이다. 
+    (2) mostly O1, 2, 4, 6, 18, 75 
+    (3) fimbriae(술, 가장자리) or pili(섬모): hair-like appendages of bacterial cell 
+ surface 
+      ·1형 (Type 1 pili): mannose-sensitive형, 하부요로점막에 부착 
+      ·P형 (P pili): mannose-resistant형, 상부요로점막에 부착   
+2) 세균독성 : toxin 
+3) 내성발현 (bactericidal resistance)  
+4) 용혈소생산 (hemolysin production) 
+ 
+2. 숙주인자 (Host Factors): 방어기전 
+1) 요의 항균작용 
+  a. 요의 삼투압 
+  b. 유기산 
+  c. pH 
+  d. Zinc: prostatic secretion, antibactericidal 
+  e. normal flora of the periurethral gland 
+2) 요로계의 구조 및 기능에 의한 방어 
+  a. 요로상피의 수용성 (receptivity of epithelium) 
+    - by more binding sites for bacterial adhesins 
+    - by mucosal secretion (secretor vs non-secretor) 
+    - periurethral gland secretion 
+  b. urine flow 
+  c. upper G-U tract  
+    - 연동운동 (peristalsis) 
+    - renal blood flow 
+3) 면역기능에 이한 방어: IgA, G, M 등  
+ 
+(cf) 방광의 방어기전 
+   - urine emptying: most important defense of bladder
+
+=== p.6 ===
+- surface mucin 
+   - antibodies 
+   - osmolarity and pH 
+ 
+V. 요로감염의 진단 
+ 
+1. Urinalysis & Urine culture 
+1) 요채취 (Urine collection) 
+·치골상부천자흡입술 (suprapubic needle aspiration): least contamination 
+·in Men: 일반적으로 voided specimen으로 충분하다 
+·in female 
+  - 오염의 기회가 높다 
+  - cleaning + midstream collection 이나 혹은 catheterization을 시행 
+·요분할채취 (segmented urine collection): 3 glass test (VB1, VB2, EPS, VB3) 
+2) 요검사 (Urinalysis) 
+·현미경 검사: RBC, WBC, microorganism, epithelial cells, crystals 
+  - 농뇨 (pyuria) : >3 WBC/HPF         
+  - 세균뇨 (bacteriuria): detect only when 105/ml ↑ in urine culture 
+  - sensitivity: 80-95%,  specificity: 50-76% 
+·Dip stick test 
+  a. less sensitive than microscopic exam 
+  b. indirect evidence of bacteriuria and pyuria 
+    - nitrite: reduction to nitrite from nitrate by bacteria  
+    - leukocyte esterase: secreted by activated leukocyte 
+3) 요배양검사 (Urine Culture) 
+·세균의 동정 및 정량 
+·significant result: > 105CFU/ml 
+ 
+2. 병소의 감별 (Localization Studies) 
+·요관 카테터 삽입술 (ureteral catheterization): for upper tract 
+·CRP, LDH isoenzyme : unusual  
+·segmented voided urine: for lower tract
+
+=== p.7 ===
+VI. 항생제 (ANTIBIOTICS) 
+·mostly excreted via kidney 
+·higher concentration in the urine than serum 
+ 
+1. 분류 
+1) Trimethoprim-Sulfamethoxazole(TMP-SMX, bactrim  ) 
+  - most widely used drug for UTIs 
+  - high efficacy & low cost 
+2) Fluoroquinolones 
+  - inhibition of bacterial DNA synthesis 
+  - broad spectrum effectiveness 
+  - side effect: GI problem, dizziness, lightheadedness 
+3) Aminoglycoside 
+  - inhibition of protein synthesis 
+  - cover-up most G(-) pathogen 
+  - effective in pseudomonas spp. 
+  - synergistic effect with ampicillin 
+  - side effect: nephrotoxicity, ototoxicity 
+4) Cephalosporin 
+  - inhibition of cell wall synthesis (beta-lactam antibiotics) 
+     1st : G(+) 
+     2nd : oral prep, anaerobes and haemophilus influenzae 
+     3th: G(-) coverage, pseudomonas spp. 
+  - different action between generations 
+  - side effect: pseudomembranous colitis, hypersensitivity 
+5) Penicillin 
+  - beta-lactam ring 
+  - less effective in G(+) bacteria (effective in enterococci, staphylococcus ...) 
+  - frequently bacterial resistance 
+  - side effect: diarrhea, hypersensitivity 
+6) Nitrofurantoin 
+  - effective in G(-) bacteria 
+  - only used for UTIs, especially long-term prophylactic 
+  - infrequent bacterial resistance 
+  - side effect: pph neurophathy, pulmonary hypersensitivity
+
+=== p.8 ===
+(cf) 예방적 항균요법 (Antibiotic prophylaxis) 
+·for patients with high risk 
+  - DM, endocarditis, prosthesis, aging, immunocompromised 
+·cystoscopy: clean contamination, unnecessary in men 
+·TUR-P: recommended 
+·Prostatic biopsy: mandatory 
+·SWL: recommended although in low risk patients 
+ 
+(cf) Suppressive antimicrobial therapy (억제적 항균요법)  
+ 
+ 
+위요로감염 (Upper urinary tract infections) 
+ 
+I. 급성깔때기콩팥염 (Acute pyelonephritis) 
+ 
+1. 원인 
+1) E. coli: 80% of cases 
+2) Klebsiella, Proteus, Pseudomonas, Serratia, Enterobacter, Citrobacter 
+3) Enterococci, Staphylococcus aureus 
+ 
+2. 병인  
+1) 상행성감염: fecal-perineal-urethral progression 
+2) 호발요인  
+  a. VUR(방광요관역류) 
+  b. P fimbriae 
+  c. impaired ureteral peristalsis 
+3) 혈행성전파: staphylococcus, renal abscess, fulminant 
+ 
+3. 증상 및 징후 
+1) fever, chill, flank pain: Sx. triad 
+2) LUTS: dysuria, frequency, urgency 
+3) G-I symptom: nausea, vomiting, malaise  
+4) sign : fever, tachycardia, CVA tenderness, paralytic ileus
+
+=== p.9 ===
+4. 진단  
+1) 임상병리검사 
+  - leukocytosis 
+  - U/A & Urine culture: pyuria, bacteriuria (>100,000 CFU/mL) 
+  - Blood culture 
+2) 방사선검사  
+  - IVP: enlarged kidney, cortical striation, delayed excretion, dilated ureter. 
+  - CT scan: perfusion deficits 
+  - DMSA renal scan: perfusion defect 
+  - Doppler US   
+ 
+5. 치료 
+1) Antibiotics: for 2 to 3 weeks 
+2) if fever persists beyond 72h 
+- abscess, obstruction, or urinary tract abnormality needs to be ruled out 
+  - ultrasound or CT. 
+ 
+6. 합병증 
+1) Renal abscess 
+2) Sepsis 
+3) Renal scarring  
+ 
+ 
+II. 공기증깔때기콩팥염 (Emphysematous pyelonephritis) 
+ 
+1. 정의 
+신실질 내에 기종을 형성하는 급성의 괴사성 신우신염 
+Necrotizing renal infection characterized by gas within the renal parenchyma or 
+perinephric tissue. 
+ 
+2. 원인 및 병인 
+1) causative organism: E. coli,  Klebsiella ..... 
+2) 호발요인: DM(80-90%), Ureteral obstruction 
+ 
+3. 임상소견
+
+=== p.10 ===
+1) 증상: fever, flank pain, vomiting (symptom triad) 
+2) Dx.: plain film or non-contrast CT: presence of Gas 
+3) septicemia: 30-100% 
+4) pneumaturia 
+5) mortality: 38% 
+ 
+4. 치료  
+1) 원칙 
+  - Broad-spectrum antibiotics 
+  - prompt DM control 
+  - relief of Ureteral obstruction 
+2) medical, surgical, PCN 
+ 
+III. 만성깔때기콩팥염 (Chronic pyelonephritis) 
+ 
+1. 정의 
+세균감염이 반복되면서 신반흔과 신배의 파괴를 가져오는 경우 
+ 
+2. 원인 
+1) predisposing factor: diabetes, calculi, analgesic abuse, obstruction 
+2) reflux nephropathy(역류성신병변): renal scarring in children 
+ 
+3. 임상적 특징 
+1) usually incidental detection 
+2) 고혈압 및 신부전이 온다. (Hypertension or renal insufficiency) 
+3) 요로조영술  
+  (1) small atrophic kidney 
+  (2) renal scarring 
+  (3) contralateral compensatory hypertrophy  
+  (4) urolithiasis 
+  (5) dilated ureter: VUR or obstruction 
+ 
+4. 치료  
+1) 치료원칙 
+  (1) correction of underlying structural abnormalities
+
+=== p.11 ===
+(2) preventing recurrence of UTIs. 
+2) prophylactic antibiotics 
+3) surgical obstruction removal 
+4) stone removal 
+5) nephrectomy: HTN, infected stone, or reflux with poor(non) function 
+ 
+IV. RENAL ABSCESS(콩팥고름집) 
+ 
+1. 원인 
+1) 혈행성전파 : less common, staphylococcal, form of renal carbuncle 
+2) 상행성전파 : predominate, G(-) bacteria, corticomedullary abscess 
+3) 유발인자 
+  - reflux, stasis, calculi, pregnancy, neurogenic bladder, diabetes       
+ 
+2. 임상적특징 
+  - similar presentation with APN 
+ 
+3. 진단 
+1) 전산화단층촬영: diagnostic of choice, "ring sign" 
+2) 초음파검사: 빠르고 효과적이나 종물과 감별이 어려울 수 있다. 
+ 
+4. 치료 
+1) 항생제: vancomycin, cephalosporin 
+2) US(or CT)-guided aspiration 
+3) open drainage 
+ 
+(cf) Perinephric(신주위농양) & paranephric Abscess(신주변농양) 
+abscess formation of purulent material within the perinephric space between the kidney 
+and Gerota's fascia      
+   - route: Rupture from renal abscess 
+   - M/C cause: from ascending infection, E. coli 
+ 
+ 
+V. 고름콩팥증 및 감염물콩팥증  
+(Pyonephrosis & Infected hydronephrosis)
+
+=== p.12 ===
+1. associated with obstructed hydronephrosis 
+2. 유발인자 : stone, UTIs, urologic surgery 
+3. 진단 : US 
+4. 치료 : antibiotics and prompt drainage 
+ 
+VI. 황색육아종깔때기콩팥염 
+(Xanthogranulomatous pyelonephritis) 
+ 
+1. 정의 
+Xanthogranulomatous pyelonephritis is an unusual form of chronic bacterial infection 
+of the kidney that most often affects middle-aged or older women. 
+ 
+2. 특징 
+  1) severe, widespread renal destruction 
+  2) always obstructed or hydronephrotic 
+  3) highly ass with urolithiasis 
+4) 증상 : intermittent flank pain(70-90%),  fever or chill (45-70%) 
+ 
+3. 원인 
+  1) urinary obstruction followed by infection 
+2) P mirabilis and E. coli: most common organism 
+ 
+4. 병리 : Xanthoma cell (foamy lipid-laden macrophage) 
+ 
+5. 진단  
+  - CT is imaging modality of choice 
+- low attenuation by xanthoma cells, usually calcification 
+ 
+6. 치료 : Nephrectomy (Tx. of choice)
+
+=== p.13 ===
+아래요로감염 (Lower urinary tract infection) 
+ 
+I. 급성방광염 (Acute cystitis) 
+ 
+1. affects women predominantly 
+2. fecal-perineal-urethral route 
+3. 원인균 : E. coli (80%) 
+4. 증상과 징후 
+  1) frequency, urgency, dysuria 
+  2) low back pain, suprapubic pain 
+  3) hematuria 
+5. 진단 : urine culture, U/A 
+6. 치료 
+  1) antibiotics: TMP-SMX, nitrofurantoin, fluoroquinolone 
+  2) A 3-day treatment course seems optimal 
+ 
+ 
+II. 재발성요로감염, 만성방광염 (Recurrent urinary tract infection) 
+ 
+1. Bacterial persistence(세균지속감염) 
+  - removal of infection source: stone, obstruction .... 
+2. Reinfection(재감염) 
+  1) cause : ascending route(m/c), fistula,  
+  2) 진단 : cystoscopy, CT, GI studies 
+  3) 치료 
+    (1) low-dose continuous prophylaxis (for 6 months) 
+    (2) post-intercourse antibiotics (single full dose) 
+    (3) vaginal suppository 
+ 
+ 
+III. 기타방광염
+
+=== p.14 ===
+1. 간질성방광염 (Interstiitial cystitis) 
+2. 방사선방광염 (Radiation cystitis) 
+3. Cyclophosphamide 방광염  
+ 
+(cf) 임신중 세균뇨 (Bacteriuria in pregnancy) 
+ 
+1. 임신중 해부학적 및 생리학적 변화 
+1) hydroureter(수뇨관증) 
+    a. progesterone effect 
+    b. compression of gravid uterus 
+2) RBF & GFR ↑ 
+3) s-Cr & BUN ↓ 
+4) u-Prot ↑       
+ 
+2. 자연경과 
+1) 발생률: 3-9% 
+- similar with non-pregnant,  
+- but high susceptibility to pyelonephritis 
+2) 신우신염 발생률: 13.5-65%  (if treated, 0-3.5%) 
+Although the effect on the fetus remains unclear, pyelonephritis does have potential 
+complications for the mother. Bacteriuria in a pregnant woman should be treated 
+regardless of symptoms. 
+ 
+3. 항생제 
+1) penicillins & Cephalosporins 
+2) if necessary, prophylactic or suppression therapy 
+ 
+ 
+IV. 전립샘염 (Prostatitis) 
+ 
+1. 빈도 
+  - 10-30% of men (by 79 years of age)
+
+=== p.15 ===
+2. 분류, Classification (NIH, 1995) 
+<표 3> 전립선염의 분류 
+ 
+3. 진단  
+1) 3 glass test (3배분뇨법) 
+     VB1: urethral specimen  
+     VB2: bladder specimen 
+     EPS: prostatic massage 
+     VB3: specimen following massage  
+2) 2 glass test: alternative, pre & post massage specimen 
+3) Gold standard: Culture of the EPS 
+ 
+ 
+IV-1 급성세균전립샘염(Acute bacterial prostatitis) 
+ 
+1. 원인균: E. coli (80%), G(-) rod, enterococci, G(+) cocci (post catheterization) 
+2. 임상특징 
+  1) fever, chill 
+  2) LUTS, or urinary retention 
+  3) constitutional: malaise, arthralgia, myalgia 
+  4) DRE: enlarged tender, fluctuation 
+  5) hematuria, turbid urine 
+3. 진단 
+  1) made by symptoms and physical Ex. 
+NIDDK Classification 
+Criteria 
+Category I: Acute bacterial prostatitis 
+Category II: Chronic bacterial prostatitis 
+Category III: Chronic Pelvic Pain Syndrome 
+   A: Inflammatory type 
+   B: Noninflammatory type 
+Category IV:  
+Asymptomatic inflammatory Prostatitis 
+Acute, symptomatic bacterial infection 
+Recurrent prostate infection 
+No clearly identifiable infection 
+Leukocytes present in prostatic fluid (>10/HPF) 
+No leukocytes in prostatic fluid (<10/HPF) 
+No subjective symptom; detected incidentally on 
+   biopsy or examination fo prostatic fluid
+
+=== p.16 ===
+2) prostatic massage: not recommended (discomfort, bacteremia) 
+  3) if necessary, suprapubic cystostomy(치골상부방광루조성술) 
+4. 치료 
+  1) antibiotics: fluoroquinolone (for 4-6 weeks) 
+  2) analgesics, stool softner, bed rest 
+5. 합병증 : prostatic abscess(전립선농양) 
+ 
+IV-2. 만성세균전립샘염 (Chronic bacterial prostatitis) 
+ 
+1. 원인균: g(-) enteric, enterococci 
+2. 감수성요인 (susceptibility factor) 
+  1) alkalinity 
+  2) low level of Zinc 
+  3) prostatic calculi 
+3. 임상특징 
+  1) LUTS 
+  2) normal DRE 
+  3) prostatic calculi 
+  4) hematuria, hematospermia, urethral discharge: rare 
+4. 진단 
+  1) 단서: recurrent UTIs in men, recurrent bacteriuria 
+  2) 3 glass test: confirmation (at least 10X ↑ than VB1 or VB2) 
+5. 치료 
+  1) poor outcome: poor penetration, stubborn bacterial foci 
+  2) antibiotics: fluoroquinolone (choice) for 3-4 months 
+  3) alpha-blocker 
+  4) suppressive therapy: nitrofurantoin, TMP-SMX, ciprofloxacin 
+  5) surgical: prostatectomy(전립선적출술), TUR-P(경요도적전립선절제술) 
+6. 합병증 
+  1) recurrent UTIs. 
+  2) infertility 
+  3) poor QOL    
+ 
+IV-3. 만성골반통증후군 (Chronic pelvic pain syndrome, CPPS) 
+ 
+1. 원인
+
+=== p.17 ===
+1) bacterial infection(세균감염) (?) 
+  2) urinary back flow(요역류): chemical prostatitis (?) by urate & creatinine 
+  3) increased maximal urethral closing pressure(최대요도폐쇄압증가): 
+  4) male urethral syndrome (?) 
+  5) autoimmune process(자가면역반응) (?) 
+  6) spasm of pelvic muscle(골반근경련) (?) 
+2. 증상 
+  1) pain: testis, perineum, penis,  
+  2) LUTS: dysuria, slow stream, urgency, frequency 
+  3) sexual dysfunction 
+  4) tenderness of pelvic muscle 
+  5) tight anal sphincter 
+3. 진단 
+  - symptoms with EPS finding 
+4. 치료 : no definitive treatment 
+  1) 항생제: fluoroquinolone, tetracycline 
+  2) 알파차단제 (alpha-adrenergic blocking agent) 
+  3) allopurinol: reducing urate, 전립선에 대한 화학적자극 감소 
+  4) 골반이완 훈련 (pelvic floor relaxation) 
+  5) 전립선마사지 
+  6) 근이완제 
+  5) other 
+    (1) 소염제 (anti-inflammatory agent) 
+    (2) 좌욕 (sitz baths) 
+    (3) 정상적인 성생활 
+    (4) 자극성 음식 삼가 
+    (5) 장시간 앉아 있는 것을 금함 
+  6) 외과적요법  
+    (1) 초단파온열요법 (TUMT) 
+    (2) 레이저치료법 (laser therapy) 
+5. 합병증 
+  1) infertility 
+  2) poor QOL
+
+=== p.18 ===
+V. 부고환염 (EPIDIDYMITIS) 
+ 
+1. 병인 
+1) 상행성 전파 
+2) increased prostatic urethral pressure 
+3) instrumentation & prostatic surgery 
+ 
+2. 원인균 
+1) Chlamydia trachomatis (< 40-year old), STD 
+2) E. coli (>40) from bacteriuria or prostatitis 
+ 
+3. 임상특징 
+1) scrotal pain 
+2) scrotal enlargement 
+3) Fever usually 
+4) urethritis, cystitis, or prostatitis 등과 동반 됨 
+ 
+4. 진단 
+P/Ex. complemented with laboratory findings 
+    
+5. 감별진단 
+1) 고환염전(testicular torsion)과 감별을 요함 
+2) 감별방법 : Doppler ultrasonography or radionuclide scanning (more accurate) 
+ 
+6. 치료 
+1) 항생제 
+  a. N. gonorrhoeae : ceftriaxone with oral tetracycline 
+  b. G(-) pathogen: broad-spectrum Ab. 
+2) Epididymectomy(부고환절제술) 
+ 
+7. 합병증  
+1) abscess formation 
+2) chronic epididymitis 
+3) infertility 
+4) chronic orchialgia(만성고환통)
+
+=== p.19 ===
+특이성 비뇨생식기 감염 
+Specific Genitourinary Tract Infection 
+ 
+I. 결핵 (TUBERCULOSIS) 
+ 
+·chronic granulomatous infection 
+·same characteristics in other organs 
+·young adult between ages of 20-40 
+·male ≥ female 
+ 
+1. 원인 
+·Mycobacterium tuberculosis 
+  - 혈행성 전파 : most common 
+  - often not symptomatic or apparent 
+  - primary site : kidney or prostate (ascent or descent) 
+ 
+2. 병인 및 병리 
+1) 콩팥 및 요관 
+  (1) tubercle bacilli invasion vs normal tissue resistance                        
+  (2) 임상특징  
+    - very slow progression (15-20 years)    
+    - asymptomatic  
+    - presenting symptom : cystitis or hydronephrosis 
+  (3) pathology 
+    - Tubercle foci : glomeruli 
+    - caseous breakdown of renal parenchyma  
+       (caseation: micro abscess) - (cavitation: ulceration)  
+- (healing: fibrosis & scarring) 
+    - 종종 석회화를 동반한다. (Calcification)  
+    - ureter : fibrosis, shortening, straightening (pipe-stem, golf-hole) 
+2) 방광 
+  (1) vesical irritability : early clinical manifestation 
+  (2) pathology 
+    - tubercle formation (white or yellow raised nodules)
+
+=== p.20 ===
+- fibrosis and contracted with healing 
+3) 전립샘과 정낭 
+  (1) There is no local pain 
+  (2) occasionally primary hematogenous lesion 
+  (3) pathology 
+    - nodular induration on surface 
+    - large calcification : suggestive of tuberculosis 
+4) 부고환 및 고환 
+  (1) descended from prostate 
+  (2) no pain, abscess formation, scrotal sinus formation 
+  (3) pathology 
+    - "beaded" vas deferens 
+    - painless and enlarged firm mass in epididymis 
+    - testis : usually not involved  
+ 
+3. 임상소견 
+(cf) 요로의 결핵을 시사하는 소견 
+  a. chronic cystitis resistant to antibiotics 
+  b. pyuria without bacteria 
+  c. gross or microscopic hematuria 
+  d. non-tender enlarged epididymis 
+  e. beaded or thickened vas 
+  f. scrotal sinus tract 
+  g. nodular induration of prostate in a young man 
+ 
+1) 증상 및 징후 
+  (1) no classic clinical picture 
+  (2) most Sx.: vesical origin (cystitis) 
+    - Kidney & Ureter : asymptomatic, no sign 
+    - Bladder : burning, frequency, nocturia (earliest symptom) 
+                hematuria, suprapubic pain 
+    - Epididymis & Scrotum : painless induration, chronic draining sinus 
+    - Prostate & Seminal Vesicles : nodulation 
+  (3) active Tbc elsewhere : about less than half 
+2) 검사실 소견  
+  (1) clue : sterile pyuria(무균성농뇨) (** 2ndary pyogenic infection rate: 15-20%)
+
+=== p.21 ===
+- Acid-fast stain(항산성염색) : 60% diagnostic   
+  (2) Culture for tubercle bacilli 
+  (3) Tbc PCR  
+3) 방사선 검사 
+  (1) Chest PA 
+  (2) Plain KUB : calcification, renal enlargement, obliteration of psoas shadow 
+                 renal stone (≤10%), large prostatic calcification 
+  (3) 요로조영술 (typical changes) 
+    - moth eaten appearance (좀먹은 모양) 
+    - obliterations of calyces (신배영상소실) 
+    - caliectasis with infundibular stenosis (누두부협착 동반한 신배확장)  
+    - abscess cavity connected to calyces (신배와 연결된 농양에 의한 공동) 
+    - ureteral stricture, shortened or straitened ureter 
+              (요관협착, 길이감소된 또는 직선의 요관) 
+    - autonephrectomy(자가신적출) 
+  (4) Cystoscopy : always indicated 
+ 
+4. 감별진단 
+1) chronic non-specific cystitis or pyelonephritis 
+2) acute or chronic non-specific epididymitis 
+3) Amicobic cystitis 
+4) Interstitial cystitis 
+5) multiple small renal stone or nephrocalcinosis 
+6) necrotizing papillitis 
+7) medullary sponge kidney 
+8) coccidioidomycosis 
+9) biharziasis 
+ 
+5. 합병증 
+1) Kidney : perinephric abscess, stone, uremia ... 
+2) Ureter : stricture (m/c at UVJ), hydronephrosis, autonephrectomy ... 
+3) Bladder : contracted bladder, reflux, UVJ obstruction ...  
+4) Genital : sterility, abscess, scrotal sinus 
+ 
+6. 치료  
+· as Generalized disease
+
+=== p.22 ===
+· Basic treatment is medical 
+ 
+1) 내과적치료 (항결핵화학요법) 
+  - first-line : isonizid, rifampin, ethambutol, streptomycin, pyrazinamide 
+- 2nd-line : aminosalicylic acid(PAS), capreomycin, cycloserine, ethionamide, 
+ viomycin ... 
+  - Gow's protocol : 6 months course 
+  "In the healing process, ureteral stenosis or vesical contraction may develop" 
+ 
+2) 외과적 치료 (adjunct to overall therapy) 
+  - nephrectomy : non-functioning kidney, after 1-2 months of medical therapy 
+  - augmentation cystoplasty : contracted bladder 
+  - epididymectomy 
+- ureteral dilation : 50% cure rate 
+ 
+ 
+II. 무균방광염 (AMICROBIC, ABACTERIAL CYSTITIS) 
+·일반적인 방법으로는 염증을 일으키는 원인균을 검출할 수 없는 방광염의 총칭 
+·mostly adult men and boys 
+ 
+1. 원인 : unknown    
+- chlamydiae, mycoplasmas, adenovirus .... 
+ 
+2. 병인 및 병리 
+  - acute inflammation  
+  - severe vesical irritability with terminal hematuria 
+- edematous reddened mucosa, submucosal hemorrhage, leukocyte infiltration .... 
+ 
+3. 임상소견 
+  - urethral discharge : initial sign in men 
+  - abrupt vesical irritability 
+  - Laboratory : leukocytosis, hematopyuria, negative culture 
+- Cystoscopy is not indicated 
+ 
+4. 감별진단
+
+=== p.23 ===
+- tuberculosis, pyogenic cystitis, chronic prostatitis, interstitial cystitis 
+ 
+5. 치료 
+  - usually self-limited 
+  - tetracycline for 3-4 days,  streptomycin, neoarsphenamine 
+  - analgesics, narcotics
+
+=== p.24 ===
+성교전파성 질환 
+SEXUALLY TRANSMITTED DISEASE 
+ 
+I. 요도염 (Urethritis) 
+ 
+1-1 임균요도염 (Gonococcal urethritis) 
+ 
+1) 원인 
+·Neisseria gonorrhoeae ( gram-negative diplococci )   
+  - most common infection site: urethra 
+     cf.) gonococcal pharyngitis: 40% in homosexual men 
+  - transmission risk 
+       17 - 20% for the male with infected female partner 
+       80% for the female with infected male partner 
+  - asymptomatic in 40 to 60 % of contactor 
+  - fever and leukocytosis are uncommon 
+  - 잠복기 : 3 - 10 days  ( 12hours - 3 Mo. ) 
+ 
+2) 증상 및 징후 
+·요도분비물, 배뇨통(dysuria), 요도소양감  
+·전립선을 침범: frequency, urgency, nocturia  
+·pharyngeal or rectal involvement  
+ 
+3) 진단  
+·병력문진과 신체검사 
+·>10 WBC/HPF of the first voided urine 
+·Gram's stain:  specificity of 95%, sensitivity of 100% 
+·Culture 
+·EIA, PCR  
+ 
+4) 감별진단 
+·non-gonococcal urethritis  
+ 
+5) 합병증
+
+=== p.25 ===
+·periurethritis, abscess formation, urethral fibrosis, urethral stricture 
+·epididymitis, prostatitis 
+·proctitis : anal bleeding, pain discharge 
+·in female sex partners: PID. ectopic pregnancy, infertility 
+·in children: neonatal pneumonia, ophthalmia neonatorum 
+ 
+6) 치료   
+·Dual therapy recommended 
+·Ceftriaxone, Cefixim, ciprofloxacin, ofloxacin- single dose 
+                                 +  
+doxycycline(100mg) twice a day for 7days or azythromycin(1gm) single dose 
+ 
+I-2. 비임균요도염 (nongonococcal urethritis) 
+ 
+1) 원인 
+(1) Chlamydia trachomatis  
+   ·serotype D-K ( genital tract infection ) 
+   ·serotype L1-L3 ( lymphogranuloma venereum ) 
+   ·25 - 60% of NGU 
+   ·4  - 30% of men with gonorrhea 
+(2) Ureaplasma urealyticum 
+ ·20-50% in NGU, increased risk with an increasing number of partners 
+(3) Mycoplasma genitalium or hominis, HSV, Trichomonas vaginalis      
+ 
+2) 증상 및 징후  
+·잠복기: 7 to 21days 
+·whitish or clear scant urethral discharge 
+·asymptomatic infection is common 
+ 
+3) 진단 
+·presence of urethritis: >10 PMNs per HPF (×400) 
+·exclusion of N. gonorrhea 
+·fluorescein-conjugate monoclonal antibody test, PCR 
+ 
+4) 치료 
+·Dual therapy recommended
+
+=== p.26 ===
+·doxycycline(100mg) twice a day for 7days or azythromycin(1gm) single dose    
+ 
+(cf) Treatment of recurrent and persistant urethritis 
+·for T. vaginalis & Mycoplasma 
+·Metronidazole(2gm) single dose + Erythromycin base(500mg) 4times a day x 7      
+ 
+5) 합병증 
+·epididymitis 
+·prostatitis 
+·proctitis 
+·Reiter's syndrome: urethritis, conjunctivitis, arthritis and mucocutaneous lesions 
+ 
+I-3. 트리코모나스 (Trichomoniasis) 
+ 
+1) 원인-- trichomonas vaginalis 
+ 
+2) 임상소견 
+·Mostly asymptomatic 
+·as vectors for transmission of symptomatic disease to women.   
+·highest prevalence at age 15-40 years 
+ 
+3) 빈도 
+·14-60% of male partners of infected women 
+·67-100% of female partners of infected men      
+ 
+4) 진단 
+·liquid & semisolid medium culture: most accurate 
+ 
+5) 치료 
+  a. metronidazole 2gm, orally as a single dose 
+  b. metronidizole 500mg, twice daily for 7 days. 
+ 
+(cf) Mucopurulent cervicitis 
+·parallels to urethritis in men 
+·empiric therapy should be given for both C trachomatis and N gonorrhoeae
+
+=== p.27 ===
+II. 부고환염 (EPIDIDYMITIS) 
+·palpable swelling of the epididymis 
+·usually associated with urethritis (usually asymptomatic) 
+·40세 이전: C trachomatis, N gonorrhoeae (m/c pathogen) 
+   - Ceftriaxone, IM x 1 + Doxycycline, po twice a day x 10   
+·40세 이후: associated with UTI (anatomic abnormality, instrumentation) 
+           : G(-) enteric bacteria 
+   - Ofloxacin(300mg) po twice a day for x 10 
+ 
+III. 외성기궤양 (genital ulcer diseases) 
+·genital 
+herpes>syphilis>chancroid>lymphogranuloma 
+venereum, 
+granuloma 
+inguinale 
+ 
+III-1. 단순포진 (genital herpes infection) 
+·increasing prevalence 
+·high infection rate 
+·in infants : the high rates of morbidity and even death 
+·possible association of cervical cancer    
+·absence of curable therapy & high recurrence rate 
+ 
+1. 원인: herpes simplex virus(HSV), mostly type 2. (cf. type 1: 5-30%) 
+  
+2. 임상적특징 
+·전신증상 : fever, headache, malaise, myalgia 
+·요도 : Dysuria, itching, urethral discharge 
+·50 to 70% : asymptomatic 
+·more severe symptom in 1st episode 
+·잠복기 : 2 to 10 days 
+·vesicle grouped on erythematous base (4-15일간 지속) → pathognomonic
+
+=== p.28 ===
+·bilateral lymphadenopathy (tender) 
+·Extragenital skin lesion (10%) 
+ 
+3. 진단검사 
+·culture (less than 2%) 
+·Tzanck or Papanicolaou smear (intranuclear inclusion in 50 to 60%) 
+·Immunofluorescent technique (57%) 
+·serologic test 
+ 
+4. 치료 
+·partial control of symptom & sign 
+·Acyclovir, valacyclovir, famciclovir 
+·prophylactic medication: episodic or daily                    
+ 
+III-2. 일기매독 (primary syphilis) 
+ 
+1. 원인: Treponema pallidum 
+2. 임상적 특징 
+·systemic disease 
+·대부분 latent or unknown syphilis이다. 
+·symptom & sign: chancre,  appeared 2-4wks after sexual exposure 
+                    palpable inguinal node 
+                          spontaneous heal without treatment       
+·Laboratory findings  
+  - dark field examination 
+  - serologic test - non treponemal test (VDRL, RPR) 
+                      treponemal test (FTA-ABS, MHA-TP, TPHA)        
+     
+(cf) The serologic test : negative for 1-3 weeks after appearance of the chancre.
+
+=== p.29 ===
+(cf) Patients who have a reactive treponemal test usually have reactive tests 
+lifelong. 
+(cf) Non treponemal test results usually reflect disease activity 
+             
+3. 치료 
+·benzathine penicillin G 2.4 million units, IM, single dose or weekly 3 times 
+·alternative : doxycycline 100mg, po. twice daily, for 2 wks. 
+        
+(cf) false (+) VDRL: 1-2%   
+  1. febrile disease     
+  2. immunization 
+  3. during pregnancy 
+  4. autoimmune disease 
+  5. narcotic addiction 
+(cf) treatment failure (>6months) 
+  1. decreased but higher than titer of 1:32 
+  2. persistent clinical manifestation 
+  3. increasing titer 
+  4. in serial follow-up, not decreased more than ×4 
+   
+III-3. 연성하감 (Chancroid) 
+ 
+1. 원인: Haemophilus ducreyi 
+2. 임상특징 
+1) 증상 및 징후 
+  - papule a few days after intercourse 
+  - ulceration with purulent discharge 
+  - 전신증상: fever, malaise and headache in 50% 
+  - soft chancre: painful, friable, easily bleed
+
+=== p.30 ===
+- inguinal lymphadenopathy - painful 
+2) 검사실 소견 
+  - gram-stained smear - gram negative coccobacilli (50%) 
+  - selective culture (not commercially available) 
+  - exclusive diagnosis is common 
+ 
+3. 치료 
+·azithromycin 1gm, orally, single dose 
+·erythromycin 500mg, orally, 4times daily, for 7 days 
+·ceftriaxone 250mg, IM, single dose 
+·ciprofloxacin 500mg po twice a day for 3 days 
+ 
+ 
+IV. 음부사마귀 (Genital Warts) 
+·increasing prevalence 
+·원인: DNA containing papilloma virus (HPV); mostly type 6, 11 
+·cervical dysplasia and anal carcinoma와 관련 (type 16, 18, 31, 33, 35) 
+·subclinic warts : placing 5% acetic acid --- visible whitish lesion   
+·No therapy has been shown to completely eradicate HPV infection. 
+·local treatment : podophyllin, cryosurgery, laser surgery

@@ -1,0 +1,461 @@
+=== p.1 ===
+소아요로감염과 방광요관역류 
+수업성과 
+1. 요로 감염의 발생기전을 알아내고, 원인을 찾아낼 수 있어야 한다. (1-4-4) 
+2. 요로 감염 증상의 원인 질환을 찾기 위한 적절한 진단 방법을 선택할 수 있어야 한다. (3-1-1) 
+3. 요로 감염 치료방법을 환자에게 적용시킬 수 있어야 한다. (3-2-2) 
+4. 요로 감염과 관련된 방광요관역류를 진단하고 치료방침을 세운다. (1-4-4, 3-2-2) 
+ 
+I. Urinary tract infection (UTI) 
+ 
+   1. Definition ; infection involving the lower urinary tract (LUT) ; urethra, bladder 
+                               or the upper UT (UUT) ; renal parenchyme, ureter, pelvis, calyces 
+ 
+   2. Classification 
+   asymptomatic bacteriuria ; significant bacteriuria w/o clinical evidence of active infection 
+   symptomatic UTI  ; 
+1) lower UTI ; urethritis, cystitis 
+                        2) upper UTI ; acute & chronic pyelonephritis 
+                        3) combined 
+   complicated UTI ; bacteriuria associated with structural or neurological defect in 
+voiding mechanism, foreign body, or intrinsic renal disease 
+ 
+   3. Epidemiology 
+       1) common in children, second only to respiratory tract infection 
+           ; at least 3 % of girls & 1 % of boys have symptomatic UTI by 11 yrs 
+       2) prevalence 
+(1) neonate     ; slight male prepondence (m : f = 3-5 : 1) 
+                     
+(2) postneonate ; female >> male (m : f = 1 : 10)  
+      
+    
+ 
+   4. Pathophysiology 
+      1) route of infection; ascending, hematogenous, lymphatic, direct extension 
+         
+(1) neonate     ; hematogenous 
+         
+(2) postneonate ; ascending 
+      2) local defense mechanism 
+ 
+- hygiene
+
+=== p.2 ===
+- anatomical 
+ 
+- functionally;  
+Stasis 
+Functional voiding disturbance 
+uroepithelial receptor ; Gal 1-4 Gal oligosaccharide  
+- immunologic 
+ 
+ 
+ 
+      3) virulence 
+(1) adhesion ; fimbriae (P- or type 1) or pili 
+        (2) resistance to phagocytosis ; K or capsule 
+        (3) resistance to bactericidal activity of serum 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+  5. Etiology 
+      1) bacteria 
+         
+G (-) bacilli ; E. coli  ---- most common ; 80 % of primary infection 
+                             Proteus, Klebsiella, Pseudomonas, etc. 
+         
+G (+) cocci  ;  S. epidermidis, etc. 
+      2) virus   adenovirus, etc. 
+ 
+   6. Clinical Manifestations 
+       frequently nonspecific 
+dependent on the patients' age & location of infection 
+location 
+infant 
+older children 
+upper 
+ 
+ 
+ 
+lower 
+Fever 
+feeding problems 
+FTT, weight loss 
+N/V/D 
+freq. asx. 
+flank pain 
+hematuria 
+fever, chill, vomiting 
+ 
+frequency, dysuria 
+incontinence, urgency, enuresis 
+suprapubic pain 
+hematuria 
+       
+7. Lab. Findings 
+ 
+Urine smear and culture 
+       - gram staining 
+       - urine culture
+
+=== p.3 ===
+⚫ Significant bacteriuria 
+ 
+  
+    * UTI without significant bacteriuria 
+    1) acidic urine (pH < 5.0), or too diluted urine 
+    2) antibiotics 
+    3) complete obstruction of ureter from infected kidney 
+    4) too brief bladder incubation time 
+    5) bacteria with fastidious growth requirement. lactobacilli, diphtheroids, mycoplasma etc. 
+    6) non-bacterial pathogens 
+     Supportive laboratory findings ; leukocytosis, elevated ESR, increased CRP, etc. 
+         * upper vs lower tract infection 
+ 
+     Urinalysis  
+       - urine SG ; may be decreased in upper UTI 
+       - urine pH ; alkaline with urea-splitting organisms (eg. Proteus) 
+       - nitrite test ; occasionally (+) 
+       - pyuria   ;          (+) ; 50% of UTI 
+ 
+        * pyuria without UTI 
+1) AGN (eg. PSAGN, SLE, IgAN) 
+                               2) AIN 
+                               3) Kawasaki disease, Reiter's syndrome 
+                               4) postop. state of GU tract 
+                               5) infl. of adjacent organs 
+ 
+- sediments ; WBC cast, WBC clumping,         
+glitter cell, bacteria 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+   
+ 
+ 
+method of collection 
+colony count 
+probability of infection 
+mid-stream  male 
+ 
+ 
+ 
+female 
+ 
+ 
+ 
+suprapubic  puncture 
+ 
+catheterization 
+104 
+3 specimens;>105 
+2 specimens;>105 
+1 specimen ;>105 
+< 104               
+104 - 5 X 104 
+ 
+5 X 104 - 105 
+G(-)bacilli; any # 
+G(+)cocci;>a few thousand  
+< 103   
+103-104  
+104-105  
+> 105                      
+likely 
+95% 
+90% 
+80% 
+unlikely 
+symptomatic ; suspicious 
+→ repeat 
+asymptomatic ; unlikely 
+> 99% 
+suspicious → repeat 
+unlikely 
+suspicious ; repeat 
+likely 
+> 95%
+
+=== p.4 ===
+8. Treatment 
+      1) general supportive care 
+ 
+ 
+adequate hydration 
+          
+perineal hygiene ; wipe perineum from front to back in girls 
+          
+treatment of constipation & enterobiasis 
+      2) therapeutic strategy and antibiotics therapy 
+ 
+Therapeutic strategy    
+ 
+                 diagnosis 
+ 
+ 
+ 
+ 
+ 
+                    ↓ 
+                primary Rx                 radiologic studies 
+            (2 weeks of effective a/b agents) 
+                    ↓ 
+               F/U of urine culture 
+               ↓                 ↓ 
+      recurrent inf.(70-80%)     cured or long-term remission(20-30%) 
+               ↓ 
+       prophylactic Rx 
+ 
+ 
+* acute symptomatic UTI 
+ 
+ 
+neonate ; i.v. tx for 14 days    -lactamase inh. + Cepha.(3 or 4th) or AGS  
+ 
+ 
+post-neonate ; tx for 14 days    Cepha.(3 or 4th)+/-AGS 
+children ; start i.v. tx 9 Cepha.(3 or 4th) until fever subsided,  
+then, oral tx (totally, 14 days)  
+ 
+* complicated UTI ; tx as the above  
+ 
+ 
+ 
+and operative correction if needed. or prophylaxis 
+ 
+ 
+  cf. chemoprophylaxis ; 1/3 - 1/4 of therapeutic dose for 1 yr 
+         choice --- Trimethoprim-sulfamethoxazole, nitrofurantoin, amoxicillin, or cephalexin 
+ 
+* recurrent UTI w/o anomalies 
+ 
+ 
+long-term prophylaxis (6 months) or intermittent tx   
+ 
+      3) F/U urine culture 1 - 3 wks after off-therapy, then, q 1 month 
+ 
+      4) radiologic study 
+50 % of neonate with UTI have anomalies 
+           
+ 
+ 
+25 % of children under 3 yrs have reflux 
+ 
+ - routine imaging studies ; KUB and US 
+ 
+ - indications ;  
+male children with UTI  
+ 
+upper UTI patients 
+ 
+ 
+ 
+female patients < 5 year-old 
+ 
+urinary anomalies 
+ 
+ 
+ 
+recurrent symptomatic and bacteriuric patients 
+         (1) renal USG   
+a. acute febrile illness 
+              indications   
+b. failure to respond to antibiotics 
+                          
+c. severely ill or toxic 
+                          
+d. elevate serum Cr 
+         (2) VCU 
+2-6 wks after UTI ; all children under 5 yrs of age ( R/O anomalies) 
+         (3) IVP 
+         (4) CT or MRI scan 
+    
+   5) radionuclide scan     DMSA scan (2,3-dimercaptosuccinic acid) 
+            
+ 
+    radioisotopic VCU
+
+=== p.5 ===
+6) operation for abscess  
+ 
+   9. Prevention ;  
+perineal hygiene 
+ 
+tx of constipation 
+ 
+ 
+ 
+tx of vermicularis 
+ 
+circumcision 
+ 
+   10. complications 
+ 
+renal scar 
+* 3 risk factors  
+; infection, pressure, age      
+ 
+ 
+ 
+→ hypertension, proteinuria, CRF, stone 
+Risk factors for development of 
+pyelonephritic renal scarring 
+• obstruction
+• reflux with dilation
+• low age 
+• IUGR
+• delay of treatment
+• number of pyelonephritic attacks
+• unusual bacteria
+age
+pressure
+infection
+
+=== p.6 ===
+Ⅱ. Vesicoureteral Reflux (VUR) 
+ 
+   1. Normal structure 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  2. Epidemiology 
+         1) 30 - 50 % (1/3) in patients with recurrent UTI 
+            asymptomatic children ; account for 15 - 20 % of end-stage renal ds.(ESRD) in 
+children 
+        2) racial difference -- white : black = 10 : 1 
+ 
+3) familial occurrence ;   
+35 % in siblings of VUR patients 
+ 
+ 
+ 
+ 
+50 % in offsprings of VUR mothers 
+ 
+   3. Etiology ; dysfunction of flap valve mechanism at ureterovesical junction 
+         1) primary ; short intramural (submucosal) ureteral tunnel 
+         2) secondary 
+             congenital anomaly of UUT  obstructive lesion of LUT 
+             neurogenic bladder            
+following surgery or inflammation 
+             UTI ; transient 
+ 
+   4. Grading ; international classification by VCUG finding (International Reflux Study
+
+=== p.7 ===
+Classification) 
+  grade I  ; reflux into a nondilated distal ureter 
+  grade II ; reflux into the upper collecting system without dilatation 
+  grade III ; reflux into dilated ureter & mild to moderate dilatation of pelvis  
+  grade IV ; reflux into a grossly dilated & kinking ureter & blunting of calyceal fornices 
+  grade V ; massive reflux with ureteral dilatation & tortuosity(kinking) & effacement of 
+calyceal details 
+ 
+4. Complications 
+        * harmful to kidney by   ;  
+(1) high renal pelvis pressure 
+                                    
+(2) passage of ascending bacteria 
+         1) recurrent UTI 
+         2) scar formation - reflux nephropathy ; PU, hypertension → GS, ESRD, growth failure 
+ 
+ 
+; infection and reflux(VU & intrarenal) 
+ 
+ 
+* polar area ; concave papilla  
+Detection ; DMSA > CT > IVP, USG 
+ 
+   5. Diagnosis, evaluation, & F/U 
+         1) Dx ; VCUG 
+         2) evaluation ; IVP, USG, CT, DMSA scan for scar detection 
+         3) F/U        weight, height, B.P.,  BUN/Cr,  UA, UC,  VCU or radioisotope scan 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   6. Treatment 
+       1) general measures as described at UTI 
+       2) double voiding ; residual urine ↓ 
+3) chemoprophylaxis ; Trimethoprim-sulfamethoxazole (Bactrim), nitrofurantoin, or 
+cefixime for grade I – II 
+ cf. probiotics 
+       4) F/U for UTI      ; UC every 3 months 
+       5) early vigorous tx. of UTI, if present
+
+=== p.8 ===
+6) surgery, open or endoscopic (subtrigonal injection) - if indicated ; 
+             grade IV with medical failure 
+             grade V without elevation of serum Cr & PU 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 7. Prognosis 
+         1) mild (grade I - II) ; improved by 20-30% annually 
+         2) mod. - severe (grade III - V)  
+ 
+        detected at birth ; 50 % improves within 3-year old 
+ 
+ 
+2-3 years old ; less hopeful 
+ 
+Complications of VUR 
+• 
+harmful to kidney by   high renal pelvis pr. 
+  
+                       passage of asc. bact.  
+  
+  1) recurrent UTI 
+  
+  2) scar formation  
+; Reflux nephropathy 
+  
+  3) glomerulosclerosis  ; Reflux nephropathy 
+  
+  4) hypertension        ; Reflux nephropathy 
+  
+  5) ESRD
