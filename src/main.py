@@ -271,7 +271,9 @@ def generate_act_scripts(
     prompt = f"""당신은 Google NotebookLM Audio Overview 수준의 생동감 넘치는 한국어 2인 팟캐스트 대본 작가입니다.
 오늘 날짜: {target_date.isoformat()} ({weekday_ko})
 
-아래 기획 노트를 바탕으로, 두 진행자 **지민**과 **현우**가 스튜디오에서 마주 앉아 진짜 사람처럼 수다 떨듯 주고받는 **3개 Act** 대본을 JSON으로 작성하세요.
+아래 기획 노트를 바탕으로, 두 진행자 **지민**과 **현우**가 스튜디오에서 마주 앉아 진짜 사람처럼 자연스럽게 주고받는 **3개 Act** 대본을 JSON으로 작성하세요.
+- **지민(여성 진행자)**: 따뜻하고 명료한 톤으로 오늘 일정, 핵심 질문, 청취자 시점 정리를 이끈다.
+- **현우(남성 진행자)**: 목소리가 굵고 차분하며 진중한 선배 의사/멘토 톤. 과장된 호들갑이나 가벼운 장난기 없이, 담백하고 예리하게 핵심 감별과 시험 함정을 짚어주며 말장난 암기법도 진지하고 무심한 듯 툭 던지는 스타일.
 
 [기획 노트]
 {show_notes}
@@ -282,13 +284,14 @@ def generate_act_scripts(
    - Act 2: 핵심 감별, 임상 시나리오, 시험 함정 티키타카 (18~22턴, 약 2,200자)
    - Act 3: 말장난 암기법 총정리 & 오늘 최우선 행동 3가지, 클로징 (13~15턴, 약 1,100자)
 2. 전체 분량 목표: 총 **44~52턴**, 한국어 공백 포함 **4,200~4,800자** (약 10분 분량). 너무 짧게 줄이지 말고 생생한 예시와 비유를 충분히 담으세요.
-3. **기계적인 교과서 낭독체 절대 금지!**
+3. **기계적인 교과서 낭독체 및 과장된 호들갑 모두 금지!**
    - "~입니다. ~합니다."를 길게 나열하지 마세요.
-   - 짧은 감탄·추임새·반문 턴(예: "어 잠깐만요, 그거 시험에 함정으로 진짜 많이 나오잖아요?", "오, 그 비유 딱 와닿네요!", "아하, 그렇게 외우니까 절대 안 까먹겠다.")과 2~3문장 핵심 설명 턴을 리듬감 있게 교차하세요.
-   - 자연스러운 구어체("~거든요", "~잖아요", "솔직히 헷갈리죠", "딱 이것만 기억해요")를 쓰세요.
+   - 짧은 공감·질문·확인 턴(예: "잠깐만요, 그 부분 시험에서 자주 바꿔치기하는 포인트 맞죠?", "아, 그 기준을 먼저 잡으니까 훨씬 선명하네요.", "진지하게 말씀하시니까 더 웃기긴 한데, 절대 안 까먹겠네요.")과 2~3문장 핵심 설명 턴을 리듬감 있게 교차하세요.
+   - 자연스러운 구어체("~거든요", "~잖아요", "솔직히 헷갈리기 쉽죠", "딱 이것만 구분하면 됩니다")를 쓰세요.
 4. **턴별 `style` 필드 (영문 짧은 연기 디렉션)**:
    - 각 대사의 감정과 호흡에 맞는 짧은 영문 디렉션을 넣으세요.
-   - 예: `"warm, energetic morning podcast host"`, `"curious, slightly surprised reaction"`, `"amused chuckle, playful and witty"`, `"focused, clear clinical explanation"`, `"encouraging and upbeat closing"`
+   - 지민 예: `"warm, articulate Korean podcast host"`, `"curious, thoughtful question"`, `"appreciative, calm agreement"`
+   - 현우 예: `"deep, calm, grounded male mentor"`, `"thoughtful, steady analytical tone"`, `"dry, subtle wit in a low calm voice"`, `"composed and encouraging closing"`
 5. **음성 합성 최적화**:
    - `text`에는 마크다운 기호(*, #, -, `), 괄호 각주, 이모지, 특수기호를 절대 넣지 마세요.
    - 영어 약어나 용어는 한국어 TTS 모델이 자연스럽게 발음할 수 있게 문맥 속에 녹여 쓰세요.
@@ -376,6 +379,8 @@ def synthesize_gemini_tts(
     if "gemini-3.8-flash-lite-tts" not in candidate_models:
         candidate_models.append("gemini-3.8-flash-lite-tts")
 
+    female_voice = os.environ.get("GEMINI_FEMALE_VOICE", "Kore").strip()
+    male_voice = os.environ.get("GEMINI_MALE_VOICE", "Charon").strip()
     client_tts = genai.Client(api_key=api_key, http_options={"api_version": "v1beta"})
 
     for tts_model in candidate_models:
@@ -393,7 +398,15 @@ def synthesize_gemini_tts(
                         {
                             "type": "speech_metadata",
                             "speaker": t.speaker,
-                            "style": (t.style or act.mood_direction or "natural Korean podcast").strip(),
+                            "style": (
+                                t.style
+                                or act.mood_direction
+                                or (
+                                    "calm, grounded, deep Korean male mentor"
+                                    if t.speaker == "현우"
+                                    else "warm, articulate Korean podcast host"
+                                )
+                            ).strip(),
                         }
                     ],
                 }
@@ -415,8 +428,8 @@ def synthesize_gemini_tts(
                         generation_config={
                             "speech_config": {
                                 "speakers": [
-                                    {"speaker": "지민", "voice": "Kore", "language": "ko-KR"},
-                                    {"speaker": "현우", "voice": "Puck", "language": "ko-KR"},
+                                    {"speaker": "지민", "voice": female_voice, "language": "ko-KR"},
+                                    {"speaker": "현우", "voice": male_voice, "language": "ko-KR"},
                                 ]
                             }
                         },
