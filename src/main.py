@@ -1,4 +1,4 @@
-"""Cloud daily audio briefing: 2-stage podcast writer + Gemini Native Multi-Speaker TTS."""
+"""Cloud daily audio briefing: 2-stage podcast writer + Gemini 3.8 Multi-Speaker TTS."""
 
 from __future__ import annotations
 
@@ -13,7 +13,7 @@ import time
 import wave
 from datetime import date, datetime
 from pathlib import Path
-from typing import Literal
+from typing import Any, Literal
 from zoneinfo import ZoneInfo
 
 import edge_tts
@@ -30,7 +30,7 @@ OUTPUT_DIR = REPO_ROOT / "output"
 KST = ZoneInfo("Asia/Seoul")
 WEEKDAYS_KO = ["월요일", "화요일", "수요일", "목요일", "금요일", "토요일", "일요일"]
 
-# Fallback edge-tts voices if Gemini TTS fails after retries
+# Fallback edge-tts voices if Gemini TTS fails across all candidate models
 EDGE_VOICE_MAP: dict[str, tuple[str, str]] = {
     "지민": ("ko-KR-SunHiNeural", "+5%"),
     "현우": ("ko-KR-InJoonNeural", "+5%"),
@@ -41,6 +41,7 @@ EDGE_TURN_PAUSE_BYTES = EDGE_SILENCE_FRAME * 12  # ~288 ms
 
 class DialogueTurn(BaseModel):
     speaker: Literal["지민", "현우"]
+    style: str
     text: str
 
 
@@ -195,7 +196,11 @@ def generate_text_with_retry(
             except Exception as exc:  # noqa: BLE001
                 last_error = exc
                 err_str = str(exc)
-                wait_sec = 20 * attempt if ("503" in err_str or "429" in err_str or "UNAVAILABLE" in err_str) else 5
+                wait_sec = (
+                    20 * attempt
+                    if ("503" in err_str or "429" in err_str or "UNAVAILABLE" in err_str)
+                    else 5
+                )
                 print(
                     f"[WARN] {stage_label} ({model_name}) attempt {attempt} failed: {exc}",
                     file=sys.stderr,
@@ -273,18 +278,20 @@ def generate_act_scripts(
 
 작성 규칙 (매우 중요):
 1. 정확히 **3개의 Act**로 나눕니다:
-   - Act 1: 오프닝, 시험 D-day, 오늘 시간표 빅픽처 & 수면/생활 리마인드 (14~16턴)
-   - Act 2: 핵심 감별, 임상 시나리오, 시험 함정 티키타카 (18~22턴)
-   - Act 3: 말장난 암기법 총정리 & 오늘 최우선 행동 3가지, 클로징 (12~16턴)
-2. 전체 분량: 총 45~54턴, 한국어 공백 포함 **4,200~4,800자** (약 10분 분량).
+   - Act 1: 오프닝, 시험 D-day, 오늘 시간표 빅픽처 & 수면/생활 리마인드 (13~15턴, 약 1,200자)
+   - Act 2: 핵심 감별, 임상 시나리오, 시험 함정 티키타카 (18~22턴, 약 2,200자)
+   - Act 3: 말장난 암기법 총정리 & 오늘 최우선 행동 3가지, 클로징 (13~15턴, 약 1,100자)
+2. 전체 분량 목표: 총 **44~52턴**, 한국어 공백 포함 **4,200~4,800자** (약 10분 분량). 너무 짧게 줄이지 말고 생생한 예시와 비유를 충분히 담으세요.
 3. **기계적인 교과서 낭독체 절대 금지!**
    - "~입니다. ~합니다."를 길게 나열하지 마세요.
-   - 짧은 감탄·추임새·반문 턴(예: "어 잠깐만요, 그거 시험에 함정으로 진짜 많이 나오잖아요?", "오, 그 비유 딱 와닿네요!", "하하, 그렇게 외우니까 절대 안 까먹겠다.")과 2~3문장 핵심 설명 턴을 리듬감 있게 교차하세요.
+   - 짧은 감탄·추임새·반문 턴(예: "어 잠깐만요, 그거 시험에 함정으로 진짜 많이 나오잖아요?", "오, 그 비유 딱 와닿네요!", "아하, 그렇게 외우니까 절대 안 까먹겠다.")과 2~3문장 핵심 설명 턴을 리듬감 있게 교차하세요.
    - 자연스러운 구어체("~거든요", "~잖아요", "솔직히 헷갈리죠", "딱 이것만 기억해요")를 쓰세요.
-4. **음성 합성 최적화**:
-   - 마크다운 기호(*, #, -, `), 괄호 각주, 이모지, 특수기호를 절대 넣지 마세요.
-   - 영어 약어나 용어는 한국어 TTS 모델이 자연스럽게 발음할 수 있게 문맥 속에 녹여 쓰세요(필요 시 한 번 풀어서 말하기).
-5. **mood_direction**: 각 Act의 오디오 톤 지시를 1문장으로 적으세요(예: "아침에 기운을 북돋아 주는 밝고 활기찬 팟캐스트 대화 톤").
+4. **턴별 `style` 필드 (영문 짧은 연기 디렉션)**:
+   - 각 대사의 감정과 호흡에 맞는 짧은 영문 디렉션을 넣으세요.
+   - 예: `"warm, energetic morning podcast host"`, `"curious, slightly surprised reaction"`, `"amused chuckle, playful and witty"`, `"focused, clear clinical explanation"`, `"encouraging and upbeat closing"`
+5. **음성 합성 최적화**:
+   - `text`에는 마크다운 기호(*, #, -, `), 괄호 각주, 이모지, 특수기호를 절대 넣지 마세요.
+   - 영어 약어나 용어는 한국어 TTS 모델이 자연스럽게 발음할 수 있게 문맥 속에 녹여 쓰세요.
 6. **사실 정확성**: 기획 노트의 원문 근거 외 수치·출처는 절대 창작하지 마세요."""
 
     text, used_model = generate_text_with_retry(
@@ -312,179 +319,198 @@ def generate_act_scripts(
     return parsed.acts
 
 
-def extract_pcm_from_part(part: types.Part) -> tuple[bytes, int, int]:
-    """Extract raw PCM bytes, sample_rate, and channels from a Gemini audio part."""
-    inline = part.inline_data
-    if not inline or not inline.data:
-        raise RuntimeError("Audio part has empty inline_data.")
+def extract_pcm_from_audio_obj(audio_obj: Any) -> tuple[bytes, int, int]:
+    """Decode AudioContent (WAV or raw L16 PCM) into raw PCM bytes, sample_rate, channels."""
+    data = getattr(audio_obj, "data", None)
+    if data is None and isinstance(audio_obj, dict):
+        data = audio_obj.get("data")
+    if not data:
+        raise RuntimeError("Audio object has empty data.")
 
-    raw_bytes = inline.data
-    if isinstance(raw_bytes, str):
-        raw_bytes = base64.b64decode(raw_bytes)
+    raw_bytes = base64.b64decode(data) if isinstance(data, str) else bytes(data)
 
-    mime = (inline.mime_type or "").lower()
+    mime = str(
+        getattr(audio_obj, "mime_type", None)
+        or (audio_obj.get("mime_type") if isinstance(audio_obj, dict) else "")
+        or ""
+    ).lower()
+
     if "wav" in mime or raw_bytes[:4] == b"RIFF":
         with wave.open(io.BytesIO(raw_bytes), "rb") as wf:
             return wf.readframes(wf.getnframes()), wf.getframerate(), wf.getnchannels()
 
-    # Default Gemini TTS PCM: audio/L16;codec=pcm;rate=24000 (little-endian 16-bit mono)
-    sample_rate = 24000
-    for token in mime.split(";"):
-        token = token.strip()
-        if token.startswith("rate="):
-            try:
-                sample_rate = int(token.split("=", 1)[1])
-            except ValueError:
-                pass
-    return raw_bytes, sample_rate, 1
+    sr = getattr(audio_obj, "sample_rate", None) or (
+        audio_obj.get("sample_rate") if isinstance(audio_obj, dict) else None
+    )
+    ch = getattr(audio_obj, "channels", None) or (
+        audio_obj.get("channels") if isinstance(audio_obj, dict) else None
+    )
+    return raw_bytes, int(sr or 24000), int(ch or 1)
+
+
+def find_audio_in_interaction(interaction: Any) -> Any | None:
+    """Locate audio output on an Interaction object across SDK layouts."""
+    out_audio = getattr(interaction, "output_audio", None)
+    if out_audio and getattr(out_audio, "data", None):
+        return out_audio
+
+    for step in getattr(interaction, "steps", None) or []:
+        content = getattr(step, "content", None)
+        if not content:
+            continue
+        items = content if isinstance(content, list) else [content]
+        for item in items:
+            if getattr(item, "type", None) == "audio" and getattr(item, "data", None):
+                return item
+    return None
 
 
 def synthesize_gemini_tts(
-    client: genai.Client,
+    api_key: str,
     acts: list[ActScript],
     out_path: Path,
 ) -> bool:
-    """Synthesize multi-speaker natural podcast audio via Gemini Native TTS + ffmpeg."""
-    tts_model = os.environ.get("GEMINI_TTS_MODEL", "gemini-2.5-flash-preview-tts").strip()
-    pcm_segments: list[bytes] = []
-    sample_rate = 24000
-    channels = 1
+    """Synthesize multi-speaker natural podcast audio via Gemini 3.8 Interactions API."""
+    primary_tts = os.environ.get("GEMINI_TTS_MODEL", "gemini-3.8-flash-tts").strip()
+    candidate_models = [primary_tts]
+    if "gemini-3.8-flash-lite-tts" not in candidate_models:
+        candidate_models.append("gemini-3.8-flash-lite-tts")
 
-    for idx, act in enumerate(acts):
-        dialogue_lines = "\n".join(f"{t.speaker}: {t.text}" for t in act.turns if t.text.strip())
-        if not dialogue_lines:
-            continue
+    client_tts = genai.Client(api_key=api_key, http_options={"api_version": "v1beta"})
 
-        tts_prompt = (
-            f"다음 한국어 팟캐스트 대본을 두 명의 진행자 지민과 현우가 스튜디오에서 "
-            f"마주 앉아 대화하는 것처럼 생생하고 자연스럽게 읽어주세요. "
-            f"분위기: {act.mood_direction}. 기계적인 낭독을 피하고 실제 사람처럼 호흡, 억양, "
-            f"감탄, 가벼운 웃음, 자연스러운 티키타카 템포를 살려주세요.\n\n"
-            f"{dialogue_lines}"
-        )
+    for tts_model in candidate_models:
+        pcm_segments: list[bytes] = []
+        sample_rate = 24000
+        channels = 1
+        model_failed = False
 
-        act_pcm: bytes | None = None
-        last_error: Exception | None = None
+        for idx, act in enumerate(acts):
+            content_items = [
+                {
+                    "type": "text",
+                    "text": t.text.strip(),
+                    "annotations": [
+                        {
+                            "type": "speech_metadata",
+                            "speaker": t.speaker,
+                            "style": (t.style or act.mood_direction or "natural Korean podcast").strip(),
+                        }
+                    ],
+                }
+                for t in act.turns
+                if t.text.strip()
+            ]
+            if not content_items:
+                continue
 
-        for attempt in range(1, 4):
-            try:
-                resp = client.models.generate_content(
-                    model=tts_model,
-                    contents=tts_prompt,
-                    config=types.GenerateContentConfig(
-                        temperature=1.0,
-                        response_modalities=["AUDIO"],
-                        speech_config=types.SpeechConfig(
-                            multi_speaker_voice_config=types.MultiSpeakerVoiceConfig(
-                                speaker_voice_configs=[
-                                    types.SpeakerVoiceConfig(
-                                        speaker="지민",
-                                        voice_config=types.VoiceConfig(
-                                            prebuilt_voice_config=types.PrebuiltVoiceConfig(
-                                                voice_name="Kore"
-                                            )
-                                        ),
-                                    ),
-                                    types.SpeakerVoiceConfig(
-                                        speaker="현우",
-                                        voice_config=types.VoiceConfig(
-                                            prebuilt_voice_config=types.PrebuiltVoiceConfig(
-                                                voice_name="Puck"
-                                            )
-                                        ),
-                                    ),
+            act_pcm: bytes | None = None
+            last_error: Exception | None = None
+
+            for attempt in range(1, 4):
+                try:
+                    interaction = client_tts.interactions.create(
+                        model=tts_model,
+                        input=[{"type": "user_input", "content": content_items}],
+                        response_format={"type": "audio", "mime_type": "audio/wav"},
+                        generation_config={
+                            "speech_config": {
+                                "speakers": [
+                                    {"speaker": "지민", "voice": "Kore", "language": "ko-KR"},
+                                    {"speaker": "현우", "voice": "Puck", "language": "ko-KR"},
                                 ]
-                            )
-                        ),
-                    ),
-                )
+                            }
+                        },
+                    )
 
-                audio_part = None
-                for cand in resp.candidates or []:
-                    if not cand.content or not cand.content.parts:
-                        continue
-                    for part in cand.content.parts:
-                        if part.inline_data and part.inline_data.data:
-                            audio_part = part
-                            break
-                    if audio_part:
-                        break
+                    audio_obj = find_audio_in_interaction(interaction)
+                    if not audio_obj:
+                        raise RuntimeError(
+                            f"No audio returned (status={getattr(interaction, 'status', None)}, "
+                            f"errors={getattr(interaction, 'errors', None)})"
+                        )
 
-                if not audio_part:
-                    raise RuntimeError(f"No audio inline_data returned for Act {idx + 1}")
+                    act_pcm, sr, ch = extract_pcm_from_audio_obj(audio_obj)
+                    sample_rate = sr
+                    channels = ch
+                    act_secs = len(act_pcm) / (sample_rate * 2 * channels)
+                    print(
+                        f"Synthesized Act {idx + 1}/{len(acts)} ({act.title}, "
+                        f"model={tts_model}): {act_secs:.1f}s"
+                    )
+                    break
+                except Exception as exc:  # noqa: BLE001
+                    last_error = exc
+                    err_str = str(exc)
+                    wait_sec = (
+                        25
+                        if ("429" in err_str or "503" in err_str or "RESOURCE_EXHAUSTED" in err_str)
+                        else 5
+                    )
+                    print(
+                        f"[WARN] Gemini TTS ({tts_model}) Act {idx + 1} attempt {attempt} failed: {exc}",
+                        file=sys.stderr,
+                    )
+                    if attempt < 3:
+                        time.sleep(wait_sec)
 
-                act_pcm, sr, ch = extract_pcm_from_part(audio_part)
-                sample_rate = sr
-                channels = ch
-                act_secs = len(act_pcm) / (sample_rate * 2 * channels)
-                print(f"Synthesized Act {idx + 1}/{len(acts)} ({act.title}): {act_secs:.1f}s")
-                break
-            except Exception as exc:  # noqa: BLE001
-                last_error = exc
-                err_str = str(exc)
-                wait_sec = 25 if ("429" in err_str or "RESOURCE_EXHAUSTED" in err_str) else 5
+            if act_pcm is None:
                 print(
-                    f"[WARN] Gemini TTS Act {idx + 1} attempt {attempt} failed: {exc}",
+                    f"[WARN] Gemini TTS ({tts_model}) failed on Act {idx + 1}: {last_error}",
                     file=sys.stderr,
                 )
-                if attempt < 3:
-                    time.sleep(wait_sec)
+                model_failed = True
+                break
 
-        if act_pcm is None:
-            print(
-                f"[WARN] Gemini TTS failed permanently on Act {idx + 1}: {last_error}",
-                file=sys.stderr,
+            pcm_segments.append(act_pcm)
+            if idx < len(acts) - 1:
+                time.sleep(5)
+
+        if model_failed or not pcm_segments:
+            continue
+
+        pause_pcm = b"\x00" * int(sample_rate * 2 * channels * 0.6)
+        merged_pcm = pause_pcm.join(pcm_segments)
+
+        out_path.parent.mkdir(parents=True, exist_ok=True)
+        pcm_path = out_path.with_suffix(".pcm")
+        pcm_path.write_bytes(merged_pcm)
+
+        try:
+            subprocess.run(
+                [
+                    "ffmpeg",
+                    "-y",
+                    "-f",
+                    "s16le",
+                    "-ar",
+                    str(sample_rate),
+                    "-ac",
+                    str(channels),
+                    "-i",
+                    str(pcm_path),
+                    "-codec:a",
+                    "libmp3lame",
+                    "-b:a",
+                    "128k",
+                    str(out_path),
+                ],
+                check=True,
+                stdout=subprocess.PIPE,
+                stderr=subprocess.PIPE,
             )
-            return False
+        finally:
+            if pcm_path.exists():
+                pcm_path.unlink()
 
-        pcm_segments.append(act_pcm)
-        if idx < len(acts) - 1:
-            time.sleep(5)
-
-    if not pcm_segments:
-        return False
-
-    pause_pcm = b"\x00" * int(sample_rate * 2 * channels * 0.6)
-    merged_pcm = pause_pcm.join(pcm_segments)
-
-    out_path.parent.mkdir(parents=True, exist_ok=True)
-    pcm_path = out_path.with_suffix(".pcm")
-    pcm_path.write_bytes(merged_pcm)
-
-    try:
-        subprocess.run(
-            [
-                "ffmpeg",
-                "-y",
-                "-f",
-                "s16le",
-                "-ar",
-                str(sample_rate),
-                "-ac",
-                str(channels),
-                "-i",
-                str(pcm_path),
-                "-codec:a",
-                "libmp3lame",
-                "-b:a",
-                "128k",
-                str(out_path),
-            ],
-            check=True,
-            stdout=subprocess.PIPE,
-            stderr=subprocess.PIPE,
+        total_secs = int(round(len(merged_pcm) / (sample_rate * 2 * channels)))
+        mins, secs = divmod(total_secs, 60)
+        print(
+            f"TTS Engine: {tts_model} | Output: {out_path.name} | "
+            f"{out_path.stat().st_size / 1024:.1f} KB | Duration: {mins:02d}:{secs:02d}"
         )
-    finally:
-        if pcm_path.exists():
-            pcm_path.unlink()
+        return True
 
-    total_secs = int(round(len(merged_pcm) / (sample_rate * 2 * channels)))
-    mins, secs = divmod(total_secs, 60)
-    print(
-        f"TTS Engine: {tts_model} | Output: {out_path.name} | "
-        f"{out_path.stat().st_size / 1024:.1f} KB | Duration: {mins:02d}:{secs:02d}"
-    )
-    return True
+    return False
 
 
 def strip_id3_and_align_frames(data: bytes) -> bytes:
@@ -539,7 +565,7 @@ async def _edge_synthesize_turn(
 
 
 async def synthesize_edge_tts_fallback(acts: list[ActScript], out_path: Path) -> None:
-    """Fallback to edge-tts only if Gemini Native TTS fails."""
+    """Fallback to edge-tts only if Gemini Native TTS fails across all models."""
     print("[WARN] Fallback to edge-tts", file=sys.stderr)
     flat_turns = [t for act in acts for t in act.turns if t.text.strip()]
     semaphore = asyncio.Semaphore(3)
@@ -631,7 +657,7 @@ def main() -> int:
     )
 
     out_path = OUTPUT_DIR / f"{target_date.isoformat()}_아침브리핑.mp3"
-    ok = synthesize_gemini_tts(client, acts, out_path)
+    ok = synthesize_gemini_tts(api_key, acts, out_path)
     if not ok:
         asyncio.run(synthesize_edge_tts_fallback(acts, out_path))
 
