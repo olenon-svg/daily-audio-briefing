@@ -1,4 +1,4 @@
-google-genai>=1.0.0
+google-genai>=1.15.0
 edge-tts>=7.0.0
 icalendar>=6.0.0
 recurring-ical-events>=3.0.0
