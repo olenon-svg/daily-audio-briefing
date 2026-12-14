@@ -168,6 +168,44 @@ def load_lecture_context(target_date: date) -> tuple[str, str, str]:
     return "\n".join(exam_lines), "\n".join(schedule_lines), "\n\n".join(text_chunks)
 
 
+def generate_text_with_retry(
+    client: genai.Client,
+    primary_model: str,
+    contents: str,
+    config: types.GenerateContentConfig,
+    stage_label: str,
+) -> tuple[str, str]:
+    """Call Gemini text/JSON generation with retry backoff and fallback model on 503/429."""
+    candidates = [primary_model]
+    if primary_model != "gemini-2.5-flash-lite":
+        candidates.append("gemini-2.5-flash-lite")
+
+    last_error: Exception | None = None
+    for model_name in candidates:
+        for attempt in range(1, 4):
+            try:
+                resp = client.models.generate_content(
+                    model=model_name,
+                    contents=contents,
+                    config=config,
+                )
+                if not resp.text:
+                    raise RuntimeError(f"{stage_label} returned empty response.")
+                return resp.text, model_name
+            except Exception as exc:  # noqa: BLE001
+                last_error = exc
+                err_str = str(exc)
+                wait_sec = 20 * attempt if ("503" in err_str or "429" in err_str or "UNAVAILABLE" in err_str) else 5
+                print(
+                    f"[WARN] {stage_label} ({model_name}) attempt {attempt} failed: {exc}",
+                    file=sys.stderr,
+                )
+                if attempt < 3:
+                    time.sleep(wait_sec)
+
+    raise RuntimeError(f"{stage_label} failed across all models: {last_error}")
+
+
 def extract_briefing_plan(
     client: genai.Client,
     model_name: str,
@@ -205,15 +243,15 @@ def extract_briefing_plan(
 
 절대 규칙: 강의록 원문에 없는 수치, 약물 용량, 학회 지침, 출처는 절대 만들어내지 마세요."""
 
-    resp = client.models.generate_content(
-        model=model_name,
+    text, used_model = generate_text_with_retry(
+        client=client,
+        primary_model=model_name,
         contents=prompt,
         config=types.GenerateContentConfig(temperature=0.4),
+        stage_label="Stage 1 planner",
     )
-    if not resp.text:
-        raise RuntimeError("Stage 1 planner returned empty response.")
-    print(f"Stage 1 plan extracted ({len(resp.text)} chars)")
-    return resp.text
+    print(f"Stage 1 plan extracted ({len(text)} chars, model={used_model})")
+    return text
 
 
 def generate_act_scripts(
@@ -249,19 +287,19 @@ def generate_act_scripts(
 5. **mood_direction**: 각 Act의 오디오 톤 지시를 1문장으로 적으세요(예: "아침에 기운을 북돋아 주는 밝고 활기찬 팟캐스트 대화 톤").
 6. **사실 정확성**: 기획 노트의 원문 근거 외 수치·출처는 절대 창작하지 마세요."""
 
-    resp = client.models.generate_content(
-        model=model_name,
+    text, used_model = generate_text_with_retry(
+        client=client,
+        primary_model=model_name,
         contents=prompt,
         config=types.GenerateContentConfig(
             response_mime_type="application/json",
             response_schema=PodcastScript,
             temperature=0.8,
         ),
+        stage_label="Stage 2 script writer",
     )
-    if not resp.text:
-        raise RuntimeError("Stage 2 script writer returned empty response.")
 
-    parsed = PodcastScript.model_validate_json(resp.text)
+    parsed = PodcastScript.model_validate_json(text)
     if not parsed.acts:
         raise RuntimeError("Parsed podcast script has 0 acts.")
 
@@ -269,7 +307,7 @@ def generate_act_scripts(
     total_chars = sum(len(t.text) for a in parsed.acts for t in a.turns)
     print(
         f"Stage 2 script generated: {len(parsed.acts)} acts, "
-        f"{total_turns} turns, {total_chars} chars (model={model_name})"
+        f"{total_turns} turns, {total_chars} chars (model={used_model})"
     )
     return parsed.acts
 
