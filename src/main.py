@@ -273,7 +273,7 @@ def generate_act_scripts(
 
 아래 기획 노트를 바탕으로, 두 진행자 **지민**과 **현우**가 스튜디오에서 마주 앉아 진짜 사람처럼 자연스럽게 주고받는 **3개 Act** 대본을 JSON으로 작성하세요.
 - **지민(여성 진행자)**: 따뜻하고 명료한 톤으로 오늘 일정, 핵심 질문, 청취자 시점 정리를 이끈다.
-- **현우(남성 진행자)**: 목소리가 굵고 차분하며 진중한 선배 의사/멘토 톤. 과장된 호들갑이나 가벼운 장난기 없이, 담백하고 예리하게 핵심 감별과 시험 함정을 짚어주며 말장난 암기법도 진지하고 무심한 듯 툭 던지는 스타일.
+- **현우(남성 진행자)**: 목소리가 단단하고 발음이 또렷한 남자 아나운서/지식 방송 앵커 톤. 가라앉거나 지나치게 들뜨지 않고, 자신감 있고 적당한 탄력과 생동감으로 핵심 감별과 시험 함정을 명쾌하게 전달하는 스타일.
 
 [기획 노트]
 {show_notes}
@@ -291,7 +291,7 @@ def generate_act_scripts(
 4. **턴별 `style` 필드 (영문 짧은 연기 디렉션)**:
    - 각 대사의 감정과 호흡에 맞는 짧은 영문 디렉션을 넣으세요.
    - 지민 예: `"warm, articulate Korean podcast host"`, `"curious, thoughtful question"`, `"appreciative, calm agreement"`
-   - 현우 예: `"deep, calm, grounded male mentor"`, `"thoughtful, steady analytical tone"`, `"dry, subtle wit in a low calm voice"`, `"composed and encouraging closing"`
+   - 현우 예: `"crisp, confident Korean male news announcer"`, `"clear, authoritative yet engaging broadcast host"`, `"articulate, upbeat analytical delivery"`, `"warm, reassuring anchor closing"`
 5. **음성 합성 최적화**:
    - `text`에는 마크다운 기호(*, #, -, `), 괄호 각주, 이모지, 특수기호를 절대 넣지 마세요.
    - 영어 약어나 용어는 한국어 TTS 모델이 자연스럽게 발음할 수 있게 문맥 속에 녹여 쓰세요.
@@ -380,7 +380,7 @@ def synthesize_gemini_tts(
         candidate_models.append("gemini-3.8-flash-lite-tts")
 
     female_voice = os.environ.get("GEMINI_FEMALE_VOICE", "Kore").strip()
-    male_voice = os.environ.get("GEMINI_MALE_VOICE", "Charon").strip()
+    male_voice = os.environ.get("GEMINI_MALE_VOICE", "Alnilam").strip()
     client_tts = genai.Client(api_key=api_key, http_options={"api_version": "v1beta"})
 
     for tts_model in candidate_models:
@@ -402,7 +402,7 @@ def synthesize_gemini_tts(
                                 t.style
                                 or act.mood_direction
                                 or (
-                                    "calm, grounded, deep Korean male mentor"
+                                    "crisp, confident, articulate Korean male announcer"
                                     if t.speaker == "현우"
                                     else "warm, articulate Korean podcast host"
                                 )
